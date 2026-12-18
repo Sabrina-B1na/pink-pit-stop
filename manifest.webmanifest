@@ -1,0 +1,17 @@
+{
+  "name": "PokéPit ♡",
+  "short_name": "PokéPit",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff1f7",
+  "theme_color": "#fff1f7",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
