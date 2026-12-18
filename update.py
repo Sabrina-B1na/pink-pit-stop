@@ -48,6 +48,30 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         except Exception as exc:
             print(k,type(exc).__name__,str(exc)[:200]); states[k]=states.get(k,'無資料').split('；')[0]+'；本次更新失敗，保留既有資料'
 data['news']=sorted(data['news'],key=lambda x:x['date'],reverse=True)[:100]
+# Retain previous successful boss roster if the source fails.
+try:
+    rr=j('https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/raids.json')
+    if not isinstance(rr,list) or not rr or not any(isinstance(x,dict) and x.get('combatPower') for x in rr): raise ValueError('invalid or empty raid roster')
+    data['raidBosses24']=rr;states['raidBosses24']='已同步 '+stamp
+except Exception as exc:
+    print('raidBosses24',type(exc).__name__,str(exc)[:100]);states['raidBosses24']=states.get('raidBosses24','無資料').split('；')[0]+'；本次更新失敗，保留既有資料'
+# Store both calendar years independently; never erase a previously fetched season on failure.
+calendar_years={}
+for race in data.get('calendarRaces24',[])+data.get('races',[]):
+    calendar_years.setdefault(str(race.get('season','')), {})[str(race.get('round',''))]=race
+cal_status=[]
+for yy in (year,year+1):
+    try:
+        if yy==target and data.get('races') and str(data['races'][0].get('season'))==str(yy) and '失敗' not in states.get('races',''):
+            result=data['races']
+        else: result=j(f'{base}{yy}/races/?limit=100')['MRData']['RaceTable']['Races']
+        if not result: raise ValueError('no published races')
+        calendar_years[str(yy)]={str(r['round']):r for r in result};cal_status.append(str(yy)+' 已同步')
+    except Exception as exc:
+        print('calendar',yy,type(exc).__name__,str(exc)[:100]);cal_status.append(str(yy)+' 未取得新資料（保留既有）')
+data['calendarRaces24']=[r for yy in (year,year+1) for r in calendar_years.get(str(yy),{}).values()]
+states['calendarRaces24']='；'.join(cal_status)+' · '+stamp
+
 
 PHOTO_FILES={
 'antonelli':('2025 Imola GP Kimi Antonelli (cropped).jpg','Kimi Antonelli · 2025 Imola'),
@@ -109,6 +133,7 @@ def add(t):
     if t and len(t.encode('utf-8'))<=480 and re.search('[A-Za-z]',t) and not re.search(r'[\u3400-\u9fff]',t):candidates.append(t)
 # Prioritize new event names, news headlines, actual RSS excerpts, then activity rules.
 for e in data.get('events',[]):add(e.get('name'))
+for x in data.get('raidBosses24',[]):add(x.get('name'))
 for n in data.get('news',[])[:40]:add(n.get('title'))
 for n in data.get('news',[])[:30]:add(n.get('excerpt'))
 def event_texts(x):
