@@ -1,0 +1,3340 @@
+{
+  "events": [
+    {
+      "eventID": "raidhour20261216",
+      "name": "Ho-Oh Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20261216/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": null,
+      "end": null,
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "minior-showers-geminids-2026",
+      "name": "Minior Showers: Geminids 2026",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/minior-showers-geminids-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+      "start": null,
+      "end": null,
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2026-12-17",
+      "name": "Bergmite Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2026-12-17T18:00:00.000",
+      "end": "2026-12-17T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Bergmite",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
+          "bonus": "2× Evolution XP",
+          "list": [
+            {
+              "name": "Bergmite",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "clone-special-raid-day-2026",
+      "name": "Clone Special Raid Day",
+      "eventType": "raid-day",
+      "heading": "Raid Day",
+      "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
+      "start": "2026-12-19T00:00:00.000",
+      "end": "2026-12-19T23:59:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "choose-your-path-daydream-destinations-2026-12-15",
+      "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+      "eventType": "choose-your-path",
+      "heading": "Choose Your Path",
+      "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+      "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+      "start": "2026-12-15T10:00:00.000",
+      "end": "2026-12-21T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-mondays-2026-12-21",
+      "name": "Dynamax Alolan Sandshrew during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2026-12-21/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2026-12-21T06:00:00.000",
+      "end": "2026-12-21T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
+      "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
+      "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+      "start": "2026-12-15T21:00:00.000Z",
+      "end": "2026-12-22T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "ho-oh-in-5-star-raid-battles-december-2026",
+      "name": "Ho-Oh in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
+      "start": "2026-12-16T06:00:00.000",
+      "end": "2026-12-22T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Ho-Oh",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Ho-Oh",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-skarmory-in-mega-raids-december-2026",
+      "name": "Mega Skarmory in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2026-12-16T06:00:00.000",
+      "end": "2026-12-22T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Skarmory",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega%20Skarmory.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Skarmory",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png"
+            },
+            {
+              "name": "Mega Skarmory",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny%20Mega%20Skarmory.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20261223",
+      "name": "Lugia Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20261223/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2026-12-23T18:00:00.000",
+      "end": "2026-12-23T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2026-12-24",
+      "name": "Delibird Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2026-12-24T18:00:00.000",
+      "end": "2026-12-24T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Delibird",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
+          "bonus": "2× Catch XP",
+          "list": [
+            {
+              "name": "Delibird",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "chingling-hatch-day-2026",
+      "name": "Chingling Hatch Day",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
+      "start": "2026-12-26T11:00:00.000",
+      "end": "2026-12-26T17:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "winter-holiday-2026",
+      "name": "Winter Holiday 2026",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/winter-holiday-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
+      "start": "2026-12-22T10:00:00.000",
+      "end": "2026-12-28T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "holiday-gift-timed-research",
+      "name": "Holiday Gift Timed Research",
+      "eventType": "timed-research",
+      "heading": "Timed Research",
+      "link": "https://leekduck.com/events/holiday-gift-timed-research/",
+      "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+      "start": "2026-12-25T00:00:00.000",
+      "end": "2026-12-28T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-mondays-2026-12-28",
+      "name": "Dynamax Magikarp during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2026-12-28/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2026-12-28T06:00:00.000",
+      "end": "2026-12-28T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition",
+      "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
+      "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+      "start": "2026-12-22T21:00:00.000Z",
+      "end": "2026-12-29T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "lugia-in-5-star-raid-battles-december-2026",
+      "name": "Lugia in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
+      "start": "2026-12-23T06:00:00.000",
+      "end": "2026-12-29T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Lugia",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Lugia",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-glalie-in-mega-raids-december-2026",
+      "name": "Mega Glalie in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2026-12-23T06:00:00.000",
+      "end": "2026-12-29T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Glalie",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Glalie",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_362_00_shiny.png"
+            },
+            {
+              "name": "Mega Glalie",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20261230",
+      "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20261230/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2026-12-30T18:00:00.000",
+      "end": "2026-12-30T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2026-12-31",
+      "name": "Plusle and Minun Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2026-12-31T18:00:00.000",
+      "end": "2026-12-31T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Plusle",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
+          "bonus": "2× Catch Candy",
+          "list": [
+            {
+              "name": "Plusle",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png"
+            },
+            {
+              "name": "Minun",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "duolingo-timed-research-2026",
+      "name": "Pokémon GO and Duolingo Timed Research",
+      "eventType": "timed-research",
+      "heading": "Timed Research",
+      "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
+      "start": "2026-11-17T10:00:00.000",
+      "end": "2026-12-31T23:59:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "january-communitydayclassic2027",
+      "name": "Treecko Community Day Classic",
+      "eventType": "community-day",
+      "heading": "Community Day",
+      "link": "https://leekduck.com/events/january-communitydayclassic2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
+      "start": "2027-01-02T14:00:00.000",
+      "end": "2027-01-02T17:00:00.000",
+      "extraData": {
+        "communityday": {
+          "spawns": [
+            {
+              "name": "Treecko",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png"
+            }
+          ],
+          "bonuses": [
+            {
+              "text": "Increased Spawns",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png"
+            },
+            {
+              "text": "3x Catch XP",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png"
+            },
+            {
+              "text": "3-hour Incense*",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/incense.png"
+            },
+            {
+              "text": "1-hour Lures**",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/lure.png"
+            }
+          ],
+          "bonusDisclaimers": [
+            "* Incense activated during the event lasts for three hours. This excludes Daily Adventure Incense.",
+            "** The one-hour Lure Module bonus runs from 2:00 p.m. to 9:00 p.m. local time."
+          ],
+          "shinies": [
+            {
+              "name": "Treecko",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png"
+            },
+            {
+              "name": "Grovyle",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_00_shiny.png"
+            },
+            {
+              "name": "Sceptile",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_254_00_shiny.png"
+            }
+          ],
+          "specialresearch": [
+            {
+              "name": "Treecko Community Day Classic (1/3)",
+              "step": 1,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Make 7 Nice Throws",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Make 5 Great Throws",
+                  "reward": {
+                    "text": "Lucky Egg ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Lucky%20Egg.png"
+                  }
+                },
+                {
+                  "text": "Make 5 Curveball Throws",
+                  "reward": {
+                    "text": "Incense ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Incense.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Treecko",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                },
+                {
+                  "text": "×50",
+                  "image": "https://cdn.leekduck.com/assets/img/candy/regular/252.png"
+                },
+                {
+                  "text": "×5",
+                  "image": "https://cdn.leekduck.com/assets/img/candy/xl/252.png"
+                }
+              ]
+            },
+            {
+              "name": "Treecko Community Day Classic (2/3)",
+              "step": 2,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Grovyle",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_253_00.png"
+                  }
+                },
+                {
+                  "text": "Use 3 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Use 5 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Charged TM ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Charged%20TM.png"
+                  }
+                },
+                {
+                  "text": "Use 7 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Silver Pinap Berry ×3",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Silver%20Pinap%20Berry.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Treecko",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                },
+                {
+                  "text": "×7500",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+                },
+                {
+                  "text": "×3",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png"
+                }
+              ]
+            },
+            {
+              "name": "Treecko Community Day Classic (3/3)",
+              "step": 3,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Sceptile",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_254_00.png"
+                  }
+                },
+                {
+                  "text": "Spin 3 PokéStops or Gyms",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Spin 5 PokéStops or Gyms",
+                  "reward": {
+                    "text": "Rocket Radar ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Rocket%20Radar.png"
+                  }
+                },
+                {
+                  "text": "Explore 1 km",
+                  "reward": {
+                    "text": "Premium Battle Pass ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Premium%20Battle%20Pass.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Treecko",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                },
+                {
+                  "text": "10000 XP",
+                  "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
+                },
+                {
+                  "text": "×1",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy%20XL.png"
+                }
+              ]
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": true
+        }
+      }
+    },
+    {
+      "eventID": "earn-xp-every-day",
+      "name": "Earn XP Every Day",
+      "eventType": "timed-research",
+      "heading": "Timed Research",
+      "link": "https://leekduck.com/events/earn-xp-every-day/",
+      "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+      "start": "2026-12-15T10:00:00.000",
+      "end": "2027-01-03T10:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "new-years-2027",
+      "name": "New Year's 2027",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/new-years-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
+      "start": "2026-12-29T10:00:00.000",
+      "end": "2027-01-04T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-mondays-2027-01-04",
+      "name": "Dynamax Roggenrola during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-04/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-04T06:00:00.000",
+      "end": "2027-01-04T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "go-pass-december-2026",
+      "name": "GO Pass: December",
+      "eventType": "go-pass",
+      "heading": "GO Pass",
+      "link": "https://leekduck.com/events/go-pass-december-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-01-go-pass-december-2026/go-pass-december-2026.jpg",
+      "start": "2026-12-01T10:00:00.000",
+      "end": "2027-01-05T10:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2",
+      "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
+      "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+      "start": "2026-12-29T21:00:00.000Z",
+      "end": "2027-01-05T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "shadow-dialga-in-shadow-raids-december-2026",
+      "name": "Shadow Dialga in Shadow Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg",
+      "start": "2026-12-02T06:00:00.000",
+      "end": "2027-01-05T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Dialga",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00.png",
+              "canBeShiny": false
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Dialga",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-falinks-in-mega-raids-december-2026",
+      "name": "Mega Falinks in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2026-12-30T06:00:00.000",
+      "end": "2027-01-05T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Falinks",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Falinks",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.s.icon.png"
+            },
+            {
+              "name": "Mega Falinks",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.s.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026",
+      "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landorus-go-tour.jpg",
+      "start": "2026-12-30T06:00:00.000",
+      "end": "2027-01-05T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Tornadus (Therian)",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
+              "canBeShiny": true
+            },
+            {
+              "name": "Thundurus (Therian)",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
+              "canBeShiny": true
+            },
+            {
+              "name": "Landorus (Therian)",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Tornadus (Therian)",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12_shiny.png"
+            },
+            {
+              "name": "Thundurus (Therian)",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12_shiny.png"
+            },
+            {
+              "name": "Landorus (Therian)",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20270106",
+      "name": "Mega Latios Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20270106/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-06T18:00:00.000",
+      "end": "2027-01-06T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2027-01-07",
+      "name": "Machop Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-07T18:00:00.000",
+      "end": "2027-01-07T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Machop",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+          "bonus": "2× Transfer Candy",
+          "list": [
+            {
+              "name": "Machop",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "froslass-super-mega-raid-day-2027",
+      "name": "Froslass Super Mega Raid Day",
+      "eventType": "raid-day",
+      "heading": "Raid Day",
+      "link": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
+      "start": "2027-01-09T14:00:00.000",
+      "end": "2027-01-09T17:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "winter-marathon-warming-up-2027",
+      "name": "Winter Marathon: Warming Up",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
+      "start": "2027-01-05T10:00:00.000",
+      "end": "2027-01-11T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-mondays-2027-01-11",
+      "name": "Dynamax Slowpoke during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-11/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-11T06:00:00.000",
+      "end": "2027-01-11T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition",
+      "name": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
+      "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+      "start": "2027-01-05T21:00:00.000Z",
+      "end": "2027-01-12T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-latios-in-mega-raids-january-2027",
+      "name": "Mega Latios in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+      "start": "2027-01-06T06:00:00.000",
+      "end": "2027-01-12T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Latios",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.icon.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Latios",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png"
+            },
+            {
+              "name": "Mega Latios",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.s.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20270113",
+      "name": "Mega Latias Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20270113/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-13T18:00:00.000",
+      "end": "2027-01-13T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2027-01-14",
+      "name": "Shroomish Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-14T18:00:00.000",
+      "end": "2027-01-14T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Shroomish",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
+          "bonus": "2× Catch Stardust",
+          "list": [
+            {
+              "name": "Shroomish",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemon-x-adidas-2026",
+      "name": "adidas × Pokémon Timed Research",
+      "eventType": "research",
+      "heading": "Research",
+      "link": "https://leekduck.com/events/pokemon-x-adidas-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemon-x-adidas-2026.jpg",
+      "start": "2026-09-25T10:00:00.000",
+      "end": "2027-01-15T20:00:00.000",
+      "extraData": {
+        "promocodes": [
+          "ADIDASxPOKEMON"
+        ],
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "january-communityday2027",
+      "name": "Charcadet Community Day",
+      "eventType": "community-day",
+      "heading": "Community Day",
+      "link": "https://leekduck.com/events/january-communityday2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
+      "start": "2027-01-16T14:00:00.000",
+      "end": "2027-01-16T17:00:00.000",
+      "extraData": {
+        "communityday": {
+          "spawns": [
+            {
+              "name": "Charcadet",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png"
+            }
+          ],
+          "bonuses": [
+            {
+              "text": "Increased Spawns",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png"
+            },
+            {
+              "text": "3x Catch Stardust",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust3x.png"
+            },
+            {
+              "text": "2x Catch Candy",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png"
+            },
+            {
+              "text": "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candyxl.png"
+            },
+            {
+              "text": "3-hour Incense",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/incense.png"
+            },
+            {
+              "text": "1-hour Lures*",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/lure.png"
+            },
+            {
+              "text": "One additional Special Trade for a maximum of two for the day*",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/trade.png"
+            },
+            {
+              "text": "50% less Stardust for trades*",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png"
+            }
+          ],
+          "bonusDisclaimers": [
+            "* The one-hour Lure Module bonus and both trade bonuses run until <strong>9:00 p.m. local time</strong>.",
+            "The three-hour Incense bonus excludes Daily Adventure Incense. Take a few snapshots during Community Day for a surprise."
+          ],
+          "shinies": [
+            {
+              "name": "Charcadet",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.s.icon.png"
+            },
+            {
+              "name": "Armarouge",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm936.s.icon.png"
+            },
+            {
+              "name": "Ceruledge",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm937.s.icon.png"
+            }
+          ],
+          "specialresearch": [
+            {
+              "name": "Charcadet Community Day (1/3)",
+              "step": 1,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  }
+                },
+                {
+                  "text": "Make 7 Nice Throws",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Make 5 Great Throws",
+                  "reward": {
+                    "text": "Star Piece ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Star%20Piece.png"
+                  }
+                },
+                {
+                  "text": "Make 5 Curveball Throws",
+                  "reward": {
+                    "text": "Incense ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Incense.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Charcadet",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                },
+                {
+                  "text": "×50",
+                  "image": "https://cdn.leekduck.com/assets/img/candy/regular/935.png"
+                },
+                {
+                  "text": "×5",
+                  "image": "https://cdn.leekduck.com/assets/img/candy/xl/935.png"
+                }
+              ]
+            },
+            {
+              "name": "Charcadet Community Day (2/3)",
+              "step": 2,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Armarouge",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm936.icon.png"
+                  }
+                },
+                {
+                  "text": "Use 3 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Use 5 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Charged TM ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Charged%20TM.png"
+                  }
+                },
+                {
+                  "text": "Use 7 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Silver Pinap Berry ×3",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Silver%20Pinap%20Berry.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Charcadet",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                },
+                {
+                  "text": "×7500",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+                },
+                {
+                  "text": "×3",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png"
+                }
+              ]
+            },
+            {
+              "name": "Charcadet Community Day (3/3)",
+              "step": 3,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Charcadet",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Ceruledge",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm937.icon.png"
+                  }
+                },
+                {
+                  "text": "Spin 3 PokéStops or Gyms",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Spin 5 PokéStops or Gyms",
+                  "reward": {
+                    "text": "Rocket Radar ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Rocket%20Radar.png"
+                  }
+                },
+                {
+                  "text": "Explore 1 km",
+                  "reward": {
+                    "text": "Premium Battle Pass ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Premium%20Battle%20Pass.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Charcadet",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm935.icon.png"
+                },
+                {
+                  "text": "10000 XP",
+                  "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
+                },
+                {
+                  "text": "×1",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy%20XL.png"
+                }
+              ]
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "choose-your-path-daydream-destinations-2027-01-12",
+      "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
+      "eventType": "choose-your-path",
+      "heading": "Choose Your Path",
+      "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+      "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+      "start": "2027-01-12T10:00:00.000",
+      "end": "2027-01-18T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-mondays-2027-01-18",
+      "name": "Dynamax Mareanie during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-18/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-18T06:00:00.000",
+      "end": "2027-01-18T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition",
+      "name": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
+      "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+      "start": "2027-01-12T21:00:00.000Z",
+      "end": "2027-01-19T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-latias-in-mega-raids-january-2027",
+      "name": "Mega Latias in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+      "start": "2027-01-13T06:00:00.000",
+      "end": "2027-01-19T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Latias",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.icon.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Latias",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png"
+            },
+            {
+              "name": "Mega Latias",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.s.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20270120",
+      "name": "Raikou, Entei, and Suicune Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20270120/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-20T18:00:00.000",
+      "end": "2027-01-20T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2027-01-21",
+      "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-21T18:00:00.000",
+      "end": "2027-01-21T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Goldeen",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+          "bonus": "2× Evolution XP",
+          "list": [
+            {
+              "name": "Goldeen",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png"
+            },
+            {
+              "name": "Remoraid",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png"
+            },
+            {
+              "name": "Finneon",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-battle-day-january-2027",
+      "name": "Max Battle Day",
+      "eventType": "max-battles",
+      "heading": "Max Battles",
+      "link": "https://leekduck.com/events/max-battle-day-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "start": "2027-01-23T14:00:00.000",
+      "end": "2027-01-23T17:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gone-fishing-2027",
+      "name": "Gone Fishing",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/gone-fishing-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "start": "2027-01-19T10:00:00.000",
+      "end": "2027-01-25T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-mondays-2027-01-25",
+      "name": "Dynamax Trapinch during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-25/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-25T06:00:00.000",
+      "end": "2027-01-25T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_master-league-mega-edition_master-league",
+      "name": "Master League: Mega Edition and Master League | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
+      "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+      "start": "2027-01-19T21:00:00.000Z",
+      "end": "2027-01-26T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-mawile-in-mega-raids-january-2027",
+      "name": "Mega Mawile in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2027-01-20T06:00:00.000",
+      "end": "2027-01-26T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Mawile",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Mawile",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_00_shiny.png"
+            },
+            {
+              "name": "Mega Mawile",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+      "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
+      "start": "2027-01-20T06:00:00.000",
+      "end": "2027-01-26T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Raikou",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
+              "canBeShiny": true
+            },
+            {
+              "name": "Entei",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
+              "canBeShiny": true
+            },
+            {
+              "name": "Suicune",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Raikou",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00_shiny.png"
+            },
+            {
+              "name": "Entei",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00_shiny.png"
+            },
+            {
+              "name": "Suicune",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20270127",
+      "name": "Reshiram Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20270127/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-27T18:00:00.000",
+      "end": "2027-01-27T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2027-01-28",
+      "name": "Stunky Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-28T18:00:00.000",
+      "end": "2027-01-28T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Stunky",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
+          "bonus": "2× Catch XP",
+          "list": [
+            {
+              "name": "Stunky",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "super-mega-raid-day-january-30-2027",
+      "name": "Super Mega Raid Day",
+      "eventType": "raid-day",
+      "heading": "Raid Day",
+      "link": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "start": "2027-01-30T14:00:00.000",
+      "end": "2027-01-30T17:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "choose-your-path-daydream-destinations-2027-01-26",
+      "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+      "eventType": "choose-your-path",
+      "heading": "Choose Your Path",
+      "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
+      "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+      "start": "2027-01-26T10:00:00.000",
+      "end": "2027-02-01T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3",
+      "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
+      "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+      "start": "2027-01-26T21:00:00.000Z",
+      "end": "2027-02-02T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "shadow-palkia-in-shadow-raids-january-2027",
+      "name": "Shadow Palkia in Shadow Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
+      "start": "2027-01-06T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Palkia",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png",
+              "canBeShiny": false
+            }
+          ],
+          "shinies": []
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-steelix-in-mega-raids-january-2027",
+      "name": "Mega Steelix in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2027-01-27T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Steelix",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.icon.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Steelix",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_208_00_shiny.png"
+            },
+            {
+              "name": "Mega Steelix",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.s.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "reshiram-in-5-star-raid-battles-january-2027",
+      "name": "Reshiram in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+      "start": "2027-01-27T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Reshiram",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Reshiram",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "february-communityday2027",
+      "name": "February Community Day",
+      "eventType": "community-day",
+      "heading": "Community Day",
+      "link": "https://leekduck.com/events/february-communityday2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+      "start": "2027-02-06T14:00:00.000",
+      "end": "2027-02-06T17:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_great-league-mega-edition_master-league",
+      "name": "Great League: Mega Edition and Master League | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
+      "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+      "start": "2027-02-02T21:00:00.000Z",
+      "end": "2027-02-09T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raid-day-february-2027",
+      "name": "Raid Day",
+      "eventType": "raid-day",
+      "heading": "Raid Day",
+      "link": "https://leekduck.com/events/raid-day-february-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "start": "2027-02-13T14:00:00.000",
+      "end": "2027-02-13T17:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup",
+      "name": "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
+      "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+      "start": "2027-02-09T21:00:00.000Z",
+      "end": "2027-02-16T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemon-go-tour-alola-kaohsiung-2027",
+      "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+      "eventType": "pokemon-go-tour",
+      "heading": "Pokémon GO Tour",
+      "link": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
+      "start": "2027-02-19T01:00:00.000Z",
+      "end": "2027-02-21T09:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+      "name": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+      "eventType": "pokemon-go-tour",
+      "heading": "Pokémon GO Tour",
+      "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1",
+      "start": "2027-02-19T09:00:00.000Z",
+      "end": "2027-02-21T11:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemon-go-tour-alola-los-angeles-2027",
+      "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
+      "eventType": "pokemon-go-tour",
+      "heading": "Pokémon GO Tour",
+      "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-angeles-2027.jpg",
+      "start": "2027-02-19T17:00:00.000Z",
+      "end": "2027-02-22T01:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "choose-your-path-daydream-destinations-2027-02-16",
+      "name": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+      "eventType": "choose-your-path",
+      "heading": "Choose Your Path",
+      "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
+      "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+      "start": "2027-02-16T10:00:00.000",
+      "end": "2027-02-21T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+      "name": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+      "eventType": "pokemon-go-tour",
+      "heading": "Pokémon GO Tour",
+      "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
+      "start": "2027-02-20T02:00:00.000Z",
+      "end": "2027-02-22T04:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup",
+      "name": "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
+      "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+      "start": "2027-02-16T21:00:00.000Z",
+      "end": "2027-02-23T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemon-go-tour-alola-global-2027",
+      "name": "Pokémon GO Tour: Alola - Global 2027",
+      "eventType": "pokemon-go-tour",
+      "heading": "Pokémon GO Tour",
+      "link": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
+      "start": "2027-02-27T10:00:00.000",
+      "end": "2027-02-28T18:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "season-25-daydream-destinations",
+      "name": "Daydream Destinations",
+      "eventType": "season",
+      "heading": "Season",
+      "link": "https://leekduck.com/events/season-25-daydream-destinations/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-01-season-25-daydream-destinations/season-25-daydream-destinations.jpg",
+      "start": "2026-12-01T10:00:00.000",
+      "end": "2027-03-01T10:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition",
+      "name": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+      "eventType": "go-battle-league",
+      "heading": "GO Battle League",
+      "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
+      "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+      "start": "2027-02-23T21:00:00.000Z",
+      "end": "2027-03-02T21:00:00.000Z",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "minior-showers-eta-aquariids-2027",
+      "name": "Minior Showers: Eta Aquariids 2027",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+      "start": "2027-05-03T17:00:00.000",
+      "end": "2027-05-08T23:59:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "minior-showers-southern-delta-aquariids-2027",
+      "name": "Minior Showers: Southern Delta Aquariids 2027",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+      "start": "2027-07-28T17:00:00.000",
+      "end": "2027-08-02T23:59:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "minior-showers-perseids-2027",
+      "name": "Minior Showers: Perseids 2027",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/minior-showers-perseids-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+      "start": "2027-08-10T17:00:00.000",
+      "end": "2027-08-15T23:59:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    }
+  ],
+  "races": [],
+  "drivers": [
+    {
+      "position": "1",
+      "positionText": "1",
+      "points": "442",
+      "wins": "10",
+      "Driver": {
+        "driverId": "antonelli",
+        "permanentNumber": "12",
+        "code": "ANT",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Kimi_Antonelli",
+        "givenName": "Andrea Kimi",
+        "familyName": "Antonelli",
+        "dateOfBirth": "2006-08-25",
+        "nationality": "Italian"
+      },
+      "Constructors": [
+        {
+          "constructorId": "mercedes",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+          "name": "Mercedes",
+          "nationality": "German"
+        }
+      ]
+    },
+    {
+      "position": "2",
+      "positionText": "2",
+      "points": "341",
+      "wins": "5",
+      "Driver": {
+        "driverId": "max_verstappen",
+        "permanentNumber": "3",
+        "code": "VER",
+        "url": "http://en.wikipedia.org/wiki/Max_Verstappen",
+        "givenName": "Max",
+        "familyName": "Verstappen",
+        "dateOfBirth": "1997-09-30",
+        "nationality": "Dutch"
+      },
+      "Constructors": [
+        {
+          "constructorId": "red_bull",
+          "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+          "name": "Red Bull",
+          "nationality": "Austrian"
+        }
+      ]
+    },
+    {
+      "position": "3",
+      "positionText": "3",
+      "points": "294",
+      "wins": "3",
+      "Driver": {
+        "driverId": "russell",
+        "permanentNumber": "63",
+        "code": "RUS",
+        "url": "http://en.wikipedia.org/wiki/George_Russell_(racing_driver)",
+        "givenName": "George",
+        "familyName": "Russell",
+        "dateOfBirth": "1998-02-15",
+        "nationality": "British"
+      },
+      "Constructors": [
+        {
+          "constructorId": "mercedes",
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+          "name": "Mercedes",
+          "nationality": "German"
+        }
+      ]
+    },
+    {
+      "position": "4",
+      "positionText": "4",
+      "points": "284",
+      "wins": "3",
+      "Driver": {
+        "driverId": "norris",
+        "permanentNumber": "1",
+        "code": "NOR",
+        "url": "http://en.wikipedia.org/wiki/Lando_Norris",
+        "givenName": "Lando",
+        "familyName": "Norris",
+        "dateOfBirth": "1999-11-13",
+        "nationality": "British"
+      },
+      "Constructors": [
+        {
+          "constructorId": "mclaren",
+          "url": "https://en.wikipedia.org/wiki/McLaren",
+          "name": "McLaren",
+          "nationality": "British"
+        }
+      ]
+    },
+    {
+      "position": "5",
+      "positionText": "5",
+      "points": "283",
+      "wins": "1",
+      "Driver": {
+        "driverId": "hamilton",
+        "permanentNumber": "44",
+        "code": "HAM",
+        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
+        "givenName": "Lewis",
+        "familyName": "Hamilton",
+        "dateOfBirth": "1985-01-07",
+        "nationality": "British"
+      },
+      "Constructors": [
+        {
+          "constructorId": "ferrari",
+          "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+          "name": "Ferrari",
+          "nationality": "Italian"
+        }
+      ]
+    },
+    {
+      "position": "6",
+      "positionText": "6",
+      "points": "262",
+      "wins": "1",
+      "Driver": {
+        "driverId": "leclerc",
+        "permanentNumber": "16",
+        "code": "LEC",
+        "url": "http://en.wikipedia.org/wiki/Charles_Leclerc",
+        "givenName": "Charles",
+        "familyName": "Leclerc",
+        "dateOfBirth": "1997-10-16",
+        "nationality": "Monegasque"
+      },
+      "Constructors": [
+        {
+          "constructorId": "ferrari",
+          "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+          "name": "Ferrari",
+          "nationality": "Italian"
+        }
+      ]
+    },
+    {
+      "position": "7",
+      "positionText": "7",
+      "points": "200",
+      "wins": "0",
+      "Driver": {
+        "driverId": "piastri",
+        "permanentNumber": "81",
+        "code": "PIA",
+        "url": "http://en.wikipedia.org/wiki/Oscar_Piastri",
+        "givenName": "Oscar",
+        "familyName": "Piastri",
+        "dateOfBirth": "2001-04-06",
+        "nationality": "Australian"
+      },
+      "Constructors": [
+        {
+          "constructorId": "mclaren",
+          "url": "https://en.wikipedia.org/wiki/McLaren",
+          "name": "McLaren",
+          "nationality": "British"
+        }
+      ]
+    },
+    {
+      "position": "8",
+      "positionText": "8",
+      "points": "130",
+      "wins": "0",
+      "Driver": {
+        "driverId": "hadjar",
+        "permanentNumber": "6",
+        "code": "HAD",
+        "url": "https://en.wikipedia.org/wiki/Isack_Hadjar",
+        "givenName": "Isack",
+        "familyName": "Hadjar",
+        "dateOfBirth": "2004-09-28",
+        "nationality": "French"
+      },
+      "Constructors": [
+        {
+          "constructorId": "red_bull",
+          "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+          "name": "Red Bull",
+          "nationality": "Austrian"
+        }
+      ]
+    },
+    {
+      "position": "9",
+      "positionText": "9",
+      "points": "91",
+      "wins": "0",
+      "Driver": {
+        "driverId": "lawson",
+        "permanentNumber": "30",
+        "code": "LAW",
+        "url": "http://en.wikipedia.org/wiki/Liam_Lawson",
+        "givenName": "Liam",
+        "familyName": "Lawson",
+        "dateOfBirth": "2002-02-11",
+        "nationality": "New Zealander"
+      },
+      "Constructors": [
+        {
+          "constructorId": "rb",
+          "url": "https://en.wikipedia.org/wiki/Racing_Bulls",
+          "name": "RB F1 Team",
+          "nationality": "Italian"
+        },
+        {
+          "constructorId": "red_bull",
+          "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+          "name": "Red Bull",
+          "nationality": "Austrian"
+        }
+      ]
+    },
+    {
+      "position": "10",
+      "positionText": "10",
+      "points": "54",
+      "wins": "0",
+      "Driver": {
+        "driverId": "gasly",
+        "permanentNumber": "10",
+        "code": "GAS",
+        "url": "http://en.wikipedia.org/wiki/Pierre_Gasly",
+        "givenName": "Pierre",
+        "familyName": "Gasly",
+        "dateOfBirth": "1996-02-07",
+        "nationality": "French"
+      },
+      "Constructors": [
+        {
+          "constructorId": "alpine",
+          "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+          "name": "Alpine F1 Team",
+          "nationality": "French"
+        }
+      ]
+    },
+    {
+      "position": "11",
+      "positionText": "11",
+      "points": "38",
+      "wins": "0",
+      "Driver": {
+        "driverId": "arvid_lindblad",
+        "permanentNumber": "41",
+        "code": "LIN",
+        "url": "https://en.wikipedia.org/wiki/Arvid_Lindblad",
+        "givenName": "Arvid",
+        "familyName": "Lindblad",
+        "dateOfBirth": "2007-08-08",
+        "nationality": "British"
+      },
+      "Constructors": [
+        {
+          "constructorId": "rb",
+          "url": "https://en.wikipedia.org/wiki/Racing_Bulls",
+          "name": "RB F1 Team",
+          "nationality": "Italian"
+        }
+      ]
+    },
+    {
+      "position": "12",
+      "positionText": "12",
+      "points": "35",
+      "wins": "0",
+      "Driver": {
+        "driverId": "colapinto",
+        "permanentNumber": "43",
+        "code": "COL",
+        "url": "http://en.wikipedia.org/wiki/Franco_Colapinto",
+        "givenName": "Franco",
+        "familyName": "Colapinto",
+        "dateOfBirth": "2003-05-27",
+        "nationality": "Argentine"
+      },
+      "Constructors": [
+        {
+          "constructorId": "alpine",
+          "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+          "name": "Alpine F1 Team",
+          "nationality": "French"
+        }
+      ]
+    },
+    {
+      "position": "13",
+      "positionText": "13",
+      "points": "24",
+      "wins": "0",
+      "Driver": {
+        "driverId": "bearman",
+        "permanentNumber": "87",
+        "code": "BEA",
+        "url": "http://en.wikipedia.org/wiki/Oliver_Bearman",
+        "givenName": "Oliver",
+        "familyName": "Bearman",
+        "dateOfBirth": "2005-05-08",
+        "nationality": "British"
+      },
+      "Constructors": [
+        {
+          "constructorId": "haas",
+          "url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+          "name": "Haas F1 Team",
+          "nationality": "American"
+        }
+      ]
+    },
+    {
+      "position": "14",
+      "positionText": "14",
+      "points": "15",
+      "wins": "0",
+      "Driver": {
+        "driverId": "bortoleto",
+        "permanentNumber": "5",
+        "code": "BOR",
+        "url": "https://en.wikipedia.org/wiki/Gabriel_Bortoleto",
+        "givenName": "Gabriel",
+        "familyName": "Bortoleto",
+        "dateOfBirth": "2004-10-14",
+        "nationality": "Brazilian"
+      },
+      "Constructors": [
+        {
+          "constructorId": "audi",
+          "url": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
+          "name": "Audi",
+          "nationality": "German"
+        }
+      ]
+    },
+    {
+      "position": "15",
+      "positionText": "15",
+      "points": "14",
+      "wins": "0",
+      "Driver": {
+        "driverId": "hulkenberg",
+        "permanentNumber": "27",
+        "code": "HUL",
+        "url": "http://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg",
+        "givenName": "Nico",
+        "familyName": "Hülkenberg",
+        "dateOfBirth": "1987-08-19",
+        "nationality": "German"
+      },
+      "Constructors": [
+        {
+          "constructorId": "audi",
+          "url": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
+          "name": "Audi",
+          "nationality": "German"
+        }
+      ]
+    },
+    {
+      "position": "16",
+      "positionText": "16",
+      "points": "11",
+      "wins": "0",
+      "Driver": {
+        "driverId": "sainz",
+        "permanentNumber": "55",
+        "code": "SAI",
+        "url": "http://en.wikipedia.org/wiki/Carlos_Sainz_Jr.",
+        "givenName": "Carlos",
+        "familyName": "Sainz",
+        "dateOfBirth": "1994-09-01",
+        "nationality": "Spanish"
+      },
+      "Constructors": [
+        {
+          "constructorId": "williams",
+          "url": "https://en.wikipedia.org/wiki/Williams_Racing",
+          "name": "Williams",
+          "nationality": "British"
+        }
+      ]
+    },
+    {
+      "position": "17",
+      "positionText": "17",
+      "points": "7",
+      "wins": "0",
+      "Driver": {
+        "driverId": "ocon",
+        "permanentNumber": "31",
+        "code": "OCO",
+        "url": "http://en.wikipedia.org/wiki/Esteban_Ocon",
+        "givenName": "Esteban",
+        "familyName": "Ocon",
+        "dateOfBirth": "1996-09-17",
+        "nationality": "French"
+      },
+      "Constructors": [
+        {
+          "constructorId": "haas",
+          "url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+          "name": "Haas F1 Team",
+          "nationality": "American"
+        }
+      ]
+    },
+    {
+      "position": "18",
+      "positionText": "18",
+      "points": "7",
+      "wins": "0",
+      "Driver": {
+        "driverId": "alonso",
+        "permanentNumber": "14",
+        "code": "ALO",
+        "url": "http://en.wikipedia.org/wiki/Fernando_Alonso",
+        "givenName": "Fernando",
+        "familyName": "Alonso",
+        "dateOfBirth": "1981-07-29",
+        "nationality": "Spanish"
+      },
+      "Constructors": [
+        {
+          "constructorId": "aston_martin",
+          "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+          "name": "Aston Martin",
+          "nationality": "British"
+        }
+      ]
+    },
+    {
+      "position": "19",
+      "positionText": "19",
+      "points": "5",
+      "wins": "0",
+      "Driver": {
+        "driverId": "albon",
+        "permanentNumber": "23",
+        "code": "ALB",
+        "url": "http://en.wikipedia.org/wiki/Alexander_Albon",
+        "givenName": "Alexander",
+        "familyName": "Albon",
+        "dateOfBirth": "1996-03-23",
+        "nationality": "Thai"
+      },
+      "Constructors": [
+        {
+          "constructorId": "williams",
+          "url": "https://en.wikipedia.org/wiki/Williams_Racing",
+          "name": "Williams",
+          "nationality": "British"
+        }
+      ]
+    },
+    {
+      "position": "20",
+      "positionText": "20",
+      "points": "1",
+      "wins": "0",
+      "Driver": {
+        "driverId": "tsunoda",
+        "permanentNumber": "22",
+        "code": "TSU",
+        "url": "http://en.wikipedia.org/wiki/Yuki_Tsunoda",
+        "givenName": "Yuki",
+        "familyName": "Tsunoda",
+        "dateOfBirth": "2000-05-11",
+        "nationality": "Japanese"
+      },
+      "Constructors": [
+        {
+          "constructorId": "rb",
+          "url": "https://en.wikipedia.org/wiki/Racing_Bulls",
+          "name": "RB F1 Team",
+          "nationality": "Italian"
+        }
+      ]
+    },
+    {
+      "position": "21",
+      "positionText": "21",
+      "points": "1",
+      "wins": "0",
+      "Driver": {
+        "driverId": "ryo_hirakawa",
+        "permanentNumber": "50",
+        "code": "HIR",
+        "url": "https://en.wikipedia.org/wiki/Ryo_Hirakawa",
+        "givenName": "Ryo",
+        "familyName": "Hirakawa",
+        "dateOfBirth": "1994-03-07",
+        "nationality": "Japanese"
+      },
+      "Constructors": [
+        {
+          "constructorId": "haas",
+          "url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+          "name": "Haas F1 Team",
+          "nationality": "American"
+        }
+      ]
+    },
+    {
+      "position": "22",
+      "positionText": "22",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "stroll",
+        "permanentNumber": "18",
+        "code": "STR",
+        "url": "http://en.wikipedia.org/wiki/Lance_Stroll",
+        "givenName": "Lance",
+        "familyName": "Stroll",
+        "dateOfBirth": "1998-10-29",
+        "nationality": "Canadian"
+      },
+      "Constructors": [
+        {
+          "constructorId": "aston_martin",
+          "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+          "name": "Aston Martin",
+          "nationality": "British"
+        }
+      ]
+    },
+    {
+      "position": "23",
+      "positionText": "23",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "bottas",
+        "permanentNumber": "77",
+        "code": "BOT",
+        "url": "http://en.wikipedia.org/wiki/Valtteri_Bottas",
+        "givenName": "Valtteri",
+        "familyName": "Bottas",
+        "dateOfBirth": "1989-08-28",
+        "nationality": "Finnish"
+      },
+      "Constructors": [
+        {
+          "constructorId": "cadillac",
+          "url": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+          "name": "Cadillac F1 Team",
+          "nationality": "American"
+        }
+      ]
+    },
+    {
+      "position": "24",
+      "positionText": "24",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "perez",
+        "permanentNumber": "11",
+        "code": "PER",
+        "url": "http://en.wikipedia.org/wiki/Sergio_P%C3%A9rez",
+        "givenName": "Sergio",
+        "familyName": "Pérez",
+        "dateOfBirth": "1990-01-26",
+        "nationality": "Mexican"
+      },
+      "Constructors": [
+        {
+          "constructorId": "cadillac",
+          "url": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+          "name": "Cadillac F1 Team",
+          "nationality": "American"
+        }
+      ]
+    },
+    {
+      "position": "25",
+      "positionText": "25",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "rafael_camara",
+        "permanentNumber": "51",
+        "code": "CAM",
+        "url": "https://en.wikipedia.org/wiki/Rafael_C%C3%A2mara",
+        "givenName": "Rafael",
+        "familyName": "Camara",
+        "dateOfBirth": "2005-05-05",
+        "nationality": "Brazilian"
+      },
+      "Constructors": [
+        {
+          "constructorId": "haas",
+          "url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+          "name": "Haas F1 Team",
+          "nationality": "American"
+        }
+      ]
+    }
+  ],
+  "constructors": [
+    {
+      "position": "1",
+      "positionText": "1",
+      "points": "736",
+      "wins": "13",
+      "Constructor": {
+        "constructorId": "mercedes",
+        "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+        "name": "Mercedes",
+        "nationality": "German"
+      }
+    },
+    {
+      "position": "2",
+      "positionText": "2",
+      "points": "545",
+      "wins": "2",
+      "Constructor": {
+        "constructorId": "ferrari",
+        "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      }
+    },
+    {
+      "position": "3",
+      "positionText": "3",
+      "points": "485",
+      "wins": "5",
+      "Constructor": {
+        "constructorId": "red_bull",
+        "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+        "name": "Red Bull",
+        "nationality": "Austrian"
+      }
+    },
+    {
+      "position": "4",
+      "positionText": "4",
+      "points": "484",
+      "wins": "3",
+      "Constructor": {
+        "constructorId": "mclaren",
+        "url": "https://en.wikipedia.org/wiki/McLaren",
+        "name": "McLaren",
+        "nationality": "British"
+      }
+    },
+    {
+      "position": "5",
+      "positionText": "5",
+      "points": "116",
+      "wins": "0",
+      "Constructor": {
+        "constructorId": "rb",
+        "url": "https://en.wikipedia.org/wiki/Racing_Bulls",
+        "name": "RB F1 Team",
+        "nationality": "Italian"
+      }
+    },
+    {
+      "position": "6",
+      "positionText": "6",
+      "points": "89",
+      "wins": "0",
+      "Constructor": {
+        "constructorId": "alpine",
+        "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+        "name": "Alpine F1 Team",
+        "nationality": "French"
+      }
+    },
+    {
+      "position": "7",
+      "positionText": "7",
+      "points": "32",
+      "wins": "0",
+      "Constructor": {
+        "constructorId": "haas",
+        "url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+        "name": "Haas F1 Team",
+        "nationality": "American"
+      }
+    },
+    {
+      "position": "8",
+      "positionText": "8",
+      "points": "29",
+      "wins": "0",
+      "Constructor": {
+        "constructorId": "audi",
+        "url": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
+        "name": "Audi",
+        "nationality": "German"
+      }
+    },
+    {
+      "position": "9",
+      "positionText": "9",
+      "points": "16",
+      "wins": "0",
+      "Constructor": {
+        "constructorId": "williams",
+        "url": "https://en.wikipedia.org/wiki/Williams_Racing",
+        "name": "Williams",
+        "nationality": "British"
+      }
+    },
+    {
+      "position": "10",
+      "positionText": "10",
+      "points": "7",
+      "wins": "0",
+      "Constructor": {
+        "constructorId": "aston_martin",
+        "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+        "name": "Aston Martin",
+        "nationality": "British"
+      }
+    },
+    {
+      "position": "11",
+      "positionText": "11",
+      "points": "0",
+      "wins": "0",
+      "Constructor": {
+        "constructorId": "cadillac",
+        "url": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+        "name": "Cadillac F1 Team",
+        "nationality": "American"
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
+      "link": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T19:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit",
+      "link": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T18:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\"",
+      "link": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T17:29:23+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
+      "link": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T17:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Max Verstappen moved to tears by Gianpiero Lambiase farewell video",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T16:54:24+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars",
+      "link": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T16:17:38+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
+      "link": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T15:49:11+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari",
+      "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
+      "link": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T12:58:12+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
+      "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T12:33:22+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Will Audi’s 2027 F1 season actually be a write-off?",
+      "link": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T11:47:44+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
+      "link": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T11:05:28+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff",
+      "link": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T11:02:26+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner",
+      "link": "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-17T10:35:19+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xXzN6SDUwTlBtWkVGaXE3SjN1ZlBKMFlRY3l6S2pWNERrWVFFWHMwTVgtTmdGdlFSME5aQmR1OHJfOEtZdlJlcGMtbXF4M1ZKTFc4dGp3RjRiRXdpNE1VRQ?oc=5",
+      "date": "2026-12-17T08:23:37+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hWjNuMDVPSlBSNlhUX0NXVWNpcS1uVkhDSDBGOVZVUmhfLVBRVWFma3JwVnJqRzhwbHJsbnJsV1ZRdnlYcG83NW42QVZZaHNiWWFrUkN2a3FhUlYzSUI5Y2hHQjRQU2dROFE?oc=5",
+      "date": "2026-12-17T07:46:50+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYS19qeTQ3aVFDYnluVnJtUDZMNnhNdE9HcHUyLTQySFJGVVRSamhyYVdoMmlEOUNKRzIyT2dBczRiZERhakRqU3ozTFBhTDVlbnp4SWxIS0RPRjlBMW11VFJfTUo3ZUNCcWc?oc=5",
+      "date": "2026-12-16T23:40:44+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56UDBFZ3JXallHOUJ0VTRoM2tLZEtrT3pSU2JqelQ5RmtSdGxfMWJlb1NjMUN2bHFRbEFBb2xpUndfaF9EQ2RWZzJLa0M5RjhVMUU3bWQ1Qm1pdFdwVWhuVg?oc=5",
+      "date": "2026-12-16T19:02:20+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
+      "link": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T17:24:23+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
+      "link": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T17:07:40+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Ferrari reveals name and launch date for 2027 F1 car",
+      "link": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T17:01:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+      "link": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T16:53:58+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
+      "link": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T15:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
+      "link": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T12:53:37+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Toto Wolff dislikes team orders: “That shines a shadow onto a championship”",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T11:04:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jMjd6S2FEdDZGVFYyVnZVZV9DWG9PNkRnV1VJWV9ac3BZU25FSkpyYXNrUi1VUUhhWlh4XzVxWVpVZl95VUM5QW96aDZUQW9JMEg5cFhHcDRfcTcxNXY4SFJ3dmZKSkJBcnc?oc=5",
+      "date": "2026-12-16T11:03:45+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "Why Ferrari's deficit in F1 is not just about power",
+      "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T09:37:13+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CS1NHY0w3ek9ZR0M2eWFGVnZEbDFWNzVYalVRZlY3blZKSFU5dGhWUVRUSUh1bGVPbmg0cVZvYU92LWR5NVRWZkZhZUd0NHZpTnRCcmd3Q0Ryd0x3UXpN?oc=5",
+      "date": "2026-12-16T03:34:09+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+      "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T00:40:18+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+      "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-16T00:30:16+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9keF9OX2oyb3hDWHl4Y1VlVm1wNEFXM0FpN0hZUFp1elIwaDlIODFnTlRxRWlGaVhoSjlObW9rZkFGR2NEbHd3anEwbU1ITk5MZjFmUzRzelhrTWJoM2Zub3NkMVk2MmxLelE?oc=5",
+      "date": "2026-12-16T00:01:11+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "Cadillac F1 overhaul continues as  Marc Hynes and Pat Symonds leave",
+      "link": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T19:46:11+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yZ1Z6ZFZzY0tWSTFxZWhNOHBqZUxkRVRvUGl4eW01Q2xNWmJnalpjNnJsVjZRckt5Z0hKYmNiOTVxcjBFN3pzeFpYNmtlamtnSmdkajBJaEd1N3VaLUFCNFZJd1VUc3FYYmc?oc=5",
+      "date": "2026-12-15T19:45:54+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MeUZUaS1yNVhrUmQ3LU1YVmJzN0Z5ZWlOS2pOTGNoZ1FzX3g3RUROMnhNeUlkUzlzNDh4b0JPV05ycmNGQTg1bGtCRU5OVFJIcjRaZnlyVDdTU19QeVA5dUlSVnRSOGxRdVE?oc=5",
+      "date": "2026-12-15T18:49:38+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2LU5kTDRRRGE5eDJLUXBQVGM0ZzZIbTlGNTN2SjQyQ2R1cHhpbHNzMFBmVGZndi1RZzF1X0JLbV95dXVidEtDQThUX0xRUDlVV1VOam1hSDJFeXhXQ1JiMQ?oc=5",
+      "date": "2026-12-15T18:25:10+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40ejdHSlFCRjVKTU1GTEswWVlHMWt3RnVsalNGemlwVXhGUHBUUTZZSnZUSmhRQUoyam1qejRCOGY4ZTBnc00wdUZIZjlDUmpYMGtPVmlKR3E5YTltZ1B2TmttYlpHajNrVkE?oc=5",
+      "date": "2026-12-15T18:19:54+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T16:57:11+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "McLaren reveals Gianpiero Lambiase’s start date",
+      "link": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T16:38:48+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Williams chooses 50th anniversary for 2027 season launch date",
+      "link": "https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T15:28:18+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LeEd3X3lLSi1KLWJWd1VIQVFjcEJ2THIyTXIxZk1sUXJNdXFObUxtME4wRHl2UWNUWWRycUxVZG0wQWJGTzNxTHNra2pNUUhhcG1fdWhKVktHSWlic1dmOWRrN2pabWJHOHc?oc=5",
+      "date": "2026-12-15T15:16:14+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\" ",
+      "link": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T15:03:33+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T14:00:10+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEYUowNGJVaGRiZWhPdGducXJhUW9NSk1kX0lXaUd3X0VFSVpZeU5CVmpEZllWZnV1TnRROEFMUEZhTEs5ZWpoZlRidnM3N1F5VUFpb0RWMG9SbEVxNjBN?oc=5",
+      "date": "2026-12-15T13:43:33+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tZjg3SHBmaGRod1YxWnowOTZDTkJKREo4UTB5UXROUm9qNmtMcWdEN0xrMWcwYklZMHE5Q0Q0LWg5bzRLdWRsekZqMXU3TmxpajZpa2NudlY3REhjZ1c5bWhHQWF0cXd0U3c?oc=5",
+      "date": "2026-12-15T12:16:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
+      "link": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T12:01:41+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP ",
+      "link": "https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T12:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Which top team lost the most laps to reliability in 2026?",
+      "link": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-15T10:50:52+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVbXB1UVptMkdzMGl0R1E1R05od1VRRmVyQkVKVGFPdzh5V1dmclZlSWtGVkNTUXVQRVdubHJhckZWZ1M1S0IxVzRrUDFUdGE3UlFuM2g0Z2xlUlczb0p0S3JmMG1uUWtLbmc?oc=5",
+      "date": "2026-12-15T08:20:50+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Uck5XLW9LQTVSLXhmZVRZZmF0VVFpOG8xbkwyNmlSUXZCSmp1VnlEVWpwTkJrRUpveTM5V2Q4RkoyWEo0eUNpdk5SRUJhd1ltZlpzYlNzZHhDNHZ6RWQ4N3IwckdKMWpUNlE?oc=5",
+      "date": "2026-12-15T08:20:21+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LOHNCcUdieWkySk9hNFJENGs5bUtXYnNuYzdBUHFwRzFseVNWWHRtTGJFblBRVENRWjI5Y002NGNLVWNLOXE5ME02ckR3Z1BJMWwzSFAtZlNwdGQteXhTaw?oc=5",
+      "date": "2026-12-15T07:48:34+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85a19fRXVadVJNU0VjSTlWcnhrNUU0NTZvdTFJQ0RLTmdBcGRLYS15Vkpma3EwYWUweE8tczVSZkIzaXI0OUc5dVZmNW1LVWc4OTFxd0ZvVVQzaGtkY21Ya09oSy1nb0syVkE?oc=5",
+      "date": "2026-12-15T06:47:17+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYNWR0RGlQb3pqQWt2ZG02MUZlWmJHTkZ6eGhsSEowLWFpRE5jYUF6MzNmNVRXempwTGVUaTRhWnpRdHZiTWJnNDluT1FvT2tMdzROM1VvYkh5cnlRMXlJS1JPUTRMUnJMTHc?oc=5",
+      "date": "2026-12-15T05:48:36+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DQzJEYVY5YUhWQXZKb0prYnFxSlAtNVlnY2hTOV8zZHJjT0d5SFp4UlBBdjdxNUduRlV2VGtNa1BTYXZ2WXM5QVBSTHFlR1hSS2s1OE42bVBoZ05mbVZ3bG52cXFDQnJIc0E?oc=5",
+      "date": "2026-12-15T03:44:32+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JcllCOVhIek1INDB5UEl3Y2JLel92SnNuY1N5WEV5NTBacmNieUZNcmRzSHdoMGpJQnQ0LTdiMkE4c2dSWkVzMzZqU1Z6LWRfZzJvY1BQUV9XUUI3b1pERjNENHoyOGNkd2c?oc=5",
+      "date": "2026-12-14T22:43:37+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "Laurent Mekies shares timeline update on Red Bull’s new wind tunnel",
+      "link": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-14T19:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums",
+      "link": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-14T18:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZko4S25EMkV4NXBWcENjNWhXSHRnRWJmS2h0cUFVTEpXZ0lNbUhrMGtSY0lBSXNKQ2xPc2ZKamkteE5HSVE2c3BpOFl0RHdwRDNOZXNOd3hSVUNjaHpfTlZiaVhJaWx6R1E?oc=5",
+      "date": "2026-12-14T17:43:10+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiQm5MSmxPUGxLV3luc2hCd1otR01PUmxpQjhBa244NVk1MHp3NThLaFZFeU5MMmJUdU4zTjlkb1JyWlotbk5LRk9nUi1QSEwzM3N1VC11RGVoTHZPODUtRw?oc=5",
+      "date": "2026-12-09T01:49:15+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYSnVHRk1mSFhfTENQTWVrVTd1UDh0VUd4LW1OMW9faUQ2ejNvcUh5TExJUUt4Xy1qZnRCcXVWZTJRM1F6TDhyMTFPTzRKdnp3OTFwZF91WUtTdnlxaXc0cQ?oc=5",
+      "date": "2026-12-07T04:46:09+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GWHJxV0t2cjR6VExxOTh1c1hIN0wtbnBPNWhVQ3BnVEpaVWtFRGZxYXR0Yzl3aXJ1UWpxVjFuV0dkZmtSd0dKNFM1SFFWZGdaTE1hQ29FbkpseGxPTzBjazNSNkpGc2s?oc=5",
+      "date": "2026-11-08T01:46:37+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "「驚奇入場券 Part 3」登場了！與「毒貝比」一起度過「驚奇多多的世界」最後的時光吧！ - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91dVc3bV9xQ0tTVzF1MXhzNmxCN3F5YWo1S0hrYTdxOXZqeDUzOGhMQ01OLVJUaWh1SV9ESjJFQXlpQndWMGg4akxCZDY4MUlHZ21ORG5HMUtwdEk2UkJUelMzYnBxUHFjU2toMW5pT2JtbGhoRGNwNHJn?oc=5",
+      "date": "2026-09-02T23:26:46+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "在進化週裡慶祝進化的力量！ - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84aE1PN3kyNzRXUWNTRGRXcEIzYUpHaXBjMEZrTHVra04zamRMYlc1MVcxOXVpT29mTkRRWGZoQ0xxSjFiWXBWaU1tb3k4c3JYeGVCWDZqWjhjZjBBby15eE5MVzJRTWx6Q0Iw?oc=5",
+      "date": "2026-09-02T15:20:30+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sR0FlVjVjRHFQMDVacjd5LW5oSzdLN1ZFN1MydE40RnlaMm44RldDcmZEQ0s1aUNlUWNTSFZZWkVMSHcyeTR6bXUtQ3JMSzRNbkx0LWVjLXg1V0FRZXIw?oc=5",
+      "date": "2025-02-28T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "2024年4月寶貝龍經典社群日 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3VDl4R1BiN1NYS01KdUpYUVd5cllIZ3NVdDFVM1NGVUw3RGxWWjJxTjB5eENYOGlGYl8waHloQXdjUjVFQzdyRUR0Y0VXU1RVdThMdXJtQWppVFVRX3FxbE43WmdQamVNMVR2aUs1d3I3UQ?oc=5",
+      "date": "2024-03-19T07:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "連結並驗證寶可夢訓練家俱樂部帳號，可獲得1個超級孵化器和1,000個星星沙子 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Sc1RyNVBRNTRkb29IRGhhNUtoUVVtOWltdDBJOVBVb2R3OUt6ZlpzZVBraHRlN3NLTTMtNmM3SXBYOTE1VWdkbTlVNHJuejZQN0JodFhaLVl2R1JtN3U2ZE1yZW9fc1lrVFFDTHVYVQ?oc=5",
+      "date": "2023-12-14T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQRU5YdzFDNVIwelhWNnNaYVg0UVhEQ2ppNlR6OG8xdnVhTzF2ZngxdnlaVjNXN0txTVBLSXJSWjRja1RmLWNtU0RBZFR2WTNEcXEtVnhaNzBoMFhJUzVfemtUNndwSHBmeEE?oc=5",
+      "date": "2023-10-25T07:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "菁英團體戰：「雷吉鐸拉戈」全球補償活動 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BdkpKMTNnT0lFRVBZaUJvT250YUJvNTBQWWxuZ21TVE9xY1FwVlk3eDkyMnphN0RNYXF0OGJnUjh2eDI3dWljcks3ZlFhQ3djM1BnYUZDd3pSbWtncFRPdmJkck5QV0FIaXJPUnhrSWIzMmNBOGc?oc=5",
+      "date": "2023-04-21T07:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9icnhFMXBROE92T2NfTi1nckp6cXpzUmw5dzduamp4ZHFmREgzMXZMREdiYndCcWE3ODZLSk45S0lpSm9kNXU1TE5vcm9ZNFN0VURVVndWNEctWXpsVldpeVhLVnJVbmpjMWc?oc=5",
+      "date": "2023-02-28T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "最新消息 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BMWQ2YlVwd0ZmNE5tV3dLTUhxS1JOLXpXRktfWjVjZUMtLXBwUDAzd3gzWGxzS2xHVlRJRTlfUEdGcnRPRU1zVGlFeUxkcmFEcVBtY1JGYmYtcHE1U1JtOV9lMEpucnBIS3c?oc=5",
+      "date": "2023-02-28T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    },
+    {
+      "title": "隆重介紹：菁英團體戰 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13dG5sNDF1dWlpSEZOQ2lFOHRjczdNQ0l1bWI2b3I5blUxRlkxQ0VwUW5aSFBmcUM5SVVUNkpQR2J6MVREYTFoeHNoSWdCeURyTmZQX1VYUnIwN0hOclpfeGt1SVFwdFo1SlNRU3dB?oc=5",
+      "date": "2022-10-14T07:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO"
+    }
+  ],
+  "states": {
+    "events": "已同步 2026-12-18T09:05+08:00",
+    "races": "無資料；本次更新失敗，保留既有資料",
+    "drivers": "已同步 2026-12-18T09:05+08:00",
+    "constructors": "已同步 2026-12-18T09:05+08:00",
+    "news0": "無資料；本次更新失敗，保留既有資料",
+    "news1": "已同步 2026-12-18T09:05+08:00",
+    "news2": "已同步 2026-12-18T09:05+08:00"
+  },
+  "standingsSeason": "2026",
+  "stamp": "2026-12-18T09:05+08:00（背景檢查時間，個別來源狀態見首頁）"
+}
