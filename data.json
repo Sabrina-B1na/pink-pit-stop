@@ -2836,6 +2836,14 @@
   ],
   "news": [
     {
+      "title": "Red Bull adds another Dutch talent to its F1 junior programme",
+      "link": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-18T17:07:59+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Having won the Spanish Formula 4 title, Kasper Schormans has become the latest member of Red Bull’s development programme, aimed at bringing young talent into Formula 1."
+    },
+    {
       "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
       "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-18T15:00:03+00:00",
@@ -3106,14 +3114,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of…"
-    },
-    {
-      "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
-      "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-16T00:40:18+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur."
     },
     {
       "title": "購票體驗將隨著「Pokémon GO Tour：阿羅拉地區」活動迎來升級！ - Pokémon GO",
@@ -3397,22 +3397,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-19T00:21+08:00",
+    "events": "已同步 2026-12-19T01:19+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-19T00:21+08:00",
-    "constructors": "已同步 2026-12-19T00:21+08:00",
+    "drivers": "已同步 2026-12-19T01:19+08:00",
+    "constructors": "已同步 2026-12-19T01:19+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-19T00:21+08:00",
-    "news2": "已同步 2026-12-19T00:21+08:00",
+    "news1": "已同步 2026-12-19T01:19+08:00",
+    "news2": "已同步 2026-12-19T01:19+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
     "translation": "本次新增 0 則；117/275 則已快取；每日使用 3987/4000 字元",
-    "raidBosses24": "已同步 2026-12-19T00:21+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T00:21+08:00",
-    "fieldResearch25": "已同步 2026-12-19T00:21+08:00"
+    "raidBosses24": "已同步 2026-12-19T01:19+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T01:19+08:00",
+    "fieldResearch25": "已同步 2026-12-19T01:19+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-19T00:21+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-19T01:19+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
