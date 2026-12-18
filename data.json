@@ -2852,6 +2852,14 @@
   ],
   "news": [
     {
+      "title": "Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen",
+      "link": "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-18T10:12:07+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Over more than a decade on Red Bull’s pitwall, Gianpiero Lambiase and Max Verstappen built Formula 1’s sharpest, most unfiltered radio shorthand."
+    },
+    {
       "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
       "link": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-18T09:16:42+00:00",
@@ -3122,14 +3130,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "24 hours after delivering the finest qualifying performance of his young Formula 1 career, Isack Hadjar had zero appetite for moral victories."
-    },
-    {
-      "title": "Which top team lost the most laps to reliability in 2026?",
-      "link": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-15T10:50:52+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "On raw mileage alone, Red Bull looks like the most fragile frontrunner of Formula 1’s 2026 regulation reset."
     },
     {
       "title": "購票體驗將隨著「Pokémon GO Tour：阿羅拉地區」活動迎來升級！ - Pokémon GO",
@@ -3413,22 +3413,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-18T17:29+08:00",
+    "events": "已同步 2026-12-18T18:25+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-18T17:29+08:00",
-    "constructors": "已同步 2026-12-18T17:29+08:00",
+    "drivers": "已同步 2026-12-18T18:25+08:00",
+    "constructors": "已同步 2026-12-18T18:25+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-18T17:29+08:00",
-    "news2": "已同步 2026-12-18T17:29+08:00",
+    "news1": "已同步 2026-12-18T18:25+08:00",
+    "news2": "已同步 2026-12-18T18:25+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；108/276 則已快取；每日使用 3752/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-18T17:29+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T17:29+08:00",
-    "fieldResearch25": "已同步 2026-12-18T17:29+08:00"
+    "translation": "本次新增 10 則；118/276 則已快取；每日使用 3987/4000 字元",
+    "raidBosses24": "已同步 2026-12-18T18:25+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T18:25+08:00",
+    "fieldResearch25": "已同步 2026-12-18T18:25+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-18T17:29+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-18T18:25+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4647,11 +4647,21 @@
     "Catch 10 Fire-type Pokémon": "捕捉 10 隻火屬性寶可夢",
     "Catch 10 Water-type Pokémon": "捕捉 10 隻水屬性寶可夢",
     "Catch 10 Normal-type Pokémon": "捕捉 10 隻一般屬性寶可夢",
-    "Catch 5 Pokémon with Weather Boost": "捕捉 5 隻受天氣加成影響的寶可夢"
+    "Catch 5 Pokémon with Weather Boost": "捕捉 5 隻受天氣加成影響的寶可夢",
+    "Catch 10 Pokémon with Weather Boost": "使用天氣加成捕捉 10 隻寶可夢",
+    "Catch 25 Pokémon": "捕捉 25 隻寶可夢",
+    "Catch 50 Pokémon": "捕捉 50 隻寶可夢",
+    "Use 5 Berries to help catch Pokémon": "使用 5 顆莓果來協助捕捉寶可夢",
+    "Catch 10 Flying-type Pokémon": "捕捉 10 隻飛行寶可夢",
+    "Catch 10 Ice-type Pokémon": "捕捉 10 隻冰屬性寶可夢",
+    "Throwing Tasks": "丟擲任務",
+    "Make 10 Curveball Throws": "投出 10 次變化球",
+    "Make 10 Nice Throws": "投出 10 次漂亮投擲",
+    "Make 2 Excellent Throws": "投出 2 次完美投擲"
   },
   "translationUsage": {
     "day": "2026-12-18",
-    "chars": 3752
+    "chars": 3987
   },
   "raidBosses24": [
     {
