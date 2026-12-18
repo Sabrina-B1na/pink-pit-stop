@@ -3397,21 +3397,21 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-18T10:02+08:00",
+    "events": "已同步 2026-12-18T10:58+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-18T10:02+08:00",
-    "constructors": "已同步 2026-12-18T10:02+08:00",
+    "drivers": "已同步 2026-12-18T10:58+08:00",
+    "constructors": "已同步 2026-12-18T10:58+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-18T10:02+08:00",
-    "news2": "已同步 2026-12-18T10:02+08:00",
+    "news1": "已同步 2026-12-18T10:58+08:00",
+    "news2": "已同步 2026-12-18T10:58+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；36/214 則已快取；每日使用 1370/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-18T10:02+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T10:02+08:00"
+    "translation": "本次新增 12 則；48/214 則已快取；每日使用 1793/4000 字元",
+    "raidBosses24": "已同步 2026-12-18T10:58+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T10:58+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-18T10:02+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-18T10:58+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4558,11 +4558,23 @@
     "Froslass Super Mega Raid Day": "雪妖女超級超級團體戰日",
     "Winter Marathon: Warming Up": "冬季馬拉松：熱身",
     "Dynamax Slowpoke during Max Monday": "極巨星期一期間的極巨化呆呆獸",
-    "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations": "超級聯盟：超級進化版和格鬥盃：超級聯盟版 | 夢幻目的地"
+    "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations": "超級聯盟：超級進化版和格鬥盃：超級聯盟版 | 夢幻目的地",
+    "Mega Latios in Mega Raids": "超級團體戰中的超級拉帝歐斯",
+    "Mega Latias Raid Hour": "超級拉帝亞斯團體戰時刻",
+    "Shroomish Spotlight Hour": "蘑蘑菇的聚光燈時刻",
+    "adidas × Pokémon Timed Research": "adidas × 寶可夢限時研究",
+    "Charcadet Community Day": "齒目寶可夢社群日",
+    "Choose Your Path: Daydream Destinations (January 12, 2027)": "選擇您的旅程：夢想中的目的地（2027 年 1 月 12 日）",
+    "Dynamax Mareanie during Max Monday": "極巨星期一期間的極巨化醜醜魚",
+    "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations": "超級聯盟：超級進化版和叢林盃：超級聯盟版 | 夢幻目的地",
+    "Mega Latias in Mega Raids": "超級拉帝亞斯在超級團體戰中",
+    "Raikou, Entei, and Suicune Raid Hour": "雷公、炎帝和水君團戰時刻",
+    "Goldeen, Remoraid, and Finneon Spotlight Hour": "金魚王、螢尾烏賊和螢光魚的聚光燈時刻",
+    "Max Battle Day": "最大戰鬥日數"
   },
   "translationUsage": {
     "day": "2026-12-18",
-    "chars": 1370
+    "chars": 1793
   },
   "raidBosses24": [
     {
