@@ -2836,6 +2836,22 @@
   ],
   "news": [
     {
+      "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
+      "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-18T15:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself."
+    },
+    {
+      "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
+      "link": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-18T14:54:34+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Ferrari introduced five major upgrades during the 2026 Formula 1 season, but perhaps the Scuderia could have done without the last one, according to former team…"
+    },
+    {
       "title": "Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase",
       "link": "https://www.motorsport.com/f1/news/verstappen-tom-hart-doesnt-need-to-be-gp/10883594/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-18T14:00:06+00:00",
@@ -3098,22 +3114,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur."
-    },
-    {
-      "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
-      "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-16T00:30:16+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs."
-    },
-    {
-      "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
-      "link": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-15T19:46:11+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad."
     },
     {
       "title": "購票體驗將隨著「Pokémon GO Tour：阿羅拉地區」活動迎來升級！ - Pokémon GO",
@@ -3397,22 +3397,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-18T22:30+08:00",
+    "events": "已同步 2026-12-18T23:24+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-18T22:30+08:00",
-    "constructors": "已同步 2026-12-18T22:30+08:00",
+    "drivers": "已同步 2026-12-18T23:24+08:00",
+    "constructors": "已同步 2026-12-18T23:24+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-18T22:30+08:00",
-    "news2": "已同步 2026-12-18T22:30+08:00",
+    "news1": "已同步 2026-12-18T23:24+08:00",
+    "news2": "已同步 2026-12-18T23:24+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
     "translation": "本次新增 0 則；117/275 則已快取；每日使用 3987/4000 字元",
-    "raidBosses24": "已同步 2026-12-18T22:30+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T22:30+08:00",
-    "fieldResearch25": "已同步 2026-12-18T22:30+08:00"
+    "raidBosses24": "已同步 2026-12-18T23:24+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T23:24+08:00",
+    "fieldResearch25": "已同步 2026-12-18T23:24+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-18T22:30+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-18T23:24+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
