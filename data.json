@@ -1,22 +1,6 @@
 {
   "events": [
     {
-      "eventID": "raidhour20261216",
-      "name": "Ho-Oh Raid Hour",
-      "eventType": "raid-hour",
-      "heading": "Raid Hour",
-      "link": "https://leekduck.com/events/raidhour20261216/",
-      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
       "eventID": "minior-showers-geminids-2026",
       "name": "Minior Showers: Geminids 2026",
       "eventType": "event",
@@ -39,8 +23,8 @@
       "heading": "Pokémon Spotlight Hour",
       "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
       "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": "2026-12-17T18:00:00.000",
-      "end": "2026-12-17T19:00:00.000",
+      "start": null,
+      "end": null,
       "extraData": {
         "spotlight": {
           "name": "Bergmite",
@@ -2852,6 +2836,22 @@
   ],
   "news": [
     {
+      "title": "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge",
+      "link": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-18T13:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Formula 1 driver Isack Hadjar took on an off-road challenge against fellow Red Bull Motorsport drivers: Toyota's World Rally Championship driver Takamoto Katsuta,…"
+    },
+    {
+      "title": "Liam Lawson names his dream car and the \"trophy truck for the road\" he loves to drive",
+      "link": "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-18T12:30:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Racing Bulls Formula 1 driver Liam Lawson picked a 1960s classic as his dream car when a young fan quizzed him at this year's Goodwood Festival of Speed."
+    },
+    {
       "title": "How a hidden doctor's stethoscope gave McLaren a boost in F1's refuelling era",
       "link": "https://www.motorsport.com/f1/news/how-a-hidden-doctors-stethoscope-gave-mclaren-a-boost-in-f1s-refuelling-era/10883709/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-18T12:14:26+00:00",
@@ -3114,22 +3114,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal."
-    },
-    {
-      "title": "McLaren reveals Gianpiero Lambiase’s start date",
-      "link": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-15T16:38:48+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends."
-    },
-    {
-      "title": "Williams chooses 50th anniversary for 2027 season launch date",
-      "link": "https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-15T15:28:18+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was…"
     },
     {
       "title": "購票體驗將隨著「Pokémon GO Tour：阿羅拉地區」活動迎來升級！ - Pokémon GO",
@@ -3413,22 +3397,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-18T20:21+08:00",
+    "events": "已同步 2026-12-18T21:38+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-18T20:21+08:00",
-    "constructors": "已同步 2026-12-18T20:21+08:00",
+    "drivers": "已同步 2026-12-18T21:38+08:00",
+    "constructors": "已同步 2026-12-18T21:38+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-18T20:21+08:00",
-    "news2": "已同步 2026-12-18T20:21+08:00",
+    "news1": "已同步 2026-12-18T21:38+08:00",
+    "news2": "已同步 2026-12-18T21:38+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；118/276 則已快取；每日使用 3987/4000 字元",
-    "raidBosses24": "已同步 2026-12-18T20:21+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T20:21+08:00",
-    "fieldResearch25": "已同步 2026-12-18T20:21+08:00"
+    "translation": "本次新增 0 則；117/275 則已快取；每日使用 3987/4000 字元",
+    "raidBosses24": "已同步 2026-12-18T21:38+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T21:38+08:00",
+    "fieldResearch25": "已同步 2026-12-18T21:38+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-18T20:21+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-18T21:38+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
