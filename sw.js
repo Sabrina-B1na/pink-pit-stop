@@ -1,4 +1,4 @@
-const C='pokepit-v2.4.2';const ASSETS=['./','./index.html','./manifest.webmanifest','./icon.png','./welcome.png'];
+const C='pokepit-v2.5';const ASSETS=['./','./index.html','./manifest.webmanifest','./icon.png','./welcome.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==C&&(k.startsWith('pokepit-')||k==='pink-v1')).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{let u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;let key=u.pathname.endsWith('/data.json')?u.origin+u.pathname:e.request;e.respondWith(fetch(e.request).then(async r=>{if(r.ok){const c=await caches.open(C);await c.put(key,r.clone());}return r}).catch(()=>caches.match(key).then(r=>r||Response.error())))});

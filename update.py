@@ -48,6 +48,17 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         except Exception as exc:
             print(k,type(exc).__name__,str(exc)[:200]); states[k]=states.get(k,'無資料').split('；')[0]+'；本次更新失敗，保留既有資料'
 data['news']=sorted(data['news'],key=lambda x:x['date'],reverse=True)[:100]
+# Grouped field research preserves explicit categories and each task's own rewards.
+# Never infer which event a generic field research belongs to.
+try:
+    fr=j('https://pokelitee.github.io/leak-duck/research_tasks.json')
+    if not isinstance(fr,dict) or not any(isinstance(rows,list) and any(isinstance(t,dict) and isinstance(t.get('task'),str) and isinstance(t.get('rewards'),list) for t in rows) for rows in fr.values()):
+        raise ValueError('invalid field research')
+    data['fieldResearch25']=fr
+    states['fieldResearch25']='已同步 '+stamp
+except Exception as exc:
+    print('fieldResearch25',type(exc).__name__,str(exc)[:100]);states['fieldResearch25']=states.get('fieldResearch25','無資料').split('；')[0]+'；本次更新失敗，保留既有資料'
+
 # Retain previous successful boss roster if the source fails.
 try:
     rr=j('https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/raids.json')
@@ -129,6 +140,11 @@ def add(t):
 # Prioritize new event names, news headlines, actual RSS excerpts, then activity rules.
 for e in data.get('events',[]):add(e.get('name'))
 for x in data.get('raidBosses24',[]):add(x.get('name'))
+# Task wording has priority over news; translations are always tied to the exact source text.
+for group, rows in data.get('fieldResearch25',{}).items():
+    add(group)
+    for row in rows:
+        if isinstance(row,dict):add(row.get('task'))
 for n in data.get('news',[])[:40]:add(n.get('title'))
 for n in data.get('news',[])[:30]:add(n.get('excerpt'))
 def event_texts(x):
