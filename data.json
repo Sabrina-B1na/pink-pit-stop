@@ -3397,19 +3397,21 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-18T09:30+08:00",
+    "events": "已同步 2026-12-18T09:43+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-18T09:30+08:00",
-    "constructors": "已同步 2026-12-18T09:30+08:00",
+    "drivers": "已同步 2026-12-18T09:43+08:00",
+    "constructors": "已同步 2026-12-18T09:43+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-18T09:30+08:00",
-    "news2": "已同步 2026-12-18T09:30+08:00",
+    "news1": "已同步 2026-12-18T09:43+08:00",
+    "news2": "已同步 2026-12-18T09:43+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 12 則；12/199 則已快取；每日使用 390/4000 字元"
+    "translation": "本次新增 12 則；24/214 則已快取；每日使用 833/4000 字元",
+    "raidBosses24": "已同步 2026-12-18T09:43+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T09:43+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-18T09:30+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-18T09:43+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4532,10 +4534,1383 @@
     "Mega Skarmory in Mega Raids": "超級大鋼蛇出現在超級團體戰中",
     "Lugia Raid Hour": "洛奇亞團體戰時刻",
     "Delibird Spotlight Hour": "信使鳥聚光燈時刻",
-    "Chingling Hatch Day": "鈴鐺響孵化日"
+    "Chingling Hatch Day": "鈴鐺響孵化日",
+    "Winter Holiday 2026": "2026 年冬季假期",
+    "Holiday Gift Timed Research": "節日禮物限時研究",
+    "Dynamax Magikarp during Max Monday": "極巨星期一期間的極巨化鯉魚王",
+    "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations": "大師聯盟：超級版和假日盃：超級聯盟版 | 夢幻目的地",
+    "Lugia in 5-star Raid Battles": "5 星團體戰中的洛奇亞",
+    "Mega Glalie in Mega Raids": "超級冰鬼護在超級團體戰中",
+    "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour": "龍捲雲 (變形形態)、雷電雲 (變形形態) 和土地神 (變形形態) 團體戰時刻",
+    "Plusle and Minun Spotlight Hour": "正電拍拍與負電拍拍的聚光燈時刻",
+    "Pokémon GO and Duolingo Timed Research": "《Pokémon GO》與 Duolingo 限時研究",
+    "Treecko Community Day Classic": "木守宮社群日經典版",
+    "Earn XP Every Day": "每天賺取經驗值",
+    "New Year's 2027": "2027 年元旦"
   },
   "translationUsage": {
     "day": "2026-12-18",
-    "chars": 390
-  }
+    "chars": 833
+  },
+  "raidBosses24": [
+    {
+      "name": "Hisuian Growlithe",
+      "tier": "1-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "fire",
+          "image": "https://leekduck.com/assets/img/types/fire.png"
+        },
+        {
+          "name": "rock",
+          "image": "https://leekduck.com/assets/img/types/rock.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 703,
+          "max": 755
+        },
+        "boosted": {
+          "min": 879,
+          "max": 944
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "sunny",
+          "image": "https://leekduck.com/assets/img/weather/sunny.png"
+        },
+        {
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png"
+    },
+    {
+      "name": "Bronzor",
+      "tier": "1-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "steel",
+          "image": "https://leekduck.com/assets/img/types/steel.png"
+        },
+        {
+          "name": "psychic",
+          "image": "https://leekduck.com/assets/img/types/psychic.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 305,
+          "max": 344
+        },
+        "boosted": {
+          "min": 381,
+          "max": 430
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "snow",
+          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+        },
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png"
+    },
+    {
+      "name": "Helioptile",
+      "tier": "1-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "electric",
+          "image": "https://leekduck.com/assets/img/types/electric.png"
+        },
+        {
+          "name": "normal",
+          "image": "https://leekduck.com/assets/img/types/normal.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 489,
+          "max": 533
+        },
+        "boosted": {
+          "min": 612,
+          "max": 666
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "rainy",
+          "image": "https://leekduck.com/assets/img/weather/rainy.png"
+        },
+        {
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm694.icon.png"
+    },
+    {
+      "name": "Dedenne",
+      "tier": "1-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "electric",
+          "image": "https://leekduck.com/assets/img/types/electric.png"
+        },
+        {
+          "name": "fairy",
+          "image": "https://leekduck.com/assets/img/types/fairy.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 991,
+          "max": 1051
+        },
+        "boosted": {
+          "min": 1239,
+          "max": 1315
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "rainy",
+          "image": "https://leekduck.com/assets/img/weather/rainy.png"
+        },
+        {
+          "name": "cloudy",
+          "image": "https://leekduck.com/assets/img/weather/cloudy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.icon.png"
+    },
+    {
+      "name": "Alolan Golem",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "rock",
+          "image": "https://leekduck.com/assets/img/types/rock.png"
+        },
+        {
+          "name": "electric",
+          "image": "https://leekduck.com/assets/img/types/electric.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1608,
+          "max": 1685
+        },
+        "boosted": {
+          "min": 2010,
+          "max": 2106
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+        },
+        {
+          "name": "rainy",
+          "image": "https://leekduck.com/assets/img/weather/rainy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm76.fALOLA.icon.png"
+    },
+    {
+      "name": "Magneton",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "electric",
+          "image": "https://leekduck.com/assets/img/types/electric.png"
+        },
+        {
+          "name": "steel",
+          "image": "https://leekduck.com/assets/img/types/steel.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1348,
+          "max": 1420
+        },
+        "boosted": {
+          "min": 1686,
+          "max": 1775
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "rainy",
+          "image": "https://leekduck.com/assets/img/weather/rainy.png"
+        },
+        {
+          "name": "snow",
+          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm82.icon.png"
+    },
+    {
+      "name": "Alolan Marowak",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "fire",
+          "image": "https://leekduck.com/assets/img/types/fire.png"
+        },
+        {
+          "name": "ghost",
+          "image": "https://leekduck.com/assets/img/types/ghost.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 988,
+          "max": 1048
+        },
+        "boosted": {
+          "min": 1235,
+          "max": 1311
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "sunny",
+          "image": "https://leekduck.com/assets/img/weather/sunny.png"
+        },
+        {
+          "name": "fog",
+          "image": "https://leekduck.com/assets/img/weather/foggy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm105.fALOLA.icon.png"
+    },
+    {
+      "name": "Ho-Oh",
+      "tier": "5-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "fire",
+          "image": "https://leekduck.com/assets/img/types/fire.png"
+        },
+        {
+          "name": "flying",
+          "image": "https://leekduck.com/assets/img/types/flying.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 2119,
+          "max": 2207
+        },
+        "boosted": {
+          "min": 2649,
+          "max": 2759
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "sunny",
+          "image": "https://leekduck.com/assets/img/weather/sunny.png"
+        },
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png"
+    },
+    {
+      "name": "Mega Skarmory",
+      "tier": "Mega Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "steel",
+          "image": "https://leekduck.com/assets/img/types/steel.png"
+        },
+        {
+          "name": "flying",
+          "image": "https://leekduck.com/assets/img/types/flying.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1139,
+          "max": 1204
+        },
+        "boosted": {
+          "min": 1424,
+          "max": 1506
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "snow",
+          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+        },
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm227.fMEGA.icon.png"
+    },
+    {
+      "name": "Shadow Dratini",
+      "tier": "1-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "dragon",
+          "image": "https://leekduck.com/assets/img/types/dragon.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 495,
+          "max": 574
+        },
+        "boosted": {
+          "min": 618,
+          "max": 717
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png"
+    },
+    {
+      "name": "Shadow Cacnea",
+      "tier": "1-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "grass",
+          "image": "https://leekduck.com/assets/img/types/grass.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 618,
+          "max": 709
+        },
+        "boosted": {
+          "min": 773,
+          "max": 887
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "sunny",
+          "image": "https://leekduck.com/assets/img/weather/sunny.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm331.icon.png"
+    },
+    {
+      "name": "Shadow Inkay",
+      "tier": "1-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "dark",
+          "image": "https://leekduck.com/assets/img/types/dark.png"
+        },
+        {
+          "name": "psychic",
+          "image": "https://leekduck.com/assets/img/types/psychic.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 453,
+          "max": 529
+        },
+        "boosted": {
+          "min": 567,
+          "max": 662
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "fog",
+          "image": "https://leekduck.com/assets/img/weather/foggy.png"
+        },
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm686.icon.png"
+    },
+    {
+      "name": "Shadow Onix",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "rock",
+          "image": "https://leekduck.com/assets/img/types/rock.png"
+        },
+        {
+          "name": "ground",
+          "image": "https://leekduck.com/assets/img/types/ground.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 541,
+          "max": 629
+        },
+        "boosted": {
+          "min": 677,
+          "max": 787
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+        },
+        {
+          "name": "sunny",
+          "image": "https://leekduck.com/assets/img/weather/sunny.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png"
+    },
+    {
+      "name": "Shadow Lapras",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "water",
+          "image": "https://leekduck.com/assets/img/types/water.png"
+        },
+        {
+          "name": "ice",
+          "image": "https://leekduck.com/assets/img/types/ice.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1377,
+          "max": 1509
+        },
+        "boosted": {
+          "min": 1721,
+          "max": 1886
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "rainy",
+          "image": "https://leekduck.com/assets/img/weather/rainy.png"
+        },
+        {
+          "name": "snow",
+          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png"
+    },
+    {
+      "name": "Shadow Stantler",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "normal",
+          "image": "https://leekduck.com/assets/img/types/normal.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1118,
+          "max": 1236
+        },
+        "boosted": {
+          "min": 1398,
+          "max": 1546
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png"
+    },
+    {
+      "name": "Shadow Dialga",
+      "tier": "5-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "steel",
+          "image": "https://leekduck.com/assets/img/types/steel.png"
+        },
+        {
+          "name": "dragon",
+          "image": "https://leekduck.com/assets/img/types/dragon.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 2145,
+          "max": 2307
+        },
+        "boosted": {
+          "min": 2682,
+          "max": 2884
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "snow",
+          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+        },
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm483.icon.png"
+    }
+  ],
+  "calendarRaces24": [
+    {
+      "season": "2026",
+      "round": "1",
+      "url": "https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix",
+      "raceName": "Australian Grand Prix",
+      "Circuit": {
+        "circuitId": "albert_park",
+        "url": "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
+        "circuitName": "Albert Park Grand Prix Circuit",
+        "Location": {
+          "lat": "-37.8497",
+          "long": "144.968",
+          "locality": "Melbourne",
+          "country": "Australia"
+        }
+      },
+      "date": "2026-03-08",
+      "time": "04:00:00Z",
+      "FirstPractice": {
+        "date": "2026-03-06",
+        "time": "01:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-03-06",
+        "time": "05:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-03-07",
+        "time": "01:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-03-07",
+        "time": "05:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "2",
+      "url": "https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix",
+      "raceName": "Chinese Grand Prix",
+      "Circuit": {
+        "circuitId": "shanghai",
+        "url": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit",
+        "circuitName": "Shanghai International Circuit",
+        "Location": {
+          "lat": "31.3389",
+          "long": "121.22",
+          "locality": "Shanghai",
+          "country": "China"
+        }
+      },
+      "date": "2026-03-15",
+      "time": "07:00:00Z",
+      "FirstPractice": {
+        "date": "2026-03-13",
+        "time": "03:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-03-14",
+        "time": "07:00:00Z"
+      },
+      "Sprint": {
+        "date": "2026-03-14",
+        "time": "03:00:00Z"
+      },
+      "SprintQualifying": {
+        "date": "2026-03-13",
+        "time": "07:30:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "3",
+      "url": "https://en.wikipedia.org/wiki/2026_Japanese_Grand_Prix",
+      "raceName": "Japanese Grand Prix",
+      "Circuit": {
+        "circuitId": "suzuka",
+        "url": "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course",
+        "circuitName": "Suzuka Circuit",
+        "Location": {
+          "lat": "34.8431",
+          "long": "136.541",
+          "locality": "Suzuka",
+          "country": "Japan"
+        }
+      },
+      "date": "2026-03-29",
+      "time": "05:00:00Z",
+      "FirstPractice": {
+        "date": "2026-03-27",
+        "time": "02:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-03-27",
+        "time": "06:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-03-28",
+        "time": "02:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-03-28",
+        "time": "06:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "4",
+      "url": "https://en.wikipedia.org/wiki/2026_Miami_Grand_Prix",
+      "raceName": "Miami Grand Prix",
+      "Circuit": {
+        "circuitId": "miami",
+        "url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome",
+        "circuitName": "Miami International Autodrome",
+        "Location": {
+          "lat": "25.9581",
+          "long": "-80.2389",
+          "locality": "Miami",
+          "country": "USA"
+        }
+      },
+      "date": "2026-05-03",
+      "time": "20:00:00Z",
+      "FirstPractice": {
+        "date": "2026-05-01",
+        "time": "16:00:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-05-02",
+        "time": "20:00:00Z"
+      },
+      "Sprint": {
+        "date": "2026-05-02",
+        "time": "16:00:00Z"
+      },
+      "SprintQualifying": {
+        "date": "2026-05-01",
+        "time": "20:30:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "5",
+      "url": "https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix",
+      "raceName": "Canadian Grand Prix",
+      "Circuit": {
+        "circuitId": "villeneuve",
+        "url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve",
+        "circuitName": "Circuit Gilles Villeneuve",
+        "Location": {
+          "lat": "45.5",
+          "long": "-73.5228",
+          "locality": "Montreal",
+          "country": "Canada"
+        }
+      },
+      "date": "2026-05-24",
+      "time": "20:00:00Z",
+      "FirstPractice": {
+        "date": "2026-05-22",
+        "time": "16:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-05-23",
+        "time": "20:00:00Z"
+      },
+      "Sprint": {
+        "date": "2026-05-23",
+        "time": "16:00:00Z"
+      },
+      "SprintQualifying": {
+        "date": "2026-05-22",
+        "time": "20:30:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "6",
+      "url": "https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix",
+      "raceName": "Monaco Grand Prix",
+      "Circuit": {
+        "circuitId": "monaco",
+        "url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
+        "circuitName": "Circuit de Monaco",
+        "Location": {
+          "lat": "43.7347",
+          "long": "7.42056",
+          "locality": "Monte Carlo",
+          "country": "Monaco"
+        }
+      },
+      "date": "2026-06-07",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-06-05",
+        "time": "11:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-06-05",
+        "time": "15:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-06-06",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-06-06",
+        "time": "14:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "7",
+      "url": "https://en.wikipedia.org/wiki/2026_Barcelona-Catalunya",
+      "raceName": "Barcelona Grand Prix",
+      "Circuit": {
+        "circuitId": "catalunya",
+        "url": "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya",
+        "circuitName": "Circuit de Barcelona-Catalunya",
+        "Location": {
+          "lat": "41.57",
+          "long": "2.26111",
+          "locality": "Barcelona",
+          "country": "Spain"
+        }
+      },
+      "date": "2026-06-14",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-06-12",
+        "time": "11:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-06-12",
+        "time": "15:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-06-13",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-06-13",
+        "time": "14:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "8",
+      "url": "https://en.wikipedia.org/wiki/2026_Austrian_Grand_Prix",
+      "raceName": "Austrian Grand Prix",
+      "Circuit": {
+        "circuitId": "red_bull_ring",
+        "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring",
+        "circuitName": "Red Bull Ring",
+        "Location": {
+          "lat": "47.2197",
+          "long": "14.7647",
+          "locality": "Spielberg",
+          "country": "Austria"
+        }
+      },
+      "date": "2026-06-28",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-06-26",
+        "time": "11:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-06-26",
+        "time": "15:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-06-27",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-06-27",
+        "time": "14:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "9",
+      "url": "https://en.wikipedia.org/wiki/2026_British_Grand_Prix",
+      "raceName": "British Grand Prix",
+      "Circuit": {
+        "circuitId": "silverstone",
+        "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit",
+        "circuitName": "Silverstone Circuit",
+        "Location": {
+          "lat": "52.0786",
+          "long": "-1.01694",
+          "locality": "Silverstone",
+          "country": "UK"
+        }
+      },
+      "date": "2026-07-05",
+      "time": "14:00:00Z",
+      "FirstPractice": {
+        "date": "2026-07-03",
+        "time": "11:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-07-04",
+        "time": "15:00:00Z"
+      },
+      "Sprint": {
+        "date": "2026-07-04",
+        "time": "11:00:00Z"
+      },
+      "SprintQualifying": {
+        "date": "2026-07-03",
+        "time": "15:30:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "10",
+      "url": "https://en.wikipedia.org/wiki/2026_Belgian_Grand_Prix",
+      "raceName": "Belgian Grand Prix",
+      "Circuit": {
+        "circuitId": "spa",
+        "url": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps",
+        "circuitName": "Circuit de Spa-Francorchamps",
+        "Location": {
+          "lat": "50.4372",
+          "long": "5.97139",
+          "locality": "Spa",
+          "country": "Belgium"
+        }
+      },
+      "date": "2026-07-19",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-07-17",
+        "time": "11:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-07-17",
+        "time": "15:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-07-18",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-07-18",
+        "time": "14:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "11",
+      "url": "https://en.wikipedia.org/wiki/2026_Hungarian_Grand_Prix",
+      "raceName": "Hungarian Grand Prix",
+      "Circuit": {
+        "circuitId": "hungaroring",
+        "url": "https://en.wikipedia.org/wiki/Hungaroring",
+        "circuitName": "Hungaroring",
+        "Location": {
+          "lat": "47.5789",
+          "long": "19.2486",
+          "locality": "Budapest",
+          "country": "Hungary"
+        }
+      },
+      "date": "2026-07-26",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-07-24",
+        "time": "11:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-07-24",
+        "time": "15:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-07-25",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-07-25",
+        "time": "14:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "12",
+      "url": "https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix",
+      "raceName": "Dutch Grand Prix",
+      "Circuit": {
+        "circuitId": "zandvoort",
+        "url": "https://en.wikipedia.org/wiki/Circuit_Zandvoort",
+        "circuitName": "Circuit Park Zandvoort",
+        "Location": {
+          "lat": "52.3888",
+          "long": "4.54092",
+          "locality": "Zandvoort",
+          "country": "Netherlands"
+        }
+      },
+      "date": "2026-08-23",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-08-21",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-08-22",
+        "time": "14:00:00Z"
+      },
+      "Sprint": {
+        "date": "2026-08-22",
+        "time": "10:00:00Z"
+      },
+      "SprintQualifying": {
+        "date": "2026-08-21",
+        "time": "14:30:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "13",
+      "url": "https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix",
+      "raceName": "Italian Grand Prix",
+      "Circuit": {
+        "circuitId": "monza",
+        "url": "https://en.wikipedia.org/wiki/Monza_Circuit",
+        "circuitName": "Autodromo Nazionale di Monza",
+        "Location": {
+          "lat": "45.6156",
+          "long": "9.28111",
+          "locality": "Monza",
+          "country": "Italy"
+        }
+      },
+      "date": "2026-09-06",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-09-04",
+        "time": "10:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-09-04",
+        "time": "14:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-09-05",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-09-05",
+        "time": "14:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "14",
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_Grand_Prix",
+      "raceName": "Spanish Grand Prix",
+      "Circuit": {
+        "circuitId": "madring",
+        "url": "https://en.wikipedia.org/wiki/Madring",
+        "circuitName": "Madring",
+        "Location": {
+          "lat": "40.46528",
+          "long": "-3.61528",
+          "locality": "Madrid",
+          "country": "Spain"
+        }
+      },
+      "date": "2026-09-13",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-09-11",
+        "time": "11:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-09-11",
+        "time": "15:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-09-12",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-09-12",
+        "time": "14:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "15",
+      "url": "https://en.wikipedia.org/wiki/2026_Azerbaijan_Grand_Prix",
+      "raceName": "Azerbaijan Grand Prix",
+      "Circuit": {
+        "circuitId": "baku",
+        "url": "https://en.wikipedia.org/wiki/Baku_City_Circuit",
+        "circuitName": "Baku City Circuit",
+        "Location": {
+          "lat": "40.3725",
+          "long": "49.8533",
+          "locality": "Baku",
+          "country": "Azerbaijan"
+        }
+      },
+      "date": "2026-09-26",
+      "time": "11:00:00Z",
+      "FirstPractice": {
+        "date": "2026-09-24",
+        "time": "08:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-09-24",
+        "time": "12:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-09-25",
+        "time": "08:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-09-25",
+        "time": "12:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "16",
+      "url": "https://en.wikipedia.org/wiki/2026_Bahrain_Grand_Prix",
+      "raceName": "Bahrain Grand Prix in Malaysia",
+      "Circuit": {
+        "circuitId": "sepang",
+        "url": "https://en.wikipedia.org/wiki/Sepang_International_Circuit",
+        "circuitName": "Sepang International Circuit",
+        "Location": {
+          "lat": "2.76083",
+          "long": "101.738",
+          "locality": "Kuala Lumpur",
+          "country": "Malaysia"
+        }
+      },
+      "date": "2026-10-04",
+      "time": "07:00:00Z",
+      "FirstPractice": {
+        "date": "2026-10-02",
+        "time": "04:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-10-02",
+        "time": "08:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-10-03",
+        "time": "04:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-10-03",
+        "time": "08:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "17",
+      "url": "https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix",
+      "raceName": "Singapore Grand Prix",
+      "Circuit": {
+        "circuitId": "marina_bay",
+        "url": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit",
+        "circuitName": "Marina Bay Street Circuit",
+        "Location": {
+          "lat": "1.2914",
+          "long": "103.864",
+          "locality": "Marina Bay",
+          "country": "Singapore"
+        }
+      },
+      "date": "2026-10-11",
+      "time": "12:00:00Z",
+      "FirstPractice": {
+        "date": "2026-10-09",
+        "time": "08:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-10-10",
+        "time": "13:00:00Z"
+      },
+      "Sprint": {
+        "date": "2026-10-10",
+        "time": "09:00:00Z"
+      },
+      "SprintQualifying": {
+        "date": "2026-10-09",
+        "time": "12:30:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "18",
+      "url": "https://en.wikipedia.org/wiki/2026_United_States_Grand_Prix",
+      "raceName": "United States Grand Prix",
+      "Circuit": {
+        "circuitId": "americas",
+        "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas",
+        "circuitName": "Circuit of the Americas",
+        "Location": {
+          "lat": "30.1328",
+          "long": "-97.6411",
+          "locality": "Austin",
+          "country": "USA"
+        }
+      },
+      "date": "2026-10-25",
+      "time": "20:00:00Z",
+      "FirstPractice": {
+        "date": "2026-10-23",
+        "time": "17:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-10-23",
+        "time": "21:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-10-24",
+        "time": "17:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-10-24",
+        "time": "21:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "19",
+      "url": "https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix",
+      "raceName": "Mexico City Grand Prix",
+      "Circuit": {
+        "circuitId": "rodriguez",
+        "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez",
+        "circuitName": "Autódromo Hermanos Rodríguez",
+        "Location": {
+          "lat": "19.4042",
+          "long": "-99.0907",
+          "locality": "Mexico City",
+          "country": "Mexico"
+        }
+      },
+      "date": "2026-11-01",
+      "time": "20:00:00Z",
+      "FirstPractice": {
+        "date": "2026-10-30",
+        "time": "18:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-10-30",
+        "time": "22:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-10-31",
+        "time": "17:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-10-31",
+        "time": "21:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "20",
+      "url": "https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix",
+      "raceName": "Brazilian Grand Prix",
+      "Circuit": {
+        "circuitId": "interlagos",
+        "url": "https://en.wikipedia.org/wiki/Interlagos_Circuit",
+        "circuitName": "Autódromo José Carlos Pace",
+        "Location": {
+          "lat": "-23.7036",
+          "long": "-46.6997",
+          "locality": "São Paulo",
+          "country": "Brazil"
+        }
+      },
+      "date": "2026-11-08",
+      "time": "17:00:00Z",
+      "FirstPractice": {
+        "date": "2026-11-06",
+        "time": "15:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-11-06",
+        "time": "19:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-11-07",
+        "time": "14:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-11-07",
+        "time": "18:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "21",
+      "url": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix",
+      "raceName": "Las Vegas Grand Prix",
+      "Circuit": {
+        "circuitId": "vegas",
+        "url": "https://en.wikipedia.org/wiki/Las_Vegas_Grand_Prix#Circuit",
+        "circuitName": "Las Vegas Strip Street Circuit",
+        "Location": {
+          "lat": "36.1147",
+          "long": "-115.173",
+          "locality": "Las Vegas",
+          "country": "USA"
+        }
+      },
+      "date": "2026-11-22",
+      "time": "04:00:00Z",
+      "FirstPractice": {
+        "date": "2026-11-20",
+        "time": "00:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-11-20",
+        "time": "04:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-11-21",
+        "time": "00:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-11-21",
+        "time": "04:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "22",
+      "url": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix",
+      "raceName": "Qatar Grand Prix",
+      "Circuit": {
+        "circuitId": "losail",
+        "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit",
+        "circuitName": "Lusail International Circuit",
+        "Location": {
+          "lat": "25.49",
+          "long": "51.4542",
+          "locality": "Lusail",
+          "country": "Qatar"
+        }
+      },
+      "date": "2026-11-29",
+      "time": "16:00:00Z",
+      "FirstPractice": {
+        "date": "2026-11-27",
+        "time": "13:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-11-27",
+        "time": "17:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-11-28",
+        "time": "14:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-11-28",
+        "time": "18:00:00Z"
+      }
+    },
+    {
+      "season": "2026",
+      "round": "23",
+      "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
+      "raceName": "Abu Dhabi Grand Prix",
+      "Circuit": {
+        "circuitId": "yas_marina",
+        "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit",
+        "circuitName": "Yas Marina Circuit",
+        "Location": {
+          "lat": "24.4672",
+          "long": "54.6031",
+          "locality": "Abu Dhabi",
+          "country": "UAE"
+        }
+      },
+      "date": "2026-12-06",
+      "time": "13:00:00Z",
+      "FirstPractice": {
+        "date": "2026-12-04",
+        "time": "09:30:00Z"
+      },
+      "SecondPractice": {
+        "date": "2026-12-04",
+        "time": "13:00:00Z"
+      },
+      "ThirdPractice": {
+        "date": "2026-12-05",
+        "time": "10:30:00Z"
+      },
+      "Qualifying": {
+        "date": "2026-12-05",
+        "time": "14:00:00Z"
+      }
+    }
+  ]
 }
