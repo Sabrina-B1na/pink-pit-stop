@@ -2836,6 +2836,14 @@
   ],
   "news": [
     {
+      "title": "Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase",
+      "link": "https://www.motorsport.com/f1/news/verstappen-tom-hart-doesnt-need-to-be-gp/10883594/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-18T14:00:06+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Replacing Formula 1’s sharpest pitwall voice is no small ask, yet Max Verstappen has one firm rule for incoming full-time race engineer Tom Hart ahead of 2027: do not…"
+    },
+    {
       "title": "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge",
       "link": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-18T13:00:04+00:00",
@@ -3106,14 +3114,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad."
-    },
-    {
-      "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-15T16:57:11+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal."
     },
     {
       "title": "購票體驗將隨著「Pokémon GO Tour：阿羅拉地區」活動迎來升級！ - Pokémon GO",
@@ -3397,22 +3397,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-18T21:38+08:00",
+    "events": "已同步 2026-12-18T22:30+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-18T21:38+08:00",
-    "constructors": "已同步 2026-12-18T21:38+08:00",
+    "drivers": "已同步 2026-12-18T22:30+08:00",
+    "constructors": "已同步 2026-12-18T22:30+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-18T21:38+08:00",
-    "news2": "已同步 2026-12-18T21:38+08:00",
+    "news1": "已同步 2026-12-18T22:30+08:00",
+    "news2": "已同步 2026-12-18T22:30+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
     "translation": "本次新增 0 則；117/275 則已快取；每日使用 3987/4000 字元",
-    "raidBosses24": "已同步 2026-12-18T21:38+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T21:38+08:00",
-    "fieldResearch25": "已同步 2026-12-18T21:38+08:00"
+    "raidBosses24": "已同步 2026-12-18T22:30+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T22:30+08:00",
+    "fieldResearch25": "已同步 2026-12-18T22:30+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-18T21:38+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-18T22:30+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
