@@ -3397,21 +3397,21 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-18T10:58+08:00",
+    "events": "已同步 2026-12-18T11:59+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-18T10:58+08:00",
-    "constructors": "已同步 2026-12-18T10:58+08:00",
+    "drivers": "已同步 2026-12-18T11:59+08:00",
+    "constructors": "已同步 2026-12-18T11:59+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-18T10:58+08:00",
-    "news2": "已同步 2026-12-18T10:58+08:00",
+    "news1": "已同步 2026-12-18T11:59+08:00",
+    "news2": "已同步 2026-12-18T11:59+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 12 則；48/214 則已快取；每日使用 1793/4000 字元",
-    "raidBosses24": "已同步 2026-12-18T10:58+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T10:58+08:00"
+    "translation": "本次新增 12 則；60/214 則已快取；每日使用 2184/4000 字元",
+    "raidBosses24": "已同步 2026-12-18T11:59+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T11:59+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-18T10:58+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-18T11:59+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4570,11 +4570,23 @@
     "Mega Latias in Mega Raids": "超級拉帝亞斯在超級團體戰中",
     "Raikou, Entei, and Suicune Raid Hour": "雷公、炎帝和水君團戰時刻",
     "Goldeen, Remoraid, and Finneon Spotlight Hour": "金魚王、螢尾烏賊和螢光魚的聚光燈時刻",
-    "Max Battle Day": "最大戰鬥日數"
+    "Max Battle Day": "最大戰鬥日數",
+    "Gone Fishing": "去釣魚",
+    "Dynamax Trapinch during Max Monday": "在極巨星期一期間的極巨化沙漠蜻蜓",
+    "Master League: Mega Edition and Master League | Daydream Destinations": "大師聯盟：Mega 版和大師聯盟 | 夢幻目的地",
+    "Mega Mawile in Mega Raids": "超級團體戰中的超級大嘴娃",
+    "Raikou, Entei, and Suicune in 5-star Raid Battles": "5 星團體戰中的雷公、炎帝和水君",
+    "Reshiram Raid Hour": "捷克羅姆團體戰時刻",
+    "Stunky Spotlight Hour": "臭鼬貓聚光燈時刻",
+    "Super Mega Raid Day": "超級巨無霸團體戰日",
+    "Choose Your Path: Daydream Destinations (January 26, 2027)": "選擇您的旅程：夢想中的目的地（2027 年 1 月 26 日）",
+    "Shadow Palkia in Shadow Raids": "暗影團本中的暗影帕路奇亞",
+    "Mega Steelix in Mega Raids": "超級大鋼蛇出現在超級團體戰中",
+    "Reshiram in 5-star Raid Battles": "5 星團體戰中的捷克羅姆"
   },
   "translationUsage": {
     "day": "2026-12-18",
-    "chars": 1793
+    "chars": 2184
   },
   "raidBosses24": [
     {
