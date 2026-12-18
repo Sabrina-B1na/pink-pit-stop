@@ -74,11 +74,6 @@ states['calendarRaces24']='；'.join(cal_status)+' · '+stamp
 
 
 PHOTO_FILES={
-'antonelli':('2025 Imola GP Kimi Antonelli (cropped).jpg','Kimi Antonelli · 2025 Imola'),
-'russell':('FIA F1 Austria 2022 George Russell (cropped).jpg','George Russell · 2022 奧地利'),
-'max_verstappen':('2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3973 by Stepro (portrait cropped).jpg','Max Verstappen · 2024 荷蘭'),
-'hamilton':('2025 Japan GP - Ferrari - Lewis Hamilton - Fanzone Stage (cropped).jpg','Lewis Hamilton · 2025 日本'),
-'alonso':('2025 Japan GP - Aston Martin - Fernando Alonso - Fanzone Stage (cropped).jpg','Fernando Alonso · 2025 日本'),
 'car_mercedes':('2025 Japan GP - Mercedes - W16 - Thursday.jpg','Mercedes W16 · 2025 日本'),
 'car_ferrari':('2025 Japan GP - Ferrari - SF-25 - Thursday.jpg','Ferrari SF-25 · 2025 日本'),
 'car_red_bull':('2025 Singapore GP - Red Bull - Max Verstappen - FP1.jpg','Red Bull RB21 · 2025 新加坡'),
@@ -102,7 +97,7 @@ def photo_catalog():
         # Only display clearly reusable CC BY / CC BY-SA / CC0 photographs with complete credits.
         if not (lic.startswith('CC BY') or lic.startswith('CC0')): continue
         photos[k]={'image':image,'author':author,'license':lic,'licenseUrl':license_url,'caption':caption,'source':inf.get('descriptionurl') or 'https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(f.replace(' ','_'))}
-    states['photos']=f'已取得 {len(photos)}/{len(PHOTO_FILES)} 張有授權照片；{stamp}'
+    states['photos']=f'已取得 {sum(bool(photos.get(k)) for k in PHOTO_FILES)}/{len(PHOTO_FILES)} 張車隊照片；車手採固定來源；{stamp}'
 try: photo_catalog()
 except Exception as exc:
     print('photos',type(exc).__name__,str(exc)[:100]);states['photos']='照片來源暫時無法連線；保留已有照片'
