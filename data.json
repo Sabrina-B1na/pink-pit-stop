@@ -3397,21 +3397,21 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-18T12:59+08:00",
+    "events": "已同步 2026-12-18T13:55+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-18T12:59+08:00",
-    "constructors": "已同步 2026-12-18T12:59+08:00",
+    "drivers": "已同步 2026-12-18T13:55+08:00",
+    "constructors": "已同步 2026-12-18T13:55+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-18T12:59+08:00",
-    "news2": "已同步 2026-12-18T12:59+08:00",
+    "news1": "已同步 2026-12-18T13:55+08:00",
+    "news2": "已同步 2026-12-18T13:55+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 12 則；72/214 則已快取；每日使用 2803/4000 字元",
-    "raidBosses24": "已同步 2026-12-18T12:59+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T12:59+08:00"
+    "translation": "本次新增 12 則；84/214 則已快取；每日使用 3140/4000 字元",
+    "raidBosses24": "已同步 2026-12-18T13:55+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-18T13:55+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-18T12:59+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-18T13:55+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4594,11 +4594,23 @@
     "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027": "Pokémon GO 導覽：阿羅拉 - 2027 年洛杉磯超級夜晚",
     "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations": "大師聯盟：超級進化版、超級進化捕捉盃：超級聯盟版和 2027 年 GO EUIC 盃 | 夢幻目的地",
     "Pokémon GO Tour: Alola - Global 2027": "《Pokémon GO Tour：阿羅拉》－2027 年全球活動",
-    "Daydream Destinations": "夢寐以求的旅遊目的地"
+    "Daydream Destinations": "夢寐以求的旅遊目的地",
+    "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations": "超級聯盟：超級進化版、頂尖聯盟：超級進化版、大師聯盟：超級進化版和超級進化捕捉盃：超級聯盟版 | 夢幻目的地",
+    "Minior Showers: Eta Aquariids 2027": "流星雨：2027 年寶瓶座η流星雨",
+    "Minior Showers: Southern Delta Aquariids 2027": "流星雨：2027 年南寶瓶座δ流星雨",
+    "Minior Showers: Perseids 2027": "流星雨：2027 年英仙座流星雨",
+    "Hisuian Growlithe": "洗翠卡比獸",
+    "Bronzor": "大鋼蛇",
+    "Helioptile": "電光蟲",
+    "Dedenne": "咚咚鼠",
+    "Alolan Golem": "阿羅拉嘎拉嘎拉",
+    "Magneton": "磁子",
+    "Alolan Marowak": "阿羅拉嘎啦嘎拉",
+    "Ho-Oh": "鳳王"
   },
   "translationUsage": {
     "day": "2026-12-18",
-    "chars": 2803
+    "chars": 3140
   },
   "raidBosses24": [
     {
