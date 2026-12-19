@@ -3397,22 +3397,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-19T12:23+08:00",
+    "events": "已同步 2026-12-19T13:17+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-19T12:23+08:00",
-    "constructors": "已同步 2026-12-19T12:23+08:00",
+    "drivers": "已同步 2026-12-19T13:17+08:00",
+    "constructors": "已同步 2026-12-19T13:17+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-19T12:23+08:00",
-    "news2": "已同步 2026-12-19T12:23+08:00",
+    "news1": "已同步 2026-12-19T13:17+08:00",
+    "news2": "已同步 2026-12-19T13:17+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 12 則；176/275 則已快取；每日使用 2294/4000 字元",
-    "raidBosses24": "已同步 2026-12-19T12:23+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T12:23+08:00",
-    "fieldResearch25": "已同步 2026-12-19T12:23+08:00"
+    "translation": "本次新增 12 則；188/275 則已快取；每日使用 3222/4000 字元",
+    "raidBosses24": "已同步 2026-12-19T13:17+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T13:17+08:00",
+    "fieldResearch25": "已同步 2026-12-19T13:17+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-19T12:23+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-19T13:17+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4701,11 +4701,23 @@
     "Key Ferrari F1 engineer Matteo Togninalli departs Maranello": "法拉利 F1 首席工程師馬泰奧·托尼納利 (Matteo Togninalli) 離開馬拉內羅",
     "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT": "前 F1 車手傑克·杜漢 (Jack Doohan) 確定將代表豐田原廠車隊參加 Super GT 賽事",
     "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car": "弗雷德·瓦塞爾 (Fred Vasseur) 的突然離職引發了人們對法拉利 2027 年 F1 賽車的新疑問",
-    "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit": "F1 專家敦促法拉利讓路易斯·漢米爾頓 (Lewis Hamilton)「參與討論」，以選出弗雷德·瓦瑟 (Fred Vasseur) 的接任人選。"
+    "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit": "F1 專家敦促法拉利讓路易斯·漢米爾頓 (Lewis Hamilton)「參與討論」，以選出弗雷德·瓦瑟 (Fred Vasseur) 的接任人選。",
+    "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\"": "一位祖父的 F1 驚喜如何愈來愈大：「我收過最好的禮物」",
+    "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles": "在地面效應的競爭中，賓士將 2026 年 F1 賽季稱為「屬於我們的一年」",
+    "Max Verstappen moved to tears by Gianpiero Lambiase farewell video": "吉安皮耶羅·藍比亞塞 (Gianpiero Lambiase) 的告別影片讓馬克斯·維斯塔潘 (Max Verstappen) 淚流滿面",
+    "Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars": "前 F1 車手艾德里安·蘇蒂爾 (Adrian Sutil) 的詐欺案開庭審理，他被指控對超跑進行重複融資。",
+    "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"": "傑瑞米·克拉克森 (Jeremy Clarkson) 表示，路易斯·漢米爾頓 (Lewis Hamilton)「似乎是根據演算法來形成自己的觀點」。",
+    "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari": "奧特馬·薩夫瑙爾 (Otmar Szafnauer) 指出克里斯蒂安·霍納 (Christian Horner) 接掌法拉利 (Ferrari) 的兩大阻礙",
+    "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit": "據報導，在弗雷德·瓦塞爾 (Fred Vasseur) 離職後，法拉利賽道工程主管也將離職。",
+    "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title": "在麥斯·維斯塔潘 (Max Verstappen) 於 2021 年阿布達比奪得冠軍之前，詹皮耶羅·藍比亞塞 (Gianpiero Lambiase)「已經完全放棄希望」。",
+    "Will Audi’s 2027 F1 season actually be a write-off?": "奧迪的 2027 年 F1 賽季真的會被視為失敗嗎？",
+    "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up": "深入報導法拉利饒富趣味的聖誕午宴，F1 車隊老闆的尋覓工作正加緊進行中",
+    "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff": "約翰·埃爾坎 (John Elkann) 在向高階主管宣布弗雷德·瓦塞爾 (Fred Vasseur) 離職的消息時，發出「強烈」警告。",
+    "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner": "克雷格·斯萊特 (Craig Slater)：法拉利「不評估」克里斯蒂安·霍納 (Christian Horner)「將是愚蠢的」"
   },
   "translationUsage": {
     "day": "2026-12-19",
-    "chars": 2294
+    "chars": 3222
   },
   "raidBosses24": [
     {
