@@ -2807,6 +2807,14 @@
   ],
   "news": [
     {
+      "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
+      "link": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-19T14:46:39+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport."
+    },
+    {
       "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
       "link": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-19T14:30:02+00:00",
@@ -3077,14 +3085,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Gianpiero Lambiase has revealed that he had \"given up all hope\" of Max Verstappen winning the 2021 world championship for most of the Abu Dhabi title decider."
-    },
-    {
-      "title": "Will Audi’s 2027 F1 season actually be a write-off?",
-      "link": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-17T11:47:44+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at once:…"
     },
     {
       "title": "購票體驗將隨著「Pokémon GO Tour：阿羅拉地區」活動迎來升級！ - Pokémon GO",
@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-19T22:49+08:00",
+    "events": "已同步 2026-12-19T23:46+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-19T22:49+08:00",
-    "constructors": "已同步 2026-12-19T22:49+08:00",
+    "drivers": "已同步 2026-12-19T23:46+08:00",
+    "constructors": "已同步 2026-12-19T23:46+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-19T22:49+08:00",
-    "news2": "已同步 2026-12-19T22:49+08:00",
+    "news1": "已同步 2026-12-19T23:46+08:00",
+    "news2": "已同步 2026-12-19T23:46+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；185/274 則已快取；每日使用 3926/4000 字元",
-    "raidBosses24": "已同步 2026-12-19T22:49+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T22:49+08:00",
-    "fieldResearch25": "已同步 2026-12-19T22:49+08:00"
+    "translation": "本次新增 0 則；184/274 則已快取；每日使用 3926/4000 字元",
+    "raidBosses24": "已同步 2026-12-19T23:46+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T23:46+08:00",
+    "fieldResearch25": "已同步 2026-12-19T23:46+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-19T22:49+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-19T23:46+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
