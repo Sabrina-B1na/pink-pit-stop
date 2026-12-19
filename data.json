@@ -3228,14 +3228,6 @@
       "excerpt": ""
     },
     {
-      "title": "「Pokémon GO Fest 2026：全球 」星期天團體戰活動更新 - Pokémon GO",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VdTh1TlYwelQyLUZwS09PZnMwYkpmem9tY0I2ZkRBZDM5Y05oelkxOW5XSEc3ZE9HbkxVZ081bnBlRkVVQWg4blhPYUV0V1EyWmJ2dUwwbDJkd3h1UXYwN3Myei1DSlpiaDFJ?oc=5",
-      "date": "2026-07-17T07:00:00+00:00",
-      "source": "Google News · Pokémon GO 官方網站索引",
-      "kind": "Pokémon GO",
-      "excerpt": ""
-    },
-    {
       "title": "「Scopely Explore」正式登場 - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKTTNkTUxaQ3hDMmk0ZnZtLXdIa3ptRTZTeTUwU1R1dXNjSVlTV1h2OFRnQkxxaDVPUE5OSUVfNmdFOGtGVzFUd25ZbVhkalcyRTNJekVNZTh2bXMwdHMzUkRCMUZGQQ?oc=5",
       "date": "2026-07-06T07:00:00+00:00",
@@ -3356,6 +3348,14 @@
       "excerpt": ""
     },
     {
+      "title": "趕快充電挑戰「電光高瓦數」活動，解鎖首度登場的「電海燕」！ - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KaGpNUmtmdzFpMlBuX0hwa2xQUlVtYXdyczZyRXJ1ODdkNTJNd0ZOOTNULTB6SHVHZnRKNWlMQVM0VEwwMm52WnROM29UWHJoek1HQjNyTUhEYWFnZ3hnOGtBWXk?oc=5",
+      "date": "2026-01-05T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO",
+      "excerpt": ""
+    },
+    {
       "title": "和《Pokémon GO》新年活動一起喜迎2026年到來！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FMGtYclZfTDExUHZLSEhLTFNSbXpnaDBOYm9lbDBxSmRtaGZEeDZ4OTZYUnFnZm1YV1RZTG9SYmpldENKVFRVeFE1dXVNSGRJYXRmOS0wQ0JBd1JwUkE?oc=5",
       "date": "2025-12-15T08:00:00+00:00",
@@ -3397,22 +3397,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-19T08:16+08:00",
+    "events": "已同步 2026-12-19T09:24+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-19T08:16+08:00",
-    "constructors": "已同步 2026-12-19T08:16+08:00",
+    "drivers": "已同步 2026-12-19T09:24+08:00",
+    "constructors": "已同步 2026-12-19T09:24+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-19T08:16+08:00",
-    "news2": "已同步 2026-12-19T08:16+08:00",
+    "news1": "已同步 2026-12-19T09:24+08:00",
+    "news2": "已同步 2026-12-19T09:24+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 12 則；128/275 則已快取；每日使用 333/4000 字元",
-    "raidBosses24": "已同步 2026-12-19T08:16+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T08:16+08:00",
-    "fieldResearch25": "已同步 2026-12-19T08:16+08:00"
+    "translation": "本次新增 12 則；140/275 則已快取；每日使用 507/4000 字元",
+    "raidBosses24": "已同步 2026-12-19T09:24+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T09:24+08:00",
+    "fieldResearch25": "已同步 2026-12-19T09:24+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-19T08:16+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-19T09:24+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4653,11 +4653,23 @@
     "Make 5 Curveball Throws in a row": "連續投出 5 次曲球",
     "Make 5 Great Curveball Throws in a row": "連續投出 5 次漂亮的曲球",
     "Make an Excellent Throw": "投出完美一球",
-    "Battling Tasks": "戰鬥任務"
+    "Battling Tasks": "戰鬥任務",
+    "Win a raid": "勝出 1 場突擊戰",
+    "Win 3 raids": "贏得 3 場突襲",
+    "Win a three-star raid or higher": "贏得三星或以上的突襲",
+    "Win 5 raids": "贏得 5 場突襲",
+    "Win a Max Battle": "贏得一場極限對戰",
+    "Exploring Tasks": "探索任務",
+    "Earn 10000 Stardust": "賺取 10000 顆星塵",
+    "Earn 10000 XP": "獲得 10000 經驗值",
+    "Explore 2 km": "探索 2 公里",
+    "Hatch an Egg": "孵化一顆蛋",
+    "Hatch 2 Eggs": "孵化 2 顆蛋",
+    "Hatch 5 Eggs": "孵化 5 顆蛋"
   },
   "translationUsage": {
     "day": "2026-12-19",
-    "chars": 333
+    "chars": 507
   },
   "raidBosses24": [
     {
