@@ -3397,22 +3397,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-19T14:17+08:00",
+    "events": "已同步 2026-12-19T15:33+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-19T14:17+08:00",
-    "constructors": "已同步 2026-12-19T14:17+08:00",
+    "drivers": "已同步 2026-12-19T15:33+08:00",
+    "constructors": "已同步 2026-12-19T15:33+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-19T14:17+08:00",
-    "news2": "已同步 2026-12-19T14:17+08:00",
+    "news1": "已同步 2026-12-19T15:33+08:00",
+    "news2": "已同步 2026-12-19T15:33+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；188/275 則已快取；每日使用 3278/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-19T14:17+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T14:17+08:00",
-    "fieldResearch25": "已同步 2026-12-19T14:17+08:00"
+    "translation": "本次新增 7 則；195/275 則已快取；每日使用 3926/4000 字元",
+    "raidBosses24": "已同步 2026-12-19T15:33+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-19T15:33+08:00",
+    "fieldResearch25": "已同步 2026-12-19T15:33+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-19T14:17+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-19T15:33+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4713,11 +4713,18 @@
     "Will Audi’s 2027 F1 season actually be a write-off?": "奧迪的 2027 年 F1 賽季真的會被視為失敗嗎？",
     "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up": "深入報導法拉利饒富趣味的聖誕午宴，F1 車隊老闆的尋覓工作正加緊進行中",
     "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff": "約翰·埃爾坎 (John Elkann) 在向高階主管宣布弗雷德·瓦塞爾 (Fred Vasseur) 離職的消息時，發出「強烈」警告。",
-    "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner": "克雷格·斯萊特 (Craig Slater)：法拉利「不評估」克里斯蒂安·霍納 (Christian Horner)「將是愚蠢的」"
+    "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner": "克雷格·斯萊特 (Craig Slater)：法拉利「不評估」克里斯蒂安·霍納 (Christian Horner)「將是愚蠢的」",
+    "Ferrari CEO explains Fred Vasseur's exit as F1 team boss": "法拉利執行長解釋弗雷德·瓦瑟 (Fred Vasseur) 卸任 F1 車隊領隊的原因",
+    "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"": "法拉利對下一任 F1 車隊老闆的期望：「我們需要的是領導力，而不是大咖。」",
+    "Ferrari reveals name and launch date for 2027 F1 car": "法拉利公佈 2027 年 F1 賽車的名稱與發表日期",
+    "Cadillac F1 owners cleared from criminal investigation in United States": "凱迪拉克 F1 車主已在美國的刑事調查中脫身",
+    "Lando Norris: Mercedes will remain the team to beat in F1 2027": "蘭多·諾里斯 (Lando Norris)：賓士車隊 (Mercedes) 將仍是 2027 年 F1 賽季中必須擊敗的車隊",
+    "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its…": "前一級方程式車手兼 Sky Sports 評論員馬丁·布倫德爾 (Martin Brundle) 表示，一級方程式的倫敦馬拉松專案對他來說有著「命運的轉折」，因為該專案背後的一位人士……",
+    "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its…": "通用汽車 (General Motors) 公布了 GM Performance Power Units，這是該製造商與其 F1 車隊的控股股東 TWG 成立的合資企業，將建造其……"
   },
   "translationUsage": {
     "day": "2026-12-19",
-    "chars": 3278
+    "chars": 3926
   },
   "raidBosses24": [
     {
