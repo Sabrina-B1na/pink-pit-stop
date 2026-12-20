@@ -2807,6 +2807,22 @@
   ],
   "news": [
     {
+      "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
+      "link": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T12:04:48+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Eddie Irvine has dismissed the long-held view that Michael Schumacher’s work ethic was what set him apart, insisting his former Ferrari team-mate’s success came down…"
+    },
+    {
+      "title": "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit",
+      "link": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T12:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Fred Vasseur’s abrupt resignation from Ferrari put Maranello’s leadership under immediate scrutiny, yet former Formula 1 team principal Otmar Szafnauer believes the…"
+    },
+    {
       "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
       "link": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T11:27:00+00:00",
@@ -3077,22 +3093,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Max Verstappen wiped away tears as he watched a compilation of his best moments with his now-former race engineer Gianpiero Lambiase, who he won four consecutive…"
-    },
-    {
-      "title": "Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars",
-      "link": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-17T16:17:38+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Former Formula 1 driver Adrian Sutil's trial began at Stuttgart's Regional Court on Wednesday, after the 43-year-old was arrested in 2025."
-    },
-    {
-      "title": "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\"",
-      "link": "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-17T15:49:11+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Jeremy Clarkson has become the latest celebrity to take aim at Lewis Hamilton over the comments the seven-time Formula 1 world champion made about wealth during the…"
     },
     {
       "title": "2027年1月炭小侍社群日 - Pokémon GO",
@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-20T19:46+08:00",
+    "events": "已同步 2026-12-20T20:17+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-20T19:46+08:00",
-    "constructors": "已同步 2026-12-20T19:46+08:00",
+    "drivers": "已同步 2026-12-20T20:17+08:00",
+    "constructors": "已同步 2026-12-20T20:17+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-20T19:46+08:00",
-    "news2": "已同步 2026-12-20T19:46+08:00",
+    "news1": "已同步 2026-12-20T20:17+08:00",
+    "news2": "已同步 2026-12-20T20:17+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；209/273 則已快取；每日使用 3937/4000 字元",
-    "raidBosses24": "已同步 2026-12-20T19:46+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T19:46+08:00",
-    "fieldResearch25": "已同步 2026-12-20T19:46+08:00"
+    "translation": "本次新增 0 則；207/273 則已快取；每日使用 3937/4000 字元",
+    "raidBosses24": "已同步 2026-12-20T20:17+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T20:17+08:00",
+    "fieldResearch25": "已同步 2026-12-20T20:17+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-20T19:46+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-20T20:17+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
