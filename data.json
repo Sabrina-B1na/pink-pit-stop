@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-20T07:42+08:00",
+    "events": "已同步 2026-12-20T08:06+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-20T07:42+08:00",
-    "constructors": "已同步 2026-12-20T07:42+08:00",
+    "drivers": "已同步 2026-12-20T08:06+08:00",
+    "constructors": "已同步 2026-12-20T08:06+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-20T07:42+08:00",
-    "news2": "已同步 2026-12-20T07:42+08:00",
+    "news1": "已同步 2026-12-20T08:06+08:00",
+    "news2": "已同步 2026-12-20T08:06+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；183/274 則已快取；每日使用 3926/4000 字元",
-    "raidBosses24": "已同步 2026-12-20T07:42+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T07:42+08:00",
-    "fieldResearch25": "已同步 2026-12-20T07:42+08:00"
+    "translation": "本次新增 12 則；195/274 則已快取；每日使用 1176/4000 字元",
+    "raidBosses24": "已同步 2026-12-20T08:06+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T08:06+08:00",
+    "fieldResearch25": "已同步 2026-12-20T08:06+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-20T07:42+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-20T08:06+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4691,11 +4691,23 @@
     "Cadillac F1 owners cleared from criminal investigation in United States": "凱迪拉克 F1 車主已在美國的刑事調查中脫身",
     "Lando Norris: Mercedes will remain the team to beat in F1 2027": "蘭多·諾里斯 (Lando Norris)：賓士車隊 (Mercedes) 將仍是 2027 年 F1 賽季中必須擊敗的車隊",
     "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its…": "前一級方程式車手兼 Sky Sports 評論員馬丁·布倫德爾 (Martin Brundle) 表示，一級方程式的倫敦馬拉松專案對他來說有著「命運的轉折」，因為該專案背後的一位人士……",
-    "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its…": "通用汽車 (General Motors) 公布了 GM Performance Power Units，這是該製造商與其 F1 車隊的控股股東 TWG 成立的合資企業，將建造其……"
+    "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its…": "通用汽車 (General Motors) 公布了 GM Performance Power Units，這是該製造商與其 F1 車隊的控股股東 TWG 成立的合資企業，將建造其……",
+    "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems": "馬克斯·維斯塔潘 (Max Verstappen) 回憶詹皮耶羅·蘭比亞塞 (Gianpiero Lambiase) 如何克服他的「完全災難」無線電問題",
+    "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola": "2 萬名車迷在伊莫拉為基米·安東內利 (Kimi Antonelli) 歡呼，慶祝他奪得 2026 年 F1 世界冠軍",
+    "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"": "《艾蜜莉在巴黎》女主角莉莉·柯林斯 (Lily Collins) 回憶起讓她「差點吐出來」的賽爾吉歐·培瑞茲 (Sergio Perez) F1 排位賽單圈紀錄。",
+    "Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him": "馬丁·布倫德爾 (Martin Brundle) 回憶起金·卡戴珊 (Kim Kardashian) 在摩納哥大獎賽的插曲，並坦言 F1 起跑線巡禮仍讓他感到害怕。",
+    "Otmar Szafnauer questions Ferrari's handling of Fred Vasseur's shock F1 exit": "奧特馬·薩夫諾爾 (Otmar Szafnauer) 對法拉利 (Ferrari) 處理弗雷德·瓦瑟 (Fred Vasseur) 令人震驚的 F1 退賽一事提出質疑",
+    "Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\"": "艾迪·厄文 (Eddie Irvine) 在麥斯·維斯塔潘 (Max Verstappen) 身上看到麥可·舒馬克 (Michael Schumacher) 的影子：「每圈都像個怪物」",
+    "Kimi Antonelli’s first autograph as F1 world champion goes on a one-of-one Topps card": "基米·安東內利 (Kimi Antonelli) 身為 F1 世界冠軍的第一個簽名將出現在一張獨一無二的 Topps 卡片上",
+    "Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison": "京特·史坦納 (Guenther Steiner) 表示，弗雷德·瓦塞爾 (Fred Vasseur) 對簽下路易斯·漢米爾頓 (Lewis Hamilton) 並將他與麥可·舒馬克 (Michael Schumacher) 相提並論感到「後悔」。",
+    "George Russell teases January reveal for \"summery\" new car he came up with in 2023": "喬治·羅素 (George Russell) 預告將於 1 月揭曉他於 2023 年構思的「夏日風」新車",
+    "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored": "法拉利對 2026 年 F1 賽季的黯淡收尾感到不滿，執行長呼籲恢復和諧。",
+    "When Max Verstappen finally broke his decade-long Marina Bay drought to claim his first Singapore Grand Prix victory on 11 October 2026, he did it without a working…": "2026 年 10 月 11 日，當麥斯·維斯塔潘 (Max Verstappen) 終於打破了他在濱海灣賽道長達十年的勝利荒，奪得他的首場新加坡大獎賽冠軍時，他是在沒有正常運作的……情況下做到的。",
+    "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport.": "12 圈、幾次爆胎，以及一整年的高潮，這一切都已載入賽車運動與義大利體育的歷史。"
   },
   "translationUsage": {
-    "day": "2026-12-19",
-    "chars": 3926
+    "day": "2026-12-20",
+    "chars": 1176
   },
   "raidBosses24": [
     {
