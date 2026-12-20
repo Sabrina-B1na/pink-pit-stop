@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-20T09:57+08:00",
+    "events": "已同步 2026-12-20T10:54+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-20T09:57+08:00",
-    "constructors": "已同步 2026-12-20T09:57+08:00",
+    "drivers": "已同步 2026-12-20T10:54+08:00",
+    "constructors": "已同步 2026-12-20T10:54+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-20T09:57+08:00",
-    "news2": "已同步 2026-12-20T09:57+08:00",
+    "news1": "已同步 2026-12-20T10:54+08:00",
+    "news2": "已同步 2026-12-20T10:54+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；187/271 則已快取；每日使用 1354/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-20T09:57+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T09:57+08:00",
-    "fieldResearch25": "已同步 2026-12-20T09:57+08:00"
+    "translation": "本次新增 12 則；199/271 則已快取；每日使用 2479/4000 字元",
+    "raidBosses24": "已同步 2026-12-20T10:54+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T10:54+08:00",
+    "fieldResearch25": "已同步 2026-12-20T10:54+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-20T09:57+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-20T10:54+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4703,11 +4703,23 @@
     "George Russell teases January reveal for \"summery\" new car he came up with in 2023": "喬治·羅素 (George Russell) 預告將於 1 月揭曉他於 2023 年構思的「夏日風」新車",
     "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored": "法拉利對 2026 年 F1 賽季的黯淡收尾感到不滿，執行長呼籲恢復和諧。",
     "When Max Verstappen finally broke his decade-long Marina Bay drought to claim his first Singapore Grand Prix victory on 11 October 2026, he did it without a working…": "2026 年 10 月 11 日，當麥斯·維斯塔潘 (Max Verstappen) 終於打破了他在濱海灣賽道長達十年的勝利荒，奪得他的首場新加坡大獎賽冠軍時，他是在沒有正常運作的……情況下做到的。",
-    "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport.": "12 圈、幾次爆胎，以及一整年的高潮，這一切都已載入賽車運動與義大利體育的歷史。"
+    "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport.": "12 圈、幾次爆胎，以及一整年的高潮，這一切都已載入賽車運動與義大利體育的歷史。",
+    "Clone Pikachu": "複製皮卡丘",
+    "Clone Venusaur": "複製妙蛙花",
+    "Clone Charizard": "複製噴火龍",
+    "Clone Blastoise": "複製水箭龜",
+    "Armored Mewtwo": "裝甲超夢",
+    "Emily in Paris star Lily Collins has shared details on the hot laps experience with Cadillac Formula 1 driver Sergio Perez, which was filmed as part of the upcoming…": "《艾蜜莉在巴黎》的主演莉莉·柯林斯 (Lily Collins) 分享了與凱迪拉克一級方程式賽車手賽爾吉歐·培瑞茲 (Sergio Perez) 一起體驗熱圈的細節，這段影片是即將上映的……",
+    "Former Formula 1 driver and Sky Sports pundit Martin Brundle has admitted that his famous F1 grid walk still leaves him nervous almost three decades after he first…": "前一級方程式賽車手兼 Sky Sports 評論員馬丁·布倫德爾 (Martin Brundle) 坦言，即使距離他首次進行著名的 F1 起跑線巡禮已過了近三十年，他至今仍會感到緊張。",
+    "Former Formula 1 team principal Otmar Szafnauer is not taking Ferrari’s official line on Fred Vasseur’s sudden exit at face value.": "前一級方程式車隊領隊奧特馬·薩夫瑙爾 (Otmar Szafnauer) 並未照單全收法拉利對弗雷德·瓦塞爾 (Fred Vasseur) 突然離職的官方說法。",
+    "Former Formula 1 driver Eddie Irvine believes four-time champion Max Verstappen stands alone in the current field, despite the Red Bull driver ending a second…": "前一級方程式車手艾迪·厄文 (Eddie Irvine) 認為，儘管紅牛車隊車手馬克斯·維斯塔潘 (Max Verstappen) 在本賽季排名第二，但這位四屆冠軍在當今車壇中仍是獨一無二的存在。",
+    "Following his celebration as the 2026 Formula 1 world champion, Kimi Antonelli has signed a one-of-one Topps NOW card to commemorate the moment.": "在慶祝成為 2026 年一級方程式世界冠軍之後，基米·安東內利 (Kimi Antonelli) 簽署了一張獨一無二的 Topps NOW 卡，以紀念這一刻。",
+    "Days after Fred Vasseur resigned with immediate effect from Ferrari on 14 December, citing \"personal reasons\", former Haas boss Guenther Steiner offered a blunt…": "12 月 14 日，法拉利車隊領隊弗雷德·瓦塞爾 (Fred Vasseur) 以「個人原因」為由，立即辭職。幾天後，前哈斯車隊領隊貢特爾·施泰納 (Guenther Steiner) 直言不諱地表示……",
+    "Mercedes Formula 1 driver George Russell has teased a new car that nobody has seen yet, and he says it will be revealed in January.": "賓士一級方程式車手喬治·羅素 (George Russell) 預告了一款尚未公開的新車，並表示該車將於 1 月份亮相。"
   },
   "translationUsage": {
     "day": "2026-12-20",
-    "chars": 1354
+    "chars": 2479
   },
   "raidBosses24": [
     {
