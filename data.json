@@ -2807,6 +2807,22 @@
   ],
   "news": [
     {
+      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
+      "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
+    },
+    {
+      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
+      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
+    },
+    {
       "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
       "link": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T12:04:48+00:00",
@@ -3077,22 +3093,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "A FaceTime call between an Austin content creator and her grandfather became one of the warmest fan stories of Formula 1's 2026 United States Grand Prix weekend."
-    },
-    {
-      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-      "link": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-17T17:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era."
-    },
-    {
-      "title": "Max Verstappen moved to tears by Gianpiero Lambiase farewell video",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-17T16:54:24+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Max Verstappen wiped away tears as he watched a compilation of his best moments with his now-former race engineer Gianpiero Lambiase, who he won four consecutive…"
     },
     {
       "title": "2027年1月炭小侍社群日 - Pokémon GO",
@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-20T20:17+08:00",
+    "events": "已同步 2026-12-20T21:33+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-20T20:17+08:00",
-    "constructors": "已同步 2026-12-20T20:17+08:00",
+    "drivers": "已同步 2026-12-20T21:33+08:00",
+    "constructors": "已同步 2026-12-20T21:33+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-20T20:17+08:00",
-    "news2": "已同步 2026-12-20T20:17+08:00",
+    "news1": "已同步 2026-12-20T21:33+08:00",
+    "news2": "已同步 2026-12-20T21:33+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；207/273 則已快取；每日使用 3937/4000 字元",
-    "raidBosses24": "已同步 2026-12-20T20:17+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T20:17+08:00",
-    "fieldResearch25": "已同步 2026-12-20T20:17+08:00"
+    "translation": "本次新增 0 則；205/273 則已快取；每日使用 3937/4000 字元",
+    "raidBosses24": "已同步 2026-12-20T21:33+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T21:33+08:00",
+    "fieldResearch25": "已同步 2026-12-20T21:33+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-20T20:17+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-20T21:33+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
