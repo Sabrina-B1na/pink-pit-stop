@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-20T11:55+08:00",
+    "events": "已同步 2026-12-20T12:54+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-20T11:55+08:00",
-    "constructors": "已同步 2026-12-20T11:55+08:00",
+    "drivers": "已同步 2026-12-20T12:54+08:00",
+    "constructors": "已同步 2026-12-20T12:54+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-20T11:55+08:00",
-    "news2": "已同步 2026-12-20T11:55+08:00",
+    "news1": "已同步 2026-12-20T12:54+08:00",
+    "news2": "已同步 2026-12-20T12:54+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；199/271 則已快取；每日使用 2589/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-20T11:55+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T11:55+08:00",
-    "fieldResearch25": "已同步 2026-12-20T11:55+08:00"
+    "translation": "本次新增 9 則；208/271 則已快取；每日使用 3937/4000 字元",
+    "raidBosses24": "已同步 2026-12-20T12:54+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-20T12:54+08:00",
+    "fieldResearch25": "已同步 2026-12-20T12:54+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-20T11:55+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-20T12:54+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4715,11 +4715,20 @@
     "Former Formula 1 driver Eddie Irvine believes four-time champion Max Verstappen stands alone in the current field, despite the Red Bull driver ending a second…": "前一級方程式車手艾迪·厄文 (Eddie Irvine) 認為，儘管紅牛車隊車手馬克斯·維斯塔潘 (Max Verstappen) 在本賽季排名第二，但這位四屆冠軍在當今車壇中仍是獨一無二的存在。",
     "Following his celebration as the 2026 Formula 1 world champion, Kimi Antonelli has signed a one-of-one Topps NOW card to commemorate the moment.": "在慶祝成為 2026 年一級方程式世界冠軍之後，基米·安東內利 (Kimi Antonelli) 簽署了一張獨一無二的 Topps NOW 卡，以紀念這一刻。",
     "Days after Fred Vasseur resigned with immediate effect from Ferrari on 14 December, citing \"personal reasons\", former Haas boss Guenther Steiner offered a blunt…": "12 月 14 日，法拉利車隊領隊弗雷德·瓦塞爾 (Fred Vasseur) 以「個人原因」為由，立即辭職。幾天後，前哈斯車隊領隊貢特爾·施泰納 (Guenther Steiner) 直言不諱地表示……",
-    "Mercedes Formula 1 driver George Russell has teased a new car that nobody has seen yet, and he says it will be revealed in January.": "賓士一級方程式車手喬治·羅素 (George Russell) 預告了一款尚未公開的新車，並表示該車將於 1 月份亮相。"
+    "Mercedes Formula 1 driver George Russell has teased a new car that nobody has seen yet, and he says it will be revealed in January.": "賓士一級方程式車手喬治·羅素 (George Russell) 預告了一款尚未公開的新車，並表示該車將於 1 月份亮相。",
+    "Finishing second in the constructors' championship is only one way of reading Ferrari's 2026 Formula 1 season.": "在車隊冠軍排名中名列第二，只是解讀法拉利 2026 年一級方程式賽季表現的一種方式。",
+    "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build…": "通用汽車 (General Motors) 公布了 GM Performance Power Units，這是該製造商與其一級方程式車隊的控股股東 TWG 成立的合資企業，該企業將建造……",
+    "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1.": "麥斯·維斯塔潘 (Max Verstappen) 從未掩飾過他對賽季結束慶功宴的漠不關心，也從未掩飾過他對未奪得冠軍的無感。",
+    "Having won the Spanish Formula 4 title, Kasper Schormans has become the latest member of Red Bull’s development programme, aimed at bringing young talent into Formula 1.": "在贏得西班牙四級方程式錦標賽冠軍後，卡斯珀·蕭曼斯 (Kasper Schormans) 成為紅牛發展計畫的最新成員，該計畫旨在將年輕有為的人才帶入一級方程式賽車。",
+    "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself.": "無論誰接替弗雷德·瓦塞爾 (Fred Vasseur) 成為法拉利車隊領隊，他繼承的都將不僅僅是動力單元的劣勢，還包括一個在 2026 年底陷入混亂的車隊。",
+    "Ferrari introduced five major upgrades during the 2026 Formula 1 season, but perhaps the Scuderia could have done without the last one, according to former team…": "法拉利車隊在 2026 年的 F1 賽季中推出了五項重大升級，但根據前車隊成員的說法，法拉利車隊或許可以不用進行最後一項升級。",
+    "Replacing Formula 1’s sharpest pitwall voice is no small ask, yet Max Verstappen has one firm rule for incoming full-time race engineer Tom Hart ahead of 2027: do not…": "要取代一級方程式賽車中最犀利的維修站牆聲音並非易事，然而，在 2027 年之前，麥斯·維斯塔潘 (Max Verstappen) 對即將上任的全職賽車工程師湯姆·哈特 (Tom Hart) 有一項明確的規定：不要……",
+    "Formula 1 driver Isack Hadjar took on an off-road challenge against fellow Red Bull Motorsport drivers: Toyota's World Rally Championship driver Takamoto Katsuta,…": "一級方程式車手 Isack Hadjar 與其他紅牛賽車運動車手進行越野挑戰：豐田世界拉力錦標賽車手 Takamoto Katsuta……",
+    "Racing Bulls Formula 1 driver Liam Lawson picked a 1960s classic as his dream car when a young fan quizzed him at this year's Goodwood Festival of Speed.": "在今年的古德伍德速度節 (Goodwood Festival of Speed) 上，當一位年輕車迷向 Racing Bulls 一級方程式車手利亞姆·勞森 (Liam Lawson) 提問時，他選擇了一款 1960 年代的經典車款作為自己的夢想車。"
   },
   "translationUsage": {
     "day": "2026-12-20",
-    "chars": 2589
+    "chars": 3937
   },
   "raidBosses24": [
     {
