@@ -3007,6 +3007,14 @@
       "excerpt": "Finishing second in the constructors' championship is only one way of reading Ferrari's 2026 Formula 1 season."
     },
     {
+      "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybURWZ1hYU2JVdnFrRWJ1WUZiVHlyVmp1LURfN0hpZUFDMDRzb3dWRU10anV6UjhISEhBX3VpQlN5Z2FoeFRhS1BmQTdEQnIyaFlrVzI2LVRjTHZlVzZmOGJ6Y2kwQ2dnUlFNajZDUQ?oc=5",
+      "date": "2026-12-19T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO",
+      "excerpt": ""
+    },
+    {
       "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
       "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-18T20:00:02+00:00",
@@ -3106,14 +3114,6 @@
       "title": "購票體驗將隨著「Pokémon GO Tour：阿羅拉地區」活動迎來升級！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GUmh3TFQ0SmtRSjd2a2dlTllrTWpDYjJyLXpGZ2dYYmU4d0VKQ29GYm5TMGxQLXJGVVVsTlgySzZib25UMW02NFJvMlJaTnI4Q1RLQzVDdUFlczlydGcybk9MS1ZVT1lPbkpsZDBVX0ZXS1lLR05fUWZCclR5eDQ?oc=5",
       "date": "2026-12-01T08:00:00+00:00",
-      "source": "Google News · Pokémon GO 官方網站索引",
-      "kind": "Pokémon GO",
-      "excerpt": ""
-    },
-    {
-      "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybURWZ1hYU2JVdnFrRWJ1WUZiVHlyVmp1LURfN0hpZUFDMDRzb3dWRU10anV6UjhISEhBX3VpQlN5Z2FoeFRhS1BmQTdEQnIyaFlrVzI2LVRjTHZlVzZmOGJ6Y2kwQ2dnUlFNajZDUQ?oc=5",
-      "date": "2026-11-30T08:00:00+00:00",
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
       "excerpt": ""
@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-21T23:30+08:00",
+    "events": "已同步 2026-12-22T00:28+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-21T23:30+08:00",
-    "constructors": "已同步 2026-12-21T23:30+08:00",
+    "drivers": "已同步 2026-12-22T00:28+08:00",
+    "constructors": "已同步 2026-12-22T00:28+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-21T23:30+08:00",
-    "news2": "已同步 2026-12-21T22:35+08:00；本次更新失敗，保留既有資料",
+    "news1": "已同步 2026-12-22T00:28+08:00",
+    "news2": "已同步 2026-12-22T00:28+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；261/274 則已快取；每日使用 3994/4000 字元",
-    "raidBosses24": "已同步 2026-12-21T23:30+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T23:30+08:00",
-    "fieldResearch25": "已同步 2026-12-21T23:30+08:00"
+    "translation": "本次新增 0 則；260/273 則已快取；每日使用 3994/4000 字元",
+    "raidBosses24": "已同步 2026-12-22T00:28+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T00:28+08:00",
+    "fieldResearch25": "已同步 2026-12-22T00:28+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-21T23:30+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-22T00:28+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
