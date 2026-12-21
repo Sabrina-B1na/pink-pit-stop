@@ -1,22 +1,6 @@
 {
   "events": [
     {
-      "eventID": "clone-special-raid-day-2026",
-      "name": "Clone Special Raid Day",
-      "eventType": "raid-day",
-      "heading": "Raid Day",
-      "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
       "eventID": "choose-your-path-daydream-destinations-2026-12-15",
       "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
       "eventType": "choose-your-path",
@@ -1457,12 +1441,12 @@
       }
     },
     {
-      "eventID": "max-battle-day-january-2027",
-      "name": "Max Battle Day",
+      "eventID": "gigantamax-toxtricity-max-battle-day-2027",
+      "name": "Gigantamax Toxtricity Max Battle Day",
       "eventType": "max-battles",
       "heading": "Max Battles",
-      "link": "https://leekduck.com/events/max-battle-day-january-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "link": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
       "start": "2027-01-23T14:00:00.000",
       "end": "2027-01-23T17:00:00.000",
       "extraData": {
@@ -3368,22 +3352,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-22T05:23+08:00",
+    "events": "已同步 2026-12-22T06:23+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-22T05:23+08:00",
-    "constructors": "已同步 2026-12-22T05:23+08:00",
+    "drivers": "已同步 2026-12-22T06:23+08:00",
+    "constructors": "已同步 2026-12-22T06:23+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-22T05:23+08:00",
-    "news2": "已同步 2026-12-22T05:23+08:00",
+    "news1": "已同步 2026-12-22T06:23+08:00",
+    "news2": "已同步 2026-12-22T06:23+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；252/273 則已快取；每日使用 3994/4000 字元",
-    "raidBosses24": "已同步 2026-12-22T05:23+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T05:23+08:00",
-    "fieldResearch25": "已同步 2026-12-22T05:23+08:00"
+    "translation": "本次新增 0 則；250/272 則已快取；每日使用 3994/4000 字元",
+    "raidBosses24": "已同步 2026-12-22T06:23+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T06:23+08:00",
+    "fieldResearch25": "已同步 2026-12-22T06:23+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-22T05:23+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-22T06:23+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
