@@ -2807,6 +2807,14 @@
   ],
   "news": [
     {
+      "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+      "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T23:55:12+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver."
+    },
+    {
       "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
       "link": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T16:00:04+00:00",
@@ -3077,14 +3085,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Over more than a decade on Red Bull’s pitwall, Gianpiero Lambiase and Max Verstappen built Formula 1’s sharpest, most unfiltered radio shorthand."
-    },
-    {
-      "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
-      "link": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-18T09:16:42+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team…"
     },
     {
       "title": "2027年1月炭小侍社群日 - Pokémon GO",
@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-21T07:21+08:00",
+    "events": "已同步 2026-12-21T08:27+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-21T07:21+08:00",
-    "constructors": "已同步 2026-12-21T07:21+08:00",
+    "drivers": "已同步 2026-12-21T08:27+08:00",
+    "constructors": "已同步 2026-12-21T08:27+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-21T07:21+08:00",
-    "news2": "已同步 2026-12-21T07:21+08:00",
+    "news1": "已同步 2026-12-21T08:27+08:00",
+    "news2": "已同步 2026-12-21T08:27+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；202/274 則已快取；每日使用 3996/4000 字元",
-    "raidBosses24": "已同步 2026-12-21T07:21+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T07:21+08:00",
-    "fieldResearch25": "已同步 2026-12-21T07:21+08:00"
+    "translation": "本次新增 12 則；213/274 則已快取；每日使用 1097/4000 字元",
+    "raidBosses24": "已同步 2026-12-21T08:27+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T08:27+08:00",
+    "fieldResearch25": "已同步 2026-12-21T08:27+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-21T07:21+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-21T08:27+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4725,11 +4725,23 @@
     "Replacing Formula 1’s sharpest pitwall voice is no small ask, yet Max Verstappen has one firm rule for incoming full-time race engineer Tom Hart ahead of 2027: do not…": "要取代一級方程式賽車中最犀利的維修站牆聲音並非易事，然而，在 2027 年之前，麥斯·維斯塔潘 (Max Verstappen) 對即將上任的全職賽車工程師湯姆·哈特 (Tom Hart) 有一項明確的規定：不要……",
     "Formula 1 driver Isack Hadjar took on an off-road challenge against fellow Red Bull Motorsport drivers: Toyota's World Rally Championship driver Takamoto Katsuta,…": "一級方程式車手 Isack Hadjar 與其他紅牛賽車運動車手進行越野挑戰：豐田世界拉力錦標賽車手 Takamoto Katsuta……",
     "Racing Bulls Formula 1 driver Liam Lawson picked a 1960s classic as his dream car when a young fan quizzed him at this year's Goodwood Festival of Speed.": "在今年的古德伍德速度節 (Goodwood Festival of Speed) 上，當一位年輕車迷向 Racing Bulls 一級方程式車手利亞姆·勞森 (Liam Lawson) 提問時，他選擇了一款 1960 年代的經典車款作為自己的夢想車。",
-    "Why Martin Brundle names Ayrton Senna as greatest F1 driver": "為什麼馬丁·布倫德爾 (Martin Brundle) 將艾爾頓·塞納 (Ayrton Senna) 評為最出色的 F1 車手"
+    "Why Martin Brundle names Ayrton Senna as greatest F1 driver": "為什麼馬丁·布倫德爾 (Martin Brundle) 將艾爾頓·塞納 (Ayrton Senna) 評為最出色的 F1 車手",
+    "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine": "根據艾迪·厄文 (Eddie Irvine) 的說法，法拉利無法證明偏袒路易斯·漢米爾頓 (Lewis Hamilton) 或夏爾·勒克萊爾 (Charles Leclerc) 是合理的。",
+    "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season": "詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 指出，在 2023 年賽季中，馬克斯·維斯塔潘 (Max Verstappen) 的統計數據被忽視。",
+    "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role": "京特·史泰納 (Guenther Steiner) 對安德烈亞·斯特拉 (Andrea Stella) 離開麥拉倫 (McLaren) 前往法拉利 (Ferrari) 擔任領導職務一事表示懷疑",
+    "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"": "奧斯卡·皮亞斯特里 (Oscar Piastri) 對麥拉倫 2027 年的 F1 賽車「沒有幻想」，認為它「不會神奇地解決我所有的問題」",
+    "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen": "詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 透露，麥斯·維斯塔潘 (Max Verstappen) 與紅牛 (Red Bull) 的合作關係差點沒有成真。",
+    "2027 Formula 1 pre-season testing: All dates, details and key information": "2027 年一級方程式賽車季前測試：所有日期、詳情與關鍵資訊",
+    "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart": "艾迪·厄文 (Eddie Irvine) 駁斥了「胡說八道」的說法，即麥可·舒馬克 (Michael Schumacher) 的職業道德使他與眾不同。",
+    "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit": "在弗雷德·瓦瑟 (Fred Vasseur) 離職後，奧特馬·斯扎夫瑙爾 (Otmar Szafnauer) 對法拉利 (Ferrari) 的車手政策發出直白的警告。",
+    "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team": "路易斯·漢米爾頓 (Lewis Hamilton) 在與美國特技飛行隊一同駕駛戰鬥機後，預告將有重大消息揭曉。",
+    "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027": "法拉利執行長希望法拉利車隊在 2027 年改善的三件事",
+    "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver.": "前一級方程式賽車手艾迪·厄文 (Eddie Irvine) 表示，法拉利車隊很難找到理由讓路易斯·漢米爾頓 (Lewis Hamilton) 或夏爾·勒克萊爾 (Charles Leclerc) 成為其主力車手。",
+    "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans.": "即使是在 F1 最一面倒的賽季中，仍有一項令人咋舌的統計數據被大多數車迷所忽視。"
   },
   "translationUsage": {
-    "day": "2026-12-20",
-    "chars": 3996
+    "day": "2026-12-21",
+    "chars": 1097
   },
   "raidBosses24": [
     {
