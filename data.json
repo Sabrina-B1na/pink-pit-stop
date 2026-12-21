@@ -2807,6 +2807,14 @@
   ],
   "news": [
     {
+      "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
+      "link": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-21T09:24:52+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down…"
+    },
+    {
       "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
       "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T23:55:12+00:00",
@@ -2847,20 +2855,20 @@
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach…"
     },
     {
-      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
-      "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T13:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
-    },
-    {
       "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
       "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T13:00:03+00:00",
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
+    },
+    {
+      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
+      "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
     },
     {
       "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
@@ -3077,14 +3085,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Former Ferrari team principal Fred Vasseur has called his time at the Maranello outfit a privilege in his first public words on his departure since the team's…"
-    },
-    {
-      "title": "Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen",
-      "link": "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-18T10:12:07+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Over more than a decade on Red Bull’s pitwall, Gianpiero Lambiase and Max Verstappen built Formula 1’s sharpest, most unfiltered radio shorthand."
     },
     {
       "title": "2027年1月炭小侍社群日 - Pokémon GO",
@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-21T16:45+08:00",
+    "events": "已同步 2026-12-21T17:41+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-21T16:45+08:00",
-    "constructors": "已同步 2026-12-21T16:45+08:00",
+    "drivers": "已同步 2026-12-21T17:41+08:00",
+    "constructors": "已同步 2026-12-21T17:41+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-21T16:45+08:00",
-    "news2": "已同步 2026-12-21T16:45+08:00",
+    "news1": "已同步 2026-12-21T17:41+08:00",
+    "news2": "已同步 2026-12-21T16:45+08:00；本次更新失敗，保留既有資料",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；249/274 則已快取；每日使用 3195/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-21T16:45+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T16:45+08:00",
-    "fieldResearch25": "已同步 2026-12-21T16:45+08:00"
+    "translation": "本次新增 12 則；259/274 則已快取；每日使用 3631/4000 字元",
+    "raidBosses24": "已同步 2026-12-21T17:41+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T17:41+08:00",
+    "fieldResearch25": "已同步 2026-12-21T17:41+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-21T16:45+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-21T17:41+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4773,11 +4773,23 @@
     "Treecko Community Day Classic (3/3)": "木守宮社群日經典賽（3/3）",
     "Sceptile": "蜥蜴王",
     "Rocket Radar ×1": "火箭雷達 ×1",
-    "Premium Battle Pass ×1": "高級戰鬥通行證 ×1"
+    "Premium Battle Pass ×1": "高級戰鬥通行證 ×1",
+    "Red Bull picks out the key factors to its 2026 F1 turnaround": "紅牛車隊 (Red Bull) 挑選出 2026 年 F1 賽季扭轉局面的關鍵因素",
+    "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down…": "紅牛車隊從開幕賽中險勝一級方程式中游車隊，到在世界車隊冠軍賽中擊敗麥拉倫車隊奪得第三名，其轉變歸功於……",
+    "10000 XP": "10000 經驗值",
+    "Mega Falinks": "超級多龍梅西亞",
+    "Tornadus (Therian)": "龍捲雲（靈獸形態）",
+    "Thundurus (Therian)": "雷電雲（靈獸形態）",
+    "Landorus (Therian)": "土地神（靈獸形態）",
+    "Mega Latios": "超級拉帝歐斯",
+    "3x Catch Stardust": "3 倍捕捉星塵",
+    "2x Catch Candy": "2 倍捕捉糖果",
+    "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon": "31 級以上的訓練家有 2 倍機會在捕捉寶可夢時獲得 XL 糖果",
+    "3-hour Incense": "3 小時香"
   },
   "translationUsage": {
     "day": "2026-12-21",
-    "chars": 3195
+    "chars": 3631
   },
   "raidBosses24": [
     {
