@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-21T17:41+08:00",
+    "events": "已同步 2026-12-21T18:36+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-21T17:41+08:00",
-    "constructors": "已同步 2026-12-21T17:41+08:00",
+    "drivers": "已同步 2026-12-21T18:36+08:00",
+    "constructors": "已同步 2026-12-21T18:36+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-21T17:41+08:00",
-    "news2": "已同步 2026-12-21T16:45+08:00；本次更新失敗，保留既有資料",
+    "news1": "已同步 2026-12-21T18:36+08:00",
+    "news2": "已同步 2026-12-21T18:36+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 12 則；259/274 則已快取；每日使用 3631/4000 字元",
-    "raidBosses24": "已同步 2026-12-21T17:41+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T17:41+08:00",
-    "fieldResearch25": "已同步 2026-12-21T17:41+08:00"
+    "translation": "本次新增 8 則；267/274 則已快取；每日使用 3994/4000 字元",
+    "raidBosses24": "已同步 2026-12-21T18:36+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T18:36+08:00",
+    "fieldResearch25": "已同步 2026-12-21T18:36+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-21T17:41+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-21T18:36+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4785,11 +4785,19 @@
     "3x Catch Stardust": "3 倍捕捉星塵",
     "2x Catch Candy": "2 倍捕捉糖果",
     "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon": "31 級以上的訓練家有 2 倍機會在捕捉寶可夢時獲得 XL 糖果",
-    "3-hour Incense": "3 小時香"
+    "3-hour Incense": "3 小時香",
+    "1-hour Lures*": "1 小時誘餌*",
+    "One additional Special Trade for a maximum of two for the day*": "額外一筆特別交易，當日最多兩筆*",
+    "50% less Stardust for trades*": "交易所需的星塵減少 50%*",
+    "* The one-hour Lure Module bonus and both trade bonuses run until 9:00 p.m. local time .": "* 一小時的誘餌模組獎勵和兩項交換獎勵將持續至當地時間晚上 9 點。",
+    "The three-hour Incense bonus excludes Daily Adventure Incense. Take a few snapshots during Community Day for a surprise.": "三小時的熏香獎勵不包括每日冒險熏香。在社區日期間拍幾張快照，會有驚喜。",
+    "Charcadet Community Day (1/3)": "鐵臂鯊社群日（1/3）",
+    "Charcadet": "齒目寶可夢",
+    "Star Piece ×1": "星星碎片 ×1"
   },
   "translationUsage": {
     "day": "2026-12-21",
-    "chars": 3631
+    "chars": 3994
   },
   "raidBosses24": [
     {
