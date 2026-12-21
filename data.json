@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-21T13:14+08:00",
+    "events": "已同步 2026-12-21T14:15+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-21T13:14+08:00",
-    "constructors": "已同步 2026-12-21T13:14+08:00",
+    "drivers": "已同步 2026-12-21T14:15+08:00",
+    "constructors": "已同步 2026-12-21T14:15+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-21T13:14+08:00",
-    "news2": "已同步 2026-12-21T13:14+08:00",
+    "news1": "已同步 2026-12-21T14:15+08:00",
+    "news2": "已同步 2026-12-21T14:15+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；237/274 則已快取；每日使用 2920/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-21T13:14+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T13:14+08:00",
-    "fieldResearch25": "已同步 2026-12-21T13:14+08:00"
+    "translation": "本次新增 12 則；249/274 則已快取；每日使用 3179/4000 字元",
+    "raidBosses24": "已同步 2026-12-21T14:15+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T14:15+08:00",
+    "fieldResearch25": "已同步 2026-12-21T14:15+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-21T13:14+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-21T14:15+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4761,11 +4761,23 @@
     "Make 7 Nice Throws": "投出 7 次漂亮投擲",
     "Ultra Ball ×20": "高級球 ×20",
     "Make 5 Great Throws": "投出 5 次出色投擲",
-    "Lucky Egg ×1": "幸運蛋 ×1"
+    "Lucky Egg ×1": "幸運蛋 ×1",
+    "Make 5 Curveball Throws": "投出 5 次曲球",
+    "Incense ×1": "香 ×1",
+    "Treecko Community Day Classic (2/3)": "木守宮團體日經典賽（2/3）",
+    "Grovyle": "森林蜥蜴",
+    "Use 3 Berries to help catch Pokémon": "使用 3 顆莓果來幫助捕捉寶可夢",
+    "Charged TM ×1": "充能招式學習器 ×1",
+    "Use 7 Berries to help catch Pokémon": "使用 7 顆莓果來幫助捕捉寶可夢",
+    "Silver Pinap Berry ×3": "銀色鳳梨果 ×3",
+    "Treecko Community Day Classic (3/3)": "木守宮社群日經典賽（3/3）",
+    "Sceptile": "蜥蜴王",
+    "Rocket Radar ×1": "火箭雷達 ×1",
+    "Premium Battle Pass ×1": "高級戰鬥通行證 ×1"
   },
   "translationUsage": {
     "day": "2026-12-21",
-    "chars": 2920
+    "chars": 3179
   },
   "raidBosses24": [
     {
