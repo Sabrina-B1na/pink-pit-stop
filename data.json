@@ -3368,22 +3368,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-21T10:03+08:00",
+    "events": "已同步 2026-12-21T11:05+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-21T10:03+08:00",
-    "constructors": "已同步 2026-12-21T10:03+08:00",
+    "drivers": "已同步 2026-12-21T11:05+08:00",
+    "constructors": "已同步 2026-12-21T11:05+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-21T10:03+08:00",
-    "news2": "已同步 2026-12-21T10:03+08:00",
+    "news1": "已同步 2026-12-21T11:05+08:00",
+    "news2": "已同步 2026-12-21T11:05+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 12 則；225/274 則已快取；每日使用 2534/4000 字元",
-    "raidBosses24": "已同步 2026-12-21T10:03+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T10:03+08:00",
-    "fieldResearch25": "已同步 2026-12-21T10:03+08:00"
+    "translation": "本次新增 12 則；237/274 則已快取；每日使用 2874/4000 字元",
+    "raidBosses24": "已同步 2026-12-21T11:05+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-21T11:05+08:00",
+    "fieldResearch25": "已同步 2026-12-21T11:05+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-21T10:03+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-21T11:05+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4749,11 +4749,23 @@
     "Ferrari CEO Benedetto Vigna, now acting as team principal following Fred Vasseur's resignation last Monday, has outlined the direction his Formula 1 squad will need…": "法拉利執行長班尼迪多·維涅 (Benedetto Vigna) 在上週一弗雷德·瓦塞爾 (Fred Vasseur) 辭職後，現擔任車隊領隊，他概述了其一級方程式車隊未來需要朝哪個方向發展……",
     "Mega Glalie": "超級冰鬼護",
     "Increased Spawns": "增加的重生點",
-    "3x Catch XP": "3 倍捕捉經驗值"
+    "3x Catch XP": "3 倍捕捉經驗值",
+    "3-hour Incense*": "3 小時香*",
+    "1-hour Lures**": "1 小時誘餌**",
+    "* Incense activated during the event lasts for three hours. This excludes Daily Adventure Incense.": "* 活動期間啟用的熏香持續三小時。這不包括每日冒險熏香。",
+    "** The one-hour Lure Module bonus runs from 2:00 p.m. to 9:00 p.m. local time.": "** 一小時的誘餌模組獎勵活動從當地時間下午 2 點至晚上 9 點舉行。",
+    "Treecko Community Day Classic (1/3)": "木守宮團體日經典賽（1/3）",
+    "Catch 3 Pokémon": "捕捉 3 隻寶可夢",
+    "Treecko": "木守宮",
+    "Catch 5 Pokémon": "捕捉 5 隻寶可夢",
+    "Make 7 Nice Throws": "投出 7 次漂亮投擲",
+    "Ultra Ball ×20": "高級球 ×20",
+    "Make 5 Great Throws": "投出 5 次出色投擲",
+    "Lucky Egg ×1": "幸運蛋 ×1"
   },
   "translationUsage": {
     "day": "2026-12-21",
-    "chars": 2534
+    "chars": 2874
   },
   "raidBosses24": [
     {
