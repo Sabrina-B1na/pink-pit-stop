@@ -2791,6 +2791,14 @@
   ],
   "news": [
     {
+      "title": "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur",
+      "link": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-22T11:41:12+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Among the candidates to succeed Frederic Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner."
+    },
+    {
       "title": "Why Miami was the first sign Piastri needed driving style change",
       "link": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-22T09:25:32+00:00",
@@ -3071,14 +3079,6 @@
       "excerpt": "Having won the Spanish Formula 4 title, Kasper Schormans has become the latest member of Red Bull’s development programme, aimed at bringing young talent into Formula 1."
     },
     {
-      "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
-      "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-18T15:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself."
-    },
-    {
       "title": "關於「超極巨化千面避役極巨對戰日」的更新 - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbjg5T2liZ0owNmYtLV85d2JrdVI1Y2U4aVJOMVlVQTY3NFgzLTlxaUl1ZWl5OWlmY1U5OTU1M1hjc0h3cERMcllWd1JGVjBUZVVFU2gwdFBSdVhPcFV0VkhhNWtTZHZyaTZ2Qg?oc=5",
       "date": "2026-12-18T04:07:16+00:00",
@@ -3352,22 +3352,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-22T19:25+08:00",
+    "events": "已同步 2026-12-22T20:26+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-22T19:25+08:00",
-    "constructors": "已同步 2026-12-22T19:25+08:00",
+    "drivers": "已同步 2026-12-22T20:26+08:00",
+    "constructors": "已同步 2026-12-22T20:26+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-22T19:25+08:00",
-    "news2": "已同步 2026-12-22T19:25+08:00",
+    "news1": "已同步 2026-12-22T20:26+08:00",
+    "news2": "已同步 2026-12-22T20:26+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；276/276 則已快取；每日使用 2107/4000 字元",
-    "raidBosses24": "已同步 2026-12-22T19:25+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T19:25+08:00",
-    "fieldResearch25": "已同步 2026-12-22T19:25+08:00"
+    "translation": "本次新增 2 則；276/276 則已快取；每日使用 2327/4000 字元",
+    "raidBosses24": "已同步 2026-12-22T20:26+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T20:26+08:00",
+    "fieldResearch25": "已同步 2026-12-22T20:26+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-22T19:25+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-22T20:26+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4804,11 +4804,13 @@
     "Mega Mawile": "超級大鋼蛇",
     "Mega Steelix": "超級大鋼蛇",
     "Why Miami was the first sign Piastri needed driving style change": "為什麼邁阿密是皮亞斯特里需要改變駕駛風格的第一個跡象",
-    "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…": "在 2026 年，奧斯卡·皮亞斯特里 (Oscar Piastri) 經歷了他職業生涯中第一個真正的挫折。這位澳洲車手在前一年還在爭奪世界冠軍，但如今卻發現自己難以駕馭麥拉倫賽車……"
+    "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…": "在 2026 年，奧斯卡·皮亞斯特里 (Oscar Piastri) 經歷了他職業生涯中第一個真正的挫折。這位澳洲車手在前一年還在爭奪世界冠軍，但如今卻發現自己難以駕馭麥拉倫賽車……",
+    "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur": "為什麼克里斯蒂安·霍納 (Christian Horner) 應該是法拉利 (Ferrari) 取代弗雷德里克·瓦瑟 (Frederic Vasseur) 的首選人選",
+    "Among the candidates to succeed Frederic Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner.": "在弗雷德里克·瓦瑟爾 (Frederic Vasseur) 的繼任人選中，目前負責 Aprilia MotoGP 計畫的馬西莫·里沃拉 (Massimo Rivola) 仍是領先者。"
   },
   "translationUsage": {
     "day": "2026-12-22",
-    "chars": 2107
+    "chars": 2327
   },
   "raidBosses24": [
     {
