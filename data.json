@@ -3352,22 +3352,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-23T05:19+08:00",
+    "events": "已同步 2026-12-23T06:24+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-23T05:19+08:00",
-    "constructors": "已同步 2026-12-23T05:19+08:00",
+    "drivers": "已同步 2026-12-23T06:24+08:00",
+    "constructors": "已同步 2026-12-23T06:24+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-23T05:19+08:00",
-    "news2": "已同步 2026-12-23T05:19+08:00",
+    "news1": "已同步 2026-12-23T06:24+08:00",
+    "news2": "已同步 2026-12-23T06:24+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；276/276 則已快取；每日使用 3182/4000 字元",
-    "raidBosses24": "已同步 2026-12-23T05:19+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-23T05:19+08:00",
-    "fieldResearch25": "已同步 2026-12-23T05:19+08:00"
+    "translation": "本次新增 7 則；276/276 則已快取；每日使用 3374/4000 字元",
+    "raidBosses24": "已同步 2026-12-23T06:24+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-23T06:24+08:00",
+    "fieldResearch25": "已同步 2026-12-23T06:24+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-23T05:19+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-23T06:24+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4814,123 +4814,22 @@
     "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola": "馬克斯·維斯塔潘 (Max Verstappen) 回憶起詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 在伊莫拉賽道 (Imola) 離開維修站牆的那一天",
     "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre.": "十多年來，麥斯·維斯塔潘 (Max Verstappen) 和詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 將一級方程式車隊無線電通訊變成現場劇場。",
     "Guenther Steiner warns Christian Horner and Ferrari could clash": "京特·史泰納 (Guenther Steiner) 警告克里斯蒂安·霍納 (Christian Horner) 和法拉利 (Ferrari) 可能會發生衝突",
-    "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent.": "在弗雷德·瓦塞爾 (Fred Vasseur) 於 12 月 14 日辭去法拉利車隊領隊一職後，克里斯蒂安·霍納 (Christian Horner) 幾乎立刻在粉絲投票中成為馬拉內羅 (Maranello) 的頭號自由球員。"
+    "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent.": "在弗雷德·瓦塞爾 (Fred Vasseur) 於 12 月 14 日辭去法拉利車隊領隊一職後，克里斯蒂安·霍納 (Christian Horner) 幾乎立刻在粉絲投票中成為馬拉內羅 (Maranello) 的頭號自由球員。",
+    "Dedenne wearing Holiday Attire": "穿著節日服裝的咚咚鼠",
+    "Wooloo wearing Holiday Attire": "穿著節日服裝的毛毛羊",
+    "Rolycoly": "滾滾蝙蝠",
+    "Sudowoodo wearing winter attire": "穿著冬季服裝的頑皮蛋",
+    "Tangrowth wearing holiday attire": "穿著節日服裝的巨蔓藤",
+    "Charjabug wearing winter attire": "穿著冬季服裝的蟲寶包袱",
+    "Clodsire wearing holiday attire": "穿著節日服裝的猛惡菇"
   },
   "translationUsage": {
     "day": "2026-12-22",
-    "chars": 3182
+    "chars": 3374
   },
   "raidBosses24": [
     {
-      "name": "Hisuian Growlithe",
-      "tier": "1-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "fire",
-          "image": "https://leekduck.com/assets/img/types/fire.png"
-        },
-        {
-          "name": "rock",
-          "image": "https://leekduck.com/assets/img/types/rock.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 703,
-          "max": 755
-        },
-        "boosted": {
-          "min": 879,
-          "max": 944
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "sunny",
-          "image": "https://leekduck.com/assets/img/weather/sunny.png"
-        },
-        {
-          "name": "partly cloudy",
-          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png"
-    },
-    {
-      "name": "Bronzor",
-      "tier": "1-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "steel",
-          "image": "https://leekduck.com/assets/img/types/steel.png"
-        },
-        {
-          "name": "psychic",
-          "image": "https://leekduck.com/assets/img/types/psychic.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 305,
-          "max": 344
-        },
-        "boosted": {
-          "min": 381,
-          "max": 430
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "snow",
-          "image": "https://leekduck.com/assets/img/weather/snowy.png"
-        },
-        {
-          "name": "windy",
-          "image": "https://leekduck.com/assets/img/weather/windy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png"
-    },
-    {
-      "name": "Helioptile",
-      "tier": "1-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "electric",
-          "image": "https://leekduck.com/assets/img/types/electric.png"
-        },
-        {
-          "name": "normal",
-          "image": "https://leekduck.com/assets/img/types/normal.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 489,
-          "max": 533
-        },
-        "boosted": {
-          "min": 612,
-          "max": 666
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "rainy",
-          "image": "https://leekduck.com/assets/img/weather/rainy.png"
-        },
-        {
-          "name": "partly cloudy",
-          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm694.icon.png"
-    },
-    {
-      "name": "Dedenne",
+      "name": "Dedenne wearing Holiday Attire",
       "tier": "1-Star Raids",
       "canBeShiny": true,
       "types": [
@@ -4963,115 +4862,187 @@
           "image": "https://leekduck.com/assets/img/weather/cloudy.png"
         }
       ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.icon.png"
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.cWINTER_2024.icon.png"
     },
     {
-      "name": "Alolan Golem",
-      "tier": "3-Star Raids",
+      "name": "Wooloo wearing Holiday Attire",
+      "tier": "1-Star Raids",
       "canBeShiny": true,
       "types": [
         {
-          "name": "rock",
-          "image": "https://leekduck.com/assets/img/types/rock.png"
-        },
-        {
-          "name": "electric",
-          "image": "https://leekduck.com/assets/img/types/electric.png"
+          "name": "normal",
+          "image": "https://leekduck.com/assets/img/types/normal.png"
         }
       ],
       "combatPower": {
         "normal": {
-          "min": 1608,
-          "max": 1685
+          "min": 366,
+          "max": 403
         },
         "boosted": {
-          "min": 2010,
-          "max": 2106
+          "min": 457,
+          "max": 504
         }
       },
       "boostedWeather": [
         {
           "name": "partly cloudy",
           "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
-        },
-        {
-          "name": "rainy",
-          "image": "https://leekduck.com/assets/img/weather/rainy.png"
         }
       ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm76.fALOLA.icon.png"
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm831.cHOLIDAY_2024.icon.png"
     },
     {
-      "name": "Magneton",
-      "tier": "3-Star Raids",
+      "name": "Rolycoly",
+      "tier": "1-Star Raids",
       "canBeShiny": true,
       "types": [
         {
-          "name": "electric",
-          "image": "https://leekduck.com/assets/img/types/electric.png"
-        },
-        {
-          "name": "steel",
-          "image": "https://leekduck.com/assets/img/types/steel.png"
+          "name": "rock",
+          "image": "https://leekduck.com/assets/img/types/rock.png"
         }
       ],
       "combatPower": {
         "normal": {
-          "min": 1348,
-          "max": 1420
+          "min": 315,
+          "max": 349
         },
         "boosted": {
-          "min": 1686,
-          "max": 1775
+          "min": 393,
+          "max": 437
         }
       },
       "boostedWeather": [
         {
-          "name": "rainy",
-          "image": "https://leekduck.com/assets/img/weather/rainy.png"
-        },
-        {
-          "name": "snow",
-          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
         }
       ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm82.icon.png"
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.icon.png"
     },
     {
-      "name": "Alolan Marowak",
+      "name": "Sudowoodo wearing winter attire",
       "tier": "3-Star Raids",
       "canBeShiny": true,
       "types": [
         {
-          "name": "fire",
-          "image": "https://leekduck.com/assets/img/types/fire.png"
-        },
-        {
-          "name": "ghost",
-          "image": "https://leekduck.com/assets/img/types/ghost.png"
+          "name": "rock",
+          "image": "https://leekduck.com/assets/img/types/rock.png"
         }
       ],
       "combatPower": {
         "normal": {
-          "min": 988,
-          "max": 1048
+          "min": 1162,
+          "max": 1227
         },
         "boosted": {
-          "min": 1235,
-          "max": 1311
+          "min": 1452,
+          "max": 1534
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm185.fWINTER_2025.icon.png"
+    },
+    {
+      "name": "Tangrowth wearing holiday attire",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "grass",
+          "image": "https://leekduck.com/assets/img/types/grass.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1653,
+          "max": 1731
+        },
+        "boosted": {
+          "min": 2067,
+          "max": 2164
         }
       },
       "boostedWeather": [
         {
           "name": "sunny",
           "image": "https://leekduck.com/assets/img/weather/sunny.png"
-        },
-        {
-          "name": "fog",
-          "image": "https://leekduck.com/assets/img/weather/foggy.png"
         }
       ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm105.fALOLA.icon.png"
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm465.fWINTER_2026_01.icon.png"
+    },
+    {
+      "name": "Charjabug wearing winter attire",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "bug",
+          "image": "https://leekduck.com/assets/img/types/bug.png"
+        },
+        {
+          "name": "electric",
+          "image": "https://leekduck.com/assets/img/types/electric.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 912,
+          "max": 970
+        },
+        "boosted": {
+          "min": 1140,
+          "max": 1212
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "rainy",
+          "image": "https://leekduck.com/assets/img/weather/rainy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm737.fWINTER_2025.icon.png"
+    },
+    {
+      "name": "Clodsire wearing holiday attire",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "poison",
+          "image": "https://leekduck.com/assets/img/types/poison.png"
+        },
+        {
+          "name": "ground",
+          "image": "https://leekduck.com/assets/img/types/ground.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1051,
+          "max": 1115
+        },
+        "boosted": {
+          "min": 1313,
+          "max": 1394
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "cloudy",
+          "image": "https://leekduck.com/assets/img/weather/cloudy.png"
+        },
+        {
+          "name": "sunny",
+          "image": "https://leekduck.com/assets/img/weather/sunny.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm980.fWINTER_2026_01.icon.png"
     },
     {
       "name": "Ho-Oh",
