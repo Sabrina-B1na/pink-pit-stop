@@ -2791,6 +2791,14 @@
   ],
   "news": [
     {
+      "title": "Why Miami was the first sign Piastri needed driving style change",
+      "link": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-22T09:25:32+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…"
+    },
+    {
       "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
       "link": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-21T19:00:04+00:00",
@@ -2895,20 +2903,20 @@
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach…"
     },
     {
-      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
-      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T13:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
-    },
-    {
       "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
       "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T13:00:03+00:00",
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
+    },
+    {
+      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
+      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
     },
     {
       "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
@@ -3069,14 +3077,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself."
-    },
-    {
-      "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
-      "link": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-18T14:54:34+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Ferrari introduced five major upgrades during the 2026 Formula 1 season, but perhaps the Scuderia could have done without the last one, according to former team…"
     },
     {
       "title": "關於「超極巨化千面避役極巨對戰日」的更新 - Pokémon GO",
@@ -3352,22 +3352,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-22T16:35+08:00",
+    "events": "已同步 2026-12-22T17:33+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-22T16:35+08:00",
-    "constructors": "已同步 2026-12-22T16:35+08:00",
+    "drivers": "已同步 2026-12-22T17:33+08:00",
+    "constructors": "已同步 2026-12-22T17:33+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-22T16:35+08:00",
-    "news2": "已同步 2026-12-22T16:35+08:00",
+    "news1": "已同步 2026-12-22T17:33+08:00",
+    "news2": "已同步 2026-12-22T17:33+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；275/275 則已快取；每日使用 1877/4000 字元",
-    "raidBosses24": "已同步 2026-12-22T16:35+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T16:35+08:00",
-    "fieldResearch25": "已同步 2026-12-22T16:35+08:00"
+    "translation": "本次新增 2 則；276/276 則已快取；每日使用 2107/4000 字元",
+    "raidBosses24": "已同步 2026-12-22T17:33+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T17:33+08:00",
+    "fieldResearch25": "已同步 2026-12-22T17:33+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-22T16:35+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-22T17:33+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4802,11 +4802,13 @@
     "Ceruledge": "拂刀梟",
     "Mega Latias": "超級拉帝亞斯",
     "Mega Mawile": "超級大鋼蛇",
-    "Mega Steelix": "超級大鋼蛇"
+    "Mega Steelix": "超級大鋼蛇",
+    "Why Miami was the first sign Piastri needed driving style change": "為什麼邁阿密是皮亞斯特里需要改變駕駛風格的第一個跡象",
+    "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…": "在 2026 年，奧斯卡·皮亞斯特里 (Oscar Piastri) 經歷了他職業生涯中第一個真正的挫折。這位澳洲車手在前一年還在爭奪世界冠軍，但如今卻發現自己難以駕馭麥拉倫賽車……"
   },
   "translationUsage": {
     "day": "2026-12-22",
-    "chars": 1877
+    "chars": 2107
   },
   "raidBosses24": [
     {
