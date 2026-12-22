@@ -3352,22 +3352,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-22T07:18+08:00",
+    "events": "已同步 2026-12-22T08:18+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-22T07:18+08:00",
-    "constructors": "已同步 2026-12-22T07:18+08:00",
+    "drivers": "已同步 2026-12-22T08:18+08:00",
+    "constructors": "已同步 2026-12-22T08:18+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-22T07:18+08:00",
-    "news2": "已同步 2026-12-22T07:18+08:00",
+    "news1": "已同步 2026-12-22T08:18+08:00",
+    "news2": "已同步 2026-12-22T08:18+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；250/272 則已快取；每日使用 3994/4000 字元",
-    "raidBosses24": "已同步 2026-12-22T07:18+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T07:18+08:00",
-    "fieldResearch25": "已同步 2026-12-22T07:18+08:00"
+    "translation": "本次新增 12 則；262/272 則已快取；每日使用 1233/4000 字元",
+    "raidBosses24": "已同步 2026-12-22T08:18+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-22T08:18+08:00",
+    "fieldResearch25": "已同步 2026-12-22T08:18+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-22T07:18+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-22T08:18+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4777,11 +4777,23 @@
     "The three-hour Incense bonus excludes Daily Adventure Incense. Take a few snapshots during Community Day for a surprise.": "三小時的熏香獎勵不包括每日冒險熏香。在社區日期間拍幾張快照，會有驚喜。",
     "Charcadet Community Day (1/3)": "鐵臂鯊社群日（1/3）",
     "Charcadet": "齒目寶可夢",
-    "Star Piece ×1": "星星碎片 ×1"
+    "Star Piece ×1": "星星碎片 ×1",
+    "Gigantamax Toxtricity Max Battle Day": "巨金怪托戈德瑪斯極巨戰鬥日",
+    "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins": "伯尼·柯林斯 (Bernie Collins) 表示，麥拉倫「不能把所有問題都歸咎於引擎」。",
+    "F1 presenter identifies \"one person\" who could restore success at Ferrari": "F1 主持人指出能讓法拉利重返成功的「關鍵人物」",
+    "The key factor behind Racing Bulls' best ever F1 season in 2026": "Racing Bulls 在 2026 年締造 F1 賽季最佳成績的關鍵因素",
+    "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver": "前一級方程式賽車手表示，法拉利在 2026 年「錯失了取得更多成功的機會」。",
+    "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar": "Jenson Button 如何將 Brawn GP 的經典塗裝從 F1 賽車帶到電動超級跑車上",
+    "Andy Cowell formally leaves Aston Martin as former Honda engineer joins": "隨著前本田工程師加入，安迪·考威爾 (Andy Cowell) 正式離開阿斯頓·馬丁",
+    "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season": "大衛·克羅夫特 (David Croft) 表示，蘭多·諾里斯 (Lando Norris) 在 2026 年的表現比他在奪得 F1 冠軍的賽季還要好。",
+    "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine…": "前阿斯頓·馬丁車隊策略師兼 Sky Sports 一級方程式賽車分析師伯尼·柯林斯 (Bernie Collins) 表示，麥拉倫車隊不能將 2026 年賽季的困境歸咎於賓士引擎……",
+    "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team.": "天空體育 F1 主持人賽門·拉森比 (Simon Lazenby) 指出，前紅牛車隊 (Red Bull Racing) 執行長兼車隊領隊克里斯蒂安·霍納 (Christian Horner) 是能夠讓法拉利 (Ferrari) 成為奪冠車隊的人選。",
+    "Racing Bulls was arguably the biggest surprise of the 2026 Formula 1 season as the Red Bull ‘B team’ recorded its best finish with fifth in the constructors’…": "Racing Bulls 或許是 2026 年一級方程式賽季的最大驚喜，因為紅牛的「B 隊」在車隊積分榜上以第五名的成績創下最佳成績……",
+    "Ferrari wasted another opportunity to challenge for success in 2026, according to Sky Sports pundit and former Formula 1 driver Karun Chandhok, despite the team…": "根據 Sky Sports 評論員兼前一級方程式車手卡倫·錢德霍克 (Karun Chandhok) 的說法，儘管法拉利車隊……，但他們又錯失了在 2026 年挑戰成功的機會。"
   },
   "translationUsage": {
-    "day": "2026-12-21",
-    "chars": 3994
+    "day": "2026-12-22",
+    "chars": 1233
   },
   "raidBosses24": [
     {
