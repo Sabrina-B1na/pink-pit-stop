@@ -2791,6 +2791,14 @@
   ],
   "news": [
     {
+      "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+      "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-22T17:37:37+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve."
+    },
+    {
       "title": "Alpine sets date to reveal new 2027 Gucci livery",
       "link": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-22T15:11:45+00:00",
@@ -2919,20 +2927,20 @@
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach…"
     },
     {
-      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
-      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T13:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
-    },
-    {
       "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
       "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T13:00:03+00:00",
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
+    },
+    {
+      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
+      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
     },
     {
       "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
@@ -3069,14 +3077,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build…"
-    },
-    {
-      "title": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
-      "link": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-18T19:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Max Verstappen has never hidden his indifference to end-of-season galas - or to finishing anywhere other than P1."
     },
     {
       "title": "關於「超極巨化千面避役極巨對戰日」的更新 - Pokémon GO",
@@ -3352,22 +3352,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-23T01:28+08:00",
+    "events": "已同步 2026-12-23T02:23+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-23T01:28+08:00",
-    "constructors": "已同步 2026-12-23T01:28+08:00",
+    "drivers": "已同步 2026-12-23T02:23+08:00",
+    "constructors": "已同步 2026-12-23T02:23+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-23T01:28+08:00",
-    "news2": "已同步 2026-12-23T01:28+08:00",
+    "news1": "已同步 2026-12-23T02:23+08:00",
+    "news2": "已同步 2026-12-23T02:23+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；276/276 則已快取；每日使用 2541/4000 字元",
-    "raidBosses24": "已同步 2026-12-23T01:28+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-23T01:28+08:00",
-    "fieldResearch25": "已同步 2026-12-23T01:28+08:00"
+    "translation": "本次新增 2 則；276/276 則已快取；每日使用 2775/4000 字元",
+    "raidBosses24": "已同步 2026-12-23T02:23+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-23T02:23+08:00",
+    "fieldResearch25": "已同步 2026-12-23T02:23+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-23T01:28+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-23T02:23+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4808,11 +4808,13 @@
     "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur": "為什麼克里斯蒂安·霍納 (Christian Horner) 應該是法拉利 (Ferrari) 取代弗雷德里克·瓦瑟 (Frederic Vasseur) 的首選人選",
     "Among the candidates to succeed Frederic Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner.": "在弗雷德里克·瓦瑟爾 (Frederic Vasseur) 的繼任人選中，目前負責 Aprilia MotoGP 計畫的馬西莫·里沃拉 (Massimo Rivola) 仍是領先者。",
     "Alpine sets date to reveal new 2027 Gucci livery": "Alpine 公布將於何時揭曉 2027 年的全新 Gucci 塗裝",
-    "Alpine has set a date of 17 February for its 2027 Formula 1 'season launch', and is expected to reveal its new livery having secured fashion brand Gucci as its title…": "Alpine 已將 2027 年一級方程式賽車「賽季揭幕」的日期定在 2 月 17 日，並預計將揭曉其新塗裝，同時已確定時尚品牌 Gucci 為其冠名贊助商……"
+    "Alpine has set a date of 17 February for its 2027 Formula 1 'season launch', and is expected to reveal its new livery having secured fashion brand Gucci as its title…": "Alpine 已將 2027 年一級方程式賽車「賽季揭幕」的日期定在 2 月 17 日，並預計將揭曉其新塗裝，同時已確定時尚品牌 Gucci 為其冠名贊助商……",
+    "The structural disconnect that Marcin Budkowski is addressing at Cadillac": "馬辛·布德科夫斯基 (Marcin Budkowski) 在凱迪拉克解決的結構性脫節問題",
+    "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve.": "當馬辛·布德科夫斯基 (Marcin Budkowski) 在夏季休賽期走進凱迪拉克位於銀石賽道的新總部時，他並不是為了尋找需要改進的地方。"
   },
   "translationUsage": {
     "day": "2026-12-22",
-    "chars": 2541
+    "chars": 2775
   },
   "raidBosses24": [
     {
