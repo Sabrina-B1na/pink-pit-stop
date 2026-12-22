@@ -2791,6 +2791,14 @@
   ],
   "news": [
     {
+      "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+      "link": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-22T19:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre."
+    },
+    {
       "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
       "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-22T17:37:37+00:00",
@@ -3071,14 +3079,6 @@
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its…"
     },
     {
-      "title": "Cadillac opens factory for F1 2030 V8 engines",
-      "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-18T19:58:50+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build…"
-    },
-    {
       "title": "關於「超極巨化千面避役極巨對戰日」的更新 - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbjg5T2liZ0owNmYtLV85d2JrdVI1Y2U4aVJOMVlVQTY3NFgzLTlxaUl1ZWl5OWlmY1U5OTU1M1hjc0h3cERMcllWd1JGVjBUZVVFU2gwdFBSdVhPcFV0VkhhNWtTZHZyaTZ2Qg?oc=5",
       "date": "2026-12-18T04:07:16+00:00",
@@ -3352,22 +3352,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-23T02:23+08:00",
+    "events": "已同步 2026-12-23T03:34+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-23T02:23+08:00",
-    "constructors": "已同步 2026-12-23T02:23+08:00",
+    "drivers": "已同步 2026-12-23T03:34+08:00",
+    "constructors": "已同步 2026-12-23T03:34+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-23T02:23+08:00",
-    "news2": "已同步 2026-12-23T02:23+08:00",
+    "news1": "已同步 2026-12-23T03:34+08:00",
+    "news2": "已同步 2026-12-23T03:34+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；276/276 則已快取；每日使用 2775/4000 字元",
-    "raidBosses24": "已同步 2026-12-23T02:23+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-23T02:23+08:00",
-    "fieldResearch25": "已同步 2026-12-23T02:23+08:00"
+    "translation": "本次新增 2 則；276/276 則已快取；每日使用 2964/4000 字元",
+    "raidBosses24": "已同步 2026-12-23T03:34+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-23T03:34+08:00",
+    "fieldResearch25": "已同步 2026-12-23T03:34+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-23T02:23+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-23T03:34+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4810,11 +4810,13 @@
     "Alpine sets date to reveal new 2027 Gucci livery": "Alpine 公布將於何時揭曉 2027 年的全新 Gucci 塗裝",
     "Alpine has set a date of 17 February for its 2027 Formula 1 'season launch', and is expected to reveal its new livery having secured fashion brand Gucci as its title…": "Alpine 已將 2027 年一級方程式賽車「賽季揭幕」的日期定在 2 月 17 日，並預計將揭曉其新塗裝，同時已確定時尚品牌 Gucci 為其冠名贊助商……",
     "The structural disconnect that Marcin Budkowski is addressing at Cadillac": "馬辛·布德科夫斯基 (Marcin Budkowski) 在凱迪拉克解決的結構性脫節問題",
-    "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve.": "當馬辛·布德科夫斯基 (Marcin Budkowski) 在夏季休賽期走進凱迪拉克位於銀石賽道的新總部時，他並不是為了尋找需要改進的地方。"
+    "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve.": "當馬辛·布德科夫斯基 (Marcin Budkowski) 在夏季休賽期走進凱迪拉克位於銀石賽道的新總部時，他並不是為了尋找需要改進的地方。",
+    "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola": "馬克斯·維斯塔潘 (Max Verstappen) 回憶起詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 在伊莫拉賽道 (Imola) 離開維修站牆的那一天",
+    "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre.": "十多年來，麥斯·維斯塔潘 (Max Verstappen) 和詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 將一級方程式車隊無線電通訊變成現場劇場。"
   },
   "translationUsage": {
     "day": "2026-12-22",
-    "chars": 2775
+    "chars": 2964
   },
   "raidBosses24": [
     {
