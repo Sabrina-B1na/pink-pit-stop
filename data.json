@@ -2759,6 +2759,14 @@
   ],
   "news": [
     {
+      "title": "Arvid Lindblad and family volunteer at London homelessness charity",
+      "link": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-23T19:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Racing Bulls Formula 1 rookie Arvid Lindblad swapped the paddock for a charity kitchen last week, helping out at London homelessness charity The Passage with his…"
+    },
+    {
       "title": "F1 power units 2027: All engine suppliers and contract durations",
       "link": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-23T17:10:18+00:00",
@@ -3029,14 +3037,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s United…"
-    },
-    {
-      "title": "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027",
-      "link": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T09:26:36+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Ferrari CEO Benedetto Vigna, now acting as team principal following Fred Vasseur's resignation last Monday, has outlined the direction his Formula 1 squad will need…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3320,22 +3320,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-24T02:26+08:00",
+    "events": "已同步 2026-12-24T03:32+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-24T02:26+08:00",
-    "constructors": "已同步 2026-12-24T02:26+08:00",
+    "drivers": "已同步 2026-12-24T03:32+08:00",
+    "constructors": "已同步 2026-12-24T03:32+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-24T02:26+08:00",
-    "news2": "已同步 2026-12-24T02:26+08:00",
+    "news1": "已同步 2026-12-24T03:32+08:00",
+    "news2": "已同步 2026-12-24T03:32+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；273/273 則已快取；每日使用 2120/4000 字元",
-    "raidBosses24": "已同步 2026-12-24T02:26+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T02:26+08:00",
-    "fieldResearch25": "已同步 2026-12-24T02:26+08:00"
+    "translation": "本次新增 0 則；271/273 則已快取；每日使用 2186/4000 字元；服務暫不可用，未翻譯內容保留原文",
+    "raidBosses24": "已同步 2026-12-24T03:32+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T03:32+08:00",
+    "fieldResearch25": "已同步 2026-12-24T03:32+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-24T02:26+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-24T03:32+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4813,7 +4813,7 @@
   },
   "translationUsage": {
     "day": "2026-12-23",
-    "chars": 2120
+    "chars": 2186
   },
   "raidBosses24": [
     {
