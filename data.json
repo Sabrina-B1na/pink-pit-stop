@@ -2759,6 +2759,22 @@
   ],
   "news": [
     {
+      "title": "F1 power units 2027: All engine suppliers and contract durations",
+      "link": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-23T17:10:18+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "The introduction of new technical regulations for 2026 also reshaped Formula 1's engine manufacturer landscape: Audi joined as a new power unit manufacturer, Honda…"
+    },
+    {
+      "title": "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break",
+      "link": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-23T17:04:41+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "McLaren driver Oscar Piastri has traded the usual Formula 1 circuits for something a little colder during the winter break."
+    },
+    {
       "title": "Max Verstappen's sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase",
       "link": "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-23T16:00:02+00:00",
@@ -3021,22 +3037,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Ferrari CEO Benedetto Vigna, now acting as team principal following Fred Vasseur's resignation last Monday, has outlined the direction his Formula 1 squad will need…"
-    },
-    {
-      "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
-      "link": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-19T16:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "When Max Verstappen finally broke his decade-long Marina Bay drought to claim his first Singapore Grand Prix victory on 11 October 2026, he did it without a working…"
-    },
-    {
-      "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
-      "link": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-19T14:46:39+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Twelve laps, a few burnouts, and the culmination of a year that has already gone down in the history of motor racing and Italian sport."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3320,22 +3320,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-24T00:30+08:00",
+    "events": "已同步 2026-12-24T01:29+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-24T00:30+08:00",
-    "constructors": "已同步 2026-12-24T00:30+08:00",
+    "drivers": "已同步 2026-12-24T01:29+08:00",
+    "constructors": "已同步 2026-12-24T01:29+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-24T00:30+08:00",
-    "news2": "已同步 2026-12-24T00:30+08:00",
+    "news1": "已同步 2026-12-24T01:29+08:00",
+    "news2": "已同步 2026-12-24T01:29+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；274/274 則已快取；每日使用 1691/4000 字元",
-    "raidBosses24": "已同步 2026-12-24T00:30+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T00:30+08:00",
-    "fieldResearch25": "已同步 2026-12-24T00:30+08:00"
+    "translation": "本次新增 4 則；273/273 則已快取；每日使用 2120/4000 字元",
+    "raidBosses24": "已同步 2026-12-24T01:29+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T01:29+08:00",
+    "fieldResearch25": "已同步 2026-12-24T01:29+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-24T00:30+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-24T01:29+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4805,11 +4805,15 @@
     "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner": "岡特·施泰納 (Guenther Steiner) 表示，奧斯卡·皮亞斯特里 (Oscar Piastri) 應於 2028 年離開麥拉倫 (McLaren) 加入奧迪 (Audi)。",
     "Should Nico Hulkenberg step away after 2027, Guenther Steiner already has Audi’s ideal replacement picked out: Oscar Piastri.": "如果尼可·賀根堡 (Nico Hulkenberg) 在 2027 年後離開，貢特·施泰納 (Guenther Steiner) 已經選好了奧迪的理想替補人選：奧斯卡·皮亞斯特里 (Oscar Piastri)。",
     "Max Verstappen's sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase": "馬克斯·維斯塔潘 (Max Verstappen) 的模擬賽車手「從未見過」他與詹皮耶羅·蘭比亞塞 (Gianpiero Lambiase) 的無線電通訊。",
-    "Over a decade and 75 grand prix victories together, Max Verstappen and Gianpiero Lambiase made instant pitwall shorthand look routine.": "經過十多年的合作，以及 75 場大獎賽的勝利，馬克斯·維斯塔潘 (Max Verstappen) 和詹皮耶羅·蘭比亞塞 (Gianpiero Lambiase) 讓即時的圍牆簡訊看起來像是家常便飯。"
+    "Over a decade and 75 grand prix victories together, Max Verstappen and Gianpiero Lambiase made instant pitwall shorthand look routine.": "經過十多年的合作，以及 75 場大獎賽的勝利，馬克斯·維斯塔潘 (Max Verstappen) 和詹皮耶羅·蘭比亞塞 (Gianpiero Lambiase) 讓即時的圍牆簡訊看起來像是家常便飯。",
+    "F1 power units 2027: All engine suppliers and contract durations": "2027 年 F1 動力單元：所有引擎供應商與合約期限",
+    "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break": "奧斯卡·皮亞斯特里 (Oscar Piastri) 在冬季休賽期將 F1 賽道換成雪地中的 Subaru 越野賽車",
+    "The introduction of new technical regulations for 2026 also reshaped Formula 1's engine manufacturer landscape: Audi joined as a new power unit manufacturer, Honda…": "2026 年新技術規則的引進也重塑了一級方程式賽車的引擎製造商格局：奧迪 (Audi) 作為新的動力單元製造商加入，本田 (Honda)…",
+    "McLaren driver Oscar Piastri has traded the usual Formula 1 circuits for something a little colder during the winter break.": "麥拉倫車隊車手奧斯卡·皮亞斯特里 (Oscar Piastri) 在冬季休賽期間，將平常的一級方程式賽道換成了稍微寒冷一點的賽道。"
   },
   "translationUsage": {
     "day": "2026-12-23",
-    "chars": 1691
+    "chars": 2120
   },
   "raidBosses24": [
     {
@@ -6243,41 +6247,6 @@
             "shiny_available": false,
             "cp_range": null,
             "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm215.icon.png"
-          }
-        ]
-      }
-    ],
-    "Choose Your Path: Daydream Destinations (December 15, 2026) Tasks": [
-      {
-        "task": "Make 5 Nice Throws",
-        "rewards": [
-          {
-            "type": "item",
-            "name": "Rare Candy",
-            "quantity": 1,
-            "asset_url": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
-          }
-        ]
-      },
-      {
-        "task": "Explore 1 km",
-        "rewards": [
-          {
-            "type": "item",
-            "name": "Rare Candy",
-            "quantity": 1,
-            "asset_url": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
-          }
-        ]
-      },
-      {
-        "task": "Defeat a Team GO Rocket Grunt",
-        "rewards": [
-          {
-            "type": "item",
-            "name": "Rare Candy",
-            "quantity": 1,
-            "asset_url": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
           }
         ]
       }
