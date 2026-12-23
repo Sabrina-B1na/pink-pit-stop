@@ -2791,6 +2791,22 @@
   ],
   "news": [
     {
+      "title": "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion",
+      "link": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-23T13:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Jody Scheckter has zero patience for trackside intimidation."
+    },
+    {
+      "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
+      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-23T12:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "\"I would say it's pretty clear."
+    },
+    {
       "title": "Official 2027 F1 entry list: What's new?",
       "link": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-23T11:42:12+00:00",
@@ -2975,20 +2991,20 @@
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach…"
     },
     {
-      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
-      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T13:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
-    },
-    {
       "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
       "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T13:00:03+00:00",
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
+    },
+    {
+      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
+      "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
     },
     {
       "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
@@ -3053,22 +3069,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle has admitted that his famous F1 grid walk still leaves him nervous almost three decades after he first…"
-    },
-    {
-      "title": "Otmar Szafnauer questions Ferrari's handling of Fred Vasseur's shock F1 exit",
-      "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-19T13:00:02+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Former Formula 1 team principal Otmar Szafnauer is not taking Ferrari’s official line on Fred Vasseur’s sudden exit at face value."
-    },
-    {
-      "title": "Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\"",
-      "link": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-19T12:35:02+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Former Formula 1 driver Eddie Irvine believes four-time champion Max Verstappen stands alone in the current field, despite the Red Bull driver ending a second…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3352,22 +3352,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-23T19:55+08:00",
+    "events": "已同步 2026-12-23T21:17+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-23T19:55+08:00",
-    "constructors": "已同步 2026-12-23T19:55+08:00",
+    "drivers": "已同步 2026-12-23T21:17+08:00",
+    "constructors": "已同步 2026-12-23T21:17+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-23T19:55+08:00",
-    "news2": "已同步 2026-12-23T19:55+08:00",
+    "news1": "已同步 2026-12-23T21:17+08:00",
+    "news2": "已同步 2026-12-23T21:17+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 4 則；276/276 則已快取；每日使用 1009/4000 字元",
-    "raidBosses24": "已同步 2026-12-23T19:55+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-23T19:55+08:00",
-    "fieldResearch25": "已同步 2026-12-23T19:55+08:00"
+    "translation": "本次新增 4 則；276/276 則已快取；每日使用 1266/4000 字元",
+    "raidBosses24": "已同步 2026-12-23T21:17+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-23T21:17+08:00",
+    "fieldResearch25": "已同步 2026-12-23T21:17+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-23T19:55+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-23T21:17+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4829,11 +4829,15 @@
     "Official 2027 F1 entry list: What's new?": "2027 年 F1 正式參賽名單：有什麼新消息？",
     "Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title": "儘管失去了一級方程式賽車 (F1) 的冠軍頭銜，為何 Gianpiero Lambiase 對 2025 年仍「感到非常自豪」？",
     "Just ahead of the Christmas holidays, motorsport's governing body, the FIA, has published the official entry list for the 2027 Formula 1 season.": "就在聖誕假期前夕，賽車運動的管理機構國際汽車聯合會 (FIA) 公布了 2027 年一級方程式賽季的正式參賽名單。",
-    "Across four consecutive world championships and 75 grand prix victories with Max Verstappen, Gianpiero Lambiase had no shortage of silverware to pick from during his…": "在與馬克斯·維斯塔潘 (Max Verstappen) 合作的四屆連續世界冠軍和 75 場大獎賽勝利中，詹皮耶羅·蘭比亞塞 (Gianpiero Lambiase) 在他的職業生涯中從不缺少獎盃……"
+    "Across four consecutive world championships and 75 grand prix victories with Max Verstappen, Gianpiero Lambiase had no shortage of silverware to pick from during his…": "在與馬克斯·維斯塔潘 (Max Verstappen) 合作的四屆連續世界冠軍和 75 場大獎賽勝利中，詹皮耶羅·蘭比亞塞 (Gianpiero Lambiase) 在他的職業生涯中從不缺少獎盃……",
+    "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion": "喬治·羅素 (George Russell) 因對抗馬克斯·維斯塔潘 (Max Verstappen) 的「F3」戰術而受到 1979 年冠軍的讚揚",
+    "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner": "貢特·施泰納 (Guenther Steiner) 表示，路易斯·漢米爾頓 (Lewis Hamilton) 加入法拉利 (Ferrari) 是一個「錯誤」。",
+    "Jody Scheckter has zero patience for trackside intimidation.": "Jody Scheckter 對賽道旁的威脅行為完全沒有耐心。",
+    "\"I would say it's pretty clear.": "「我認為這很明顯。"
   },
   "translationUsage": {
     "day": "2026-12-23",
-    "chars": 1009
+    "chars": 1266
   },
   "raidBosses24": [
     {
