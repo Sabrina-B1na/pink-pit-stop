@@ -2759,6 +2759,14 @@
   ],
   "news": [
     {
+      "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
+      "link": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-23T20:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Former Formula 1 driver Eddie Irvine has named Ferrari’s 1996 car as the worst machine of his F1 career bar one, and says his former team-mate Michael Schumacher’s…"
+    },
+    {
       "title": "Arvid Lindblad and family volunteer at London homelessness charity",
       "link": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-23T19:00:04+00:00",
@@ -2999,20 +3007,20 @@
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach…"
     },
     {
-      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
-      "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T13:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
-    },
-    {
       "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
       "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-20T13:00:03+00:00",
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the…"
+    },
+    {
+      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
+      "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-20T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
     },
     {
       "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
@@ -3029,14 +3037,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Fred Vasseur’s abrupt resignation from Ferrari put Maranello’s leadership under immediate scrutiny, yet former Formula 1 team principal Otmar Szafnauer believes the…"
-    },
-    {
-      "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T11:27:00+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s United…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3320,22 +3320,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-24T03:32+08:00",
+    "events": "已同步 2026-12-24T04:21+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-24T03:32+08:00",
-    "constructors": "已同步 2026-12-24T03:32+08:00",
+    "drivers": "已同步 2026-12-24T04:21+08:00",
+    "constructors": "已同步 2026-12-24T04:21+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-24T03:32+08:00",
-    "news2": "已同步 2026-12-24T03:32+08:00",
+    "news1": "已同步 2026-12-24T04:21+08:00",
+    "news2": "已同步 2026-12-24T04:21+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；271/273 則已快取；每日使用 2186/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-24T03:32+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T03:32+08:00",
-    "fieldResearch25": "已同步 2026-12-24T03:32+08:00"
+    "translation": "本次新增 4 則；273/273 則已快取；每日使用 2665/4000 字元",
+    "raidBosses24": "已同步 2026-12-24T04:21+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T04:21+08:00",
+    "fieldResearch25": "已同步 2026-12-24T04:21+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-24T03:32+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-24T04:21+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4809,11 +4809,15 @@
     "F1 power units 2027: All engine suppliers and contract durations": "2027 年 F1 動力單元：所有引擎供應商與合約期限",
     "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break": "奧斯卡·皮亞斯特里 (Oscar Piastri) 在冬季休賽期將 F1 賽道換成雪地中的 Subaru 越野賽車",
     "The introduction of new technical regulations for 2026 also reshaped Formula 1's engine manufacturer landscape: Audi joined as a new power unit manufacturer, Honda…": "2026 年新技術規則的引進也重塑了一級方程式賽車的引擎製造商格局：奧迪 (Audi) 作為新的動力單元製造商加入，本田 (Honda)…",
-    "McLaren driver Oscar Piastri has traded the usual Formula 1 circuits for something a little colder during the winter break.": "麥拉倫車隊車手奧斯卡·皮亞斯特里 (Oscar Piastri) 在冬季休賽期間，將平常的一級方程式賽道換成了稍微寒冷一點的賽道。"
+    "McLaren driver Oscar Piastri has traded the usual Formula 1 circuits for something a little colder during the winter break.": "麥拉倫車隊車手奧斯卡·皮亞斯特里 (Oscar Piastri) 在冬季休賽期間，將平常的一級方程式賽道換成了稍微寒冷一點的賽道。",
+    "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996": "艾迪·厄文 (Eddie Irvine) 揭露了 1996 年麥可·舒馬克 (Michael Schumacher) 如何克服法拉利「令人震驚的賽車」",
+    "Arvid Lindblad and family volunteer at London homelessness charity": "Arvid Lindblad 與家人在倫敦無家可歸者慈善機構擔任志工",
+    "Former Formula 1 driver Eddie Irvine has named Ferrari’s 1996 car as the worst machine of his F1 career bar one, and says his former team-mate Michael Schumacher’s…": "前一級方程式車手艾迪·厄文 (Eddie Irvine) 將法拉利 1996 年的賽車評為他一級方程式職業生涯中第二差的賽車，並表示他前隊友麥可·舒馬克 (Michael Schumacher) 的……",
+    "Racing Bulls Formula 1 rookie Arvid Lindblad swapped the paddock for a charity kitchen last week, helping out at London homelessness charity The Passage with his…": "上週，RB 車隊的一級方程式新秀阿維德·林德布拉德 (Arvid Lindblad) 從賽車場轉戰慈善廚房，與他的……一起在倫敦的無家可歸者慈善機構 The Passage 幫忙。"
   },
   "translationUsage": {
     "day": "2026-12-23",
-    "chars": 2186
+    "chars": 2665
   },
   "raidBosses24": [
     {
