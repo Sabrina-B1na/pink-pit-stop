@@ -2743,6 +2743,14 @@
   ],
   "news": [
     {
+      "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
+      "link": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-24T14:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new…"
+    },
+    {
       "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
       "link": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-24T13:30:02+00:00",
@@ -3013,14 +3021,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver."
-    },
-    {
-      "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
-      "link": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T16:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3304,22 +3304,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-24T21:43+08:00",
+    "events": "已同步 2026-12-24T22:31+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-24T21:43+08:00",
-    "constructors": "已同步 2026-12-24T21:43+08:00",
+    "drivers": "已同步 2026-12-24T22:31+08:00",
+    "constructors": "已同步 2026-12-24T22:31+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-24T21:43+08:00",
-    "news2": "已同步 2026-12-24T21:43+08:00",
+    "news1": "已同步 2026-12-24T22:31+08:00",
+    "news2": "已同步 2026-12-24T22:31+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 4 則；272/272 則已快取；每日使用 1537/4000 字元",
-    "raidBosses24": "已同步 2026-12-24T21:43+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T21:43+08:00",
-    "fieldResearch25": "已同步 2026-12-24T21:43+08:00"
+    "translation": "本次新增 2 則；272/272 則已快取；每日使用 1791/4000 字元",
+    "raidBosses24": "已同步 2026-12-24T22:31+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T22:31+08:00",
+    "fieldResearch25": "已同步 2026-12-24T22:31+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-24T21:43+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-24T22:31+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4812,11 +4812,13 @@
     "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form": "卡倫·錢德霍克 (Karun Chandhok) 讚揚伊薩克·哈賈爾 (Isack Hadjar) 的排位賽速度，但對他在週日的表現提出質疑",
     "Why Haas's seventh place tells only half the story of its 2026 season": "為什麼哈斯車隊的第七名成績只能說明 2026 年賽季的一半情況",
     "Isack Hadjar was “outstanding” in qualifying alongside four-time Formula 1 champion Max Verstappen in 2026, according to former driver and Sky Sports F1 pundit Karun…": "根據前車手兼 Sky Sports F1 評論員卡倫 (Karun) 的說法，伊薩克·哈賈爾 (Isack Hadjar) 在 2026 年與四屆一級方程式冠軍馬克斯·維斯塔潘 (Max Verstappen) 同場競技的排位賽中表現「出色」……",
-    "The best way to understand Haas’ 2026 Formula 1 season may be to start at the very end.": "要了解 Haas 的 2026 年一級方程式賽季，最好的方式可能是從最後開始。"
+    "The best way to understand Haas’ 2026 Formula 1 season may be to start at the very end.": "要了解 Haas 的 2026 年一級方程式賽季，最好的方式可能是從最後開始。",
+    "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement": "隨著法拉利考慮更換弗雷德·瓦塞爾 (Fred Vasseur)，克里斯蒂安·霍納 (Christian Horner) 放寬了對所有權的要求。",
+    "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new…": "前紅牛車隊 (Red Bull Racing) 執行長兼車隊領隊克里斯蒂安·霍納 (Christian Horner) 最近表示，他願意放棄要求持有股權，以成為法拉利 (Ferrari) 的新……"
   },
   "translationUsage": {
     "day": "2026-12-24",
-    "chars": 1537
+    "chars": 1791
   },
   "raidBosses24": [
     {
