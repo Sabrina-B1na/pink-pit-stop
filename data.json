@@ -2743,6 +2743,14 @@
   ],
   "news": [
     {
+      "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-24T17:11:07+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season."
+    },
+    {
       "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first",
       "link": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-24T16:00:02+00:00",
@@ -3013,14 +3021,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Sky Sports Formula 1 lead commentator David Croft has argued that McLaren's Lando Norris drove better in 2026 than he did during his title-winning campaign in 2025."
-    },
-    {
-      "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
-      "link": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-21T09:24:52+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3304,22 +3304,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-25T00:28+08:00",
+    "events": "已同步 2026-12-25T01:25+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-25T00:28+08:00",
-    "constructors": "已同步 2026-12-25T00:28+08:00",
+    "drivers": "已同步 2026-12-25T01:25+08:00",
+    "constructors": "已同步 2026-12-25T01:25+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-25T00:28+08:00",
-    "news2": "已同步 2026-12-25T00:28+08:00",
+    "news1": "已同步 2026-12-25T01:25+08:00",
+    "news2": "已同步 2026-12-25T01:25+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；272/272 則已快取；每日使用 1964/4000 字元",
-    "raidBosses24": "已同步 2026-12-25T00:28+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T00:28+08:00",
-    "fieldResearch25": "已同步 2026-12-25T00:28+08:00"
+    "translation": "本次新增 2 則；272/272 則已快取；每日使用 2122/4000 字元",
+    "raidBosses24": "已同步 2026-12-25T01:25+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T01:25+08:00",
+    "fieldResearch25": "已同步 2026-12-25T01:25+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-25T00:28+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-25T01:25+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4816,11 +4816,13 @@
     "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement": "隨著法拉利考慮更換弗雷德·瓦塞爾 (Fred Vasseur)，克里斯蒂安·霍納 (Christian Horner) 放寬了對所有權的要求。",
     "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new…": "前紅牛車隊 (Red Bull Racing) 執行長兼車隊領隊克里斯蒂安·霍納 (Christian Horner) 最近表示，他願意放棄要求持有股權，以成為法拉利 (Ferrari) 的新……",
     "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first": "卡倫·錢德霍克 (Karun Chandhok) 解釋了他為什麼改變 2026 年 F1 車手排名，將馬克斯·維斯塔潘 (Max Verstappen) 排在第一位。",
-    "It took Karun Chandhok just three days to tear up his own 2026 driver rankings.": "卡倫·錢德霍克 (Karun Chandhok) 只花了三天時間就推翻了他自己對 2026 年車手排名的看法。"
+    "It took Karun Chandhok just three days to tear up his own 2026 driver rankings.": "卡倫·錢德霍克 (Karun Chandhok) 只花了三天時間就推翻了他自己對 2026 年車手排名的看法。",
+    "F1 2026 Recap - Debutant Cadillac stalls after respectable debut": "2026 年 F1 回顧：首次參賽的凱迪拉克在表現不俗的初登場後熄火",
+    "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season.": "在節慶期間，Motorsport.com 將針對 2026 年 F1 賽季逐隊進行回顧。"
   },
   "translationUsage": {
     "day": "2026-12-24",
-    "chars": 1964
+    "chars": 2122
   },
   "raidBosses24": [
     {
