@@ -1,22 +1,6 @@
 {
   "events": [
     {
-      "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
-      "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-      "eventType": "go-battle-league",
-      "heading": "GO Battle League",
-      "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-      "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
       "eventID": "ho-oh-in-5-star-raid-battles-december-2026",
       "name": "Ho-Oh in 5-star Raid Battles",
       "eventType": "raid-battles",
@@ -3057,7 +3041,7 @@
     {
       "title": "2027年1月炭小侍社群日 - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yM0o1dE05T0d0Y3lfLTgxTTZDaGJLZGtPdVJPbW1oVVlCNVUxM1pTQURXNy1ZTnlOUGEydU5oVExsZTl5RkdIeVhvN21vQ19ackJaLVJXUUx5YVlvWUZaYVYwX3h6dlVyYnFjY0U5OWFHT1R0XzNDY1BR?oc=5",
-      "date": "2026-12-15T23:35:47+00:00",
+      "date": "2026-12-15T08:00:00+00:00",
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
       "excerpt": ""
@@ -3320,22 +3304,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-24T08:19+08:00",
+    "events": "已同步 2026-12-24T09:48+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-24T08:19+08:00",
-    "constructors": "已同步 2026-12-24T08:19+08:00",
+    "drivers": "已同步 2026-12-24T09:48+08:00",
+    "constructors": "已同步 2026-12-24T09:48+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-24T08:19+08:00",
-    "news2": "已同步 2026-12-24T08:19+08:00",
+    "news1": "已同步 2026-12-24T09:48+08:00",
+    "news2": "已同步 2026-12-24T09:48+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；271/273 則已快取；每日使用 73/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-24T08:19+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T08:19+08:00",
-    "fieldResearch25": "已同步 2026-12-24T08:19+08:00"
+    "translation": "本次新增 2 則；272/272 則已快取；每日使用 285/4000 字元",
+    "raidBosses24": "已同步 2026-12-24T09:48+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T09:48+08:00",
+    "fieldResearch25": "已同步 2026-12-24T09:48+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-24T08:19+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-24T09:48+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4816,11 +4800,13 @@
     "Racing Bulls Formula 1 rookie Arvid Lindblad swapped the paddock for a charity kitchen last week, helping out at London homelessness charity The Passage with his…": "上週，RB 車隊的一級方程式新秀阿維德·林德布拉德 (Arvid Lindblad) 從賽車場轉戰慈善廚房，與他的……一起在倫敦的無家可歸者慈善機構 The Passage 幫忙。",
     "Lugia": "洛奇亞",
     "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal": "奧斯卡·皮亞斯特里 (Oscar Piastri) 的聖誕海鮮大餐讓蘭多·諾里斯 (Lando Norris) 大感震驚",
-    "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like.": "2025 年一級方程式冠軍蘭多·諾里斯 (Lando Norris) 在麥拉倫隊友奧斯卡·皮亞斯特里 (Oscar Piastri) 揭露澳洲的聖誕午餐是什麼樣子後，感到非常震驚。"
+    "2025 Formula 1 champion Lando Norris was left stunned after McLaren team-mate Oscar Piastri revealed what an Australian Christmas lunch looks like.": "2025 年一級方程式冠軍蘭多·諾里斯 (Lando Norris) 在麥拉倫隊友奧斯卡·皮亞斯特里 (Oscar Piastri) 揭露澳洲的聖誕午餐是什麼樣子後，感到非常震驚。",
+    "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa": "費爾南多·阿隆索 (Fernando Alonso) 嘲笑蘭多·諾里斯 (Lando Norris) 在 F1 秘密聖誕老人活動中失去第一名的位置。",
+    "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris’s lost world title in F1’s annual drivers’ Secret Santa.": "在 F1 年度車手「秘密聖誕老人」活動中，兩屆一級方程式冠軍費爾南多·阿隆索 (Fernando Alonso) 不禁嘲諷蘭多·諾里斯 (Lando Norris) 錯失世界冠軍的機會。"
   },
   "translationUsage": {
     "day": "2026-12-24",
-    "chars": 73
+    "chars": 285
   },
   "raidBosses24": [
     {
