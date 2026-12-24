@@ -2743,6 +2743,22 @@
   ],
   "news": [
     {
+      "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
+      "link": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-24T13:30:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Isack Hadjar was “outstanding” in qualifying alongside four-time Formula 1 champion Max Verstappen in 2026, according to former driver and Sky Sports F1 pundit Karun…"
+    },
+    {
+      "title": "Why Haas's seventh place tells only half the story of its 2026 season",
+      "link": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-24T13:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "The best way to understand Haas’ 2026 Formula 1 season may be to start at the very end."
+    },
+    {
       "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner",
       "link": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-24T11:00:02+00:00",
@@ -3005,22 +3021,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans."
-    },
-    {
-      "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
-      "link": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T15:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "With Ferrari searching for a permanent leader after Fred Vasseur’s 14 December resignation, McLaren team principal Andrea Stella quickly emerged as an obvious Italian…"
-    },
-    {
-      "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
-      "link": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T14:30:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "McLaren Formula 1 driver Oscar Piastri has tempered expectations for 2027 after finishing a difficult 2026 season with three consecutive podiums."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3304,22 +3304,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-24T20:27+08:00",
+    "events": "已同步 2026-12-24T21:43+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-24T20:27+08:00",
-    "constructors": "已同步 2026-12-24T20:27+08:00",
+    "drivers": "已同步 2026-12-24T21:43+08:00",
+    "constructors": "已同步 2026-12-24T21:43+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-24T20:27+08:00",
-    "news2": "已同步 2026-12-24T20:27+08:00",
+    "news1": "已同步 2026-12-24T21:43+08:00",
+    "news2": "已同步 2026-12-24T21:43+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；272/272 則已快取；每日使用 1132/4000 字元",
-    "raidBosses24": "已同步 2026-12-24T20:27+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T20:27+08:00",
-    "fieldResearch25": "已同步 2026-12-24T20:27+08:00"
+    "translation": "本次新增 4 則；272/272 則已快取；每日使用 1537/4000 字元",
+    "raidBosses24": "已同步 2026-12-24T21:43+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T21:43+08:00",
+    "fieldResearch25": "已同步 2026-12-24T21:43+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-24T20:27+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-24T21:43+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4808,11 +4808,15 @@
     "Five years on, few pitwall memories capture Formula 1’s razor-thin margins quite like Gianpiero Lambiase’s final-lap swing in Abu Dhabi.": "五年過去了，很少有來自維修站的記憶能像詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 在阿布達比的最後一圈逆轉一樣，如此鮮明地捕捉到一級方程式賽車的毫釐之差。",
     "Even during Formula 1's winter break between seasons, the teams' factories are usually a hive of activity, with teams working on their new cars and power unit…": "即使是一級方程式賽車在賽季之間的冬季休賽期，車隊的工廠通常也忙得不可開交，各車隊都在努力打造新車和動力單元……",
     "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner": "查爾斯·勒克萊爾 (Charles Leclerc) 轉隊至法拉利車隊 (Maranello) 的決定，受到岡特·施泰納 (Guenther Steiner) 的現實提醒。",
-    "Setting up camp beside Maranello’s factory gates will not automatically close Ferrari’s gap to the front, according to former Haas Formula 1 team principal Guenther…": "根據前哈斯 (Haas) 一級方程式車隊領隊京特 (Guenther) 的說法，在馬拉內羅 (Maranello) 工廠大門旁紮營並不會自動縮小法拉利 (Ferrari) 與領先車隊之間的差距……"
+    "Setting up camp beside Maranello’s factory gates will not automatically close Ferrari’s gap to the front, according to former Haas Formula 1 team principal Guenther…": "根據前哈斯 (Haas) 一級方程式車隊領隊京特 (Guenther) 的說法，在馬拉內羅 (Maranello) 工廠大門旁紮營並不會自動縮小法拉利 (Ferrari) 與領先車隊之間的差距……",
+    "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form": "卡倫·錢德霍克 (Karun Chandhok) 讚揚伊薩克·哈賈爾 (Isack Hadjar) 的排位賽速度，但對他在週日的表現提出質疑",
+    "Why Haas's seventh place tells only half the story of its 2026 season": "為什麼哈斯車隊的第七名成績只能說明 2026 年賽季的一半情況",
+    "Isack Hadjar was “outstanding” in qualifying alongside four-time Formula 1 champion Max Verstappen in 2026, according to former driver and Sky Sports F1 pundit Karun…": "根據前車手兼 Sky Sports F1 評論員卡倫 (Karun) 的說法，伊薩克·哈賈爾 (Isack Hadjar) 在 2026 年與四屆一級方程式冠軍馬克斯·維斯塔潘 (Max Verstappen) 同場競技的排位賽中表現「出色」……",
+    "The best way to understand Haas’ 2026 Formula 1 season may be to start at the very end.": "要了解 Haas 的 2026 年一級方程式賽季，最好的方式可能是從最後開始。"
   },
   "translationUsage": {
     "day": "2026-12-24",
-    "chars": 1132
+    "chars": 1537
   },
   "raidBosses24": [
     {
