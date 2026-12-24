@@ -3304,22 +3304,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-25T02:19+08:00",
+    "events": "已同步 2026-12-25T03:28+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-25T02:19+08:00",
-    "constructors": "已同步 2026-12-25T02:19+08:00",
+    "drivers": "已同步 2026-12-25T03:28+08:00",
+    "constructors": "已同步 2026-12-25T03:28+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-25T02:19+08:00",
-    "news2": "已同步 2026-12-25T02:19+08:00",
+    "news1": "已同步 2026-12-25T03:28+08:00",
+    "news2": "已同步 2026-12-25T03:28+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/272 則已快取；每日使用 2192/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-25T02:19+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T02:19+08:00",
-    "fieldResearch25": "已同步 2026-12-25T02:19+08:00"
+    "translation": "本次新增 4 則；272/272 則已快取；每日使用 2682/4000 字元",
+    "raidBosses24": "已同步 2026-12-25T03:28+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T03:28+08:00",
+    "fieldResearch25": "已同步 2026-12-25T03:28+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-25T02:19+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-25T03:28+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4818,11 +4818,15 @@
     "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first": "卡倫·錢德霍克 (Karun Chandhok) 解釋了他為什麼改變 2026 年 F1 車手排名，將馬克斯·維斯塔潘 (Max Verstappen) 排在第一位。",
     "It took Karun Chandhok just three days to tear up his own 2026 driver rankings.": "卡倫·錢德霍克 (Karun Chandhok) 只花了三天時間就推翻了他自己對 2026 年車手排名的看法。",
     "F1 2026 Recap - Debutant Cadillac stalls after respectable debut": "2026 年 F1 回顧：首次參賽的凱迪拉克在表現不俗的初登場後熄火",
-    "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season.": "在節慶期間，Motorsport.com 將針對 2026 年 F1 賽季逐隊進行回顧。"
+    "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season.": "在節慶期間，Motorsport.com 將針對 2026 年 F1 賽季逐隊進行回顧。",
+    "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash": "當拉斯維加斯的粉絲遞上現金時，路易斯·漢米爾頓 (Lewis Hamilton) 作出大膽的回應。",
+    "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins": "伯尼·柯林斯 (Bernie Collins) 表示，紅牛的競爭對手在爭取 F1 引擎升級方面「在政治上做得很好」。",
+    "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph.": "上個月，七屆一級方程式冠軍路易斯·漢米爾頓 (Lewis Hamilton) 在拉斯維加斯被要求簽署一些與眾不同的東西，因為粉絲們拿著美元鈔票請他簽名。",
+    "Some of Red Bull’s rivals “did well politically” to secure extra engine upgrades in 2026, according to Sky Sports analyst and former Aston Martin Formula 1 strategist…": "根據 Sky Sports 分析師兼前 Aston Martin 一級方程式賽車策略師的說法，Red Bull 的一些競爭對手「在政治上表現出色」，得以在 2026 年獲得額外的引擎升級。"
   },
   "translationUsage": {
     "day": "2026-12-24",
-    "chars": 2192
+    "chars": 2682
   },
   "raidBosses24": [
     {
