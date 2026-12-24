@@ -2743,6 +2743,14 @@
   ],
   "news": [
     {
+      "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
+      "link": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-24T08:39:51+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Even during Formula 1's winter break between seasons, the teams' factories are usually a hive of activity, with teams working on their new cars and power unit…"
+    },
+    {
       "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
       "link": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-23T23:53:00+00:00",
@@ -3005,14 +3013,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle explained why he rates Ayrton Senna as the greatest driver of all time, and how the Brazilian’s approach…"
-    },
-    {
-      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
-      "link": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-20T13:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Formula 1’s most iconic modern driver-engineer pairing almost ended before it even started."
     },
     {
       "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
@@ -3304,22 +3304,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-24T16:39+08:00",
+    "events": "已同步 2026-12-24T17:34+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-24T16:39+08:00",
-    "constructors": "已同步 2026-12-24T16:39+08:00",
+    "drivers": "已同步 2026-12-24T17:34+08:00",
+    "constructors": "已同步 2026-12-24T17:34+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-24T16:39+08:00",
-    "news2": "已同步 2026-12-24T16:39+08:00",
+    "news1": "已同步 2026-12-24T17:34+08:00",
+    "news2": "已同步 2026-12-24T17:34+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；272/272 則已快取；每日使用 285/4000 字元",
-    "raidBosses24": "已同步 2026-12-24T16:39+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T16:39+08:00",
-    "fieldResearch25": "已同步 2026-12-24T16:39+08:00"
+    "translation": "本次新增 0 則；270/272 則已快取；每日使用 360/4000 字元；服務暫不可用，未翻譯內容保留原文",
+    "raidBosses24": "已同步 2026-12-24T17:34+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T17:34+08:00",
+    "fieldResearch25": "已同步 2026-12-24T17:34+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-24T16:39+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-24T17:34+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4806,7 +4806,7 @@
   },
   "translationUsage": {
     "day": "2026-12-24",
-    "chars": 285
+    "chars": 360
   },
   "raidBosses24": [
     {
