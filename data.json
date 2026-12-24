@@ -3304,22 +3304,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-24T19:29+08:00",
+    "events": "已同步 2026-12-24T20:27+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-24T19:29+08:00",
-    "constructors": "已同步 2026-12-24T19:29+08:00",
+    "drivers": "已同步 2026-12-24T20:27+08:00",
+    "constructors": "已同步 2026-12-24T20:27+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-24T19:29+08:00",
-    "news2": "已同步 2026-12-24T19:29+08:00",
+    "news1": "已同步 2026-12-24T20:27+08:00",
+    "news2": "已同步 2026-12-24T20:27+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；270/272 則已快取；每日使用 892/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-24T19:29+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T19:29+08:00",
-    "fieldResearch25": "已同步 2026-12-24T19:29+08:00"
+    "translation": "本次新增 2 則；272/272 則已快取；每日使用 1132/4000 字元",
+    "raidBosses24": "已同步 2026-12-24T20:27+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-24T20:27+08:00",
+    "fieldResearch25": "已同步 2026-12-24T20:27+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-24T19:29+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-24T20:27+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4806,11 +4806,13 @@
     "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale": "馬克斯·維斯塔潘 (Max Verstappen) 和詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 回顧紅牛車隊在 2021 年阿布達比的關鍵決賽",
     "What Formula 1 teams are still allowed to do between Christmas and New Year": "在聖誕節和新年之間，哪些一級方程式車隊仍被允許進行活動？",
     "Five years on, few pitwall memories capture Formula 1’s razor-thin margins quite like Gianpiero Lambiase’s final-lap swing in Abu Dhabi.": "五年過去了，很少有來自維修站的記憶能像詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 在阿布達比的最後一圈逆轉一樣，如此鮮明地捕捉到一級方程式賽車的毫釐之差。",
-    "Even during Formula 1's winter break between seasons, the teams' factories are usually a hive of activity, with teams working on their new cars and power unit…": "即使是一級方程式賽車在賽季之間的冬季休賽期，車隊的工廠通常也忙得不可開交，各車隊都在努力打造新車和動力單元……"
+    "Even during Formula 1's winter break between seasons, the teams' factories are usually a hive of activity, with teams working on their new cars and power unit…": "即使是一級方程式賽車在賽季之間的冬季休賽期，車隊的工廠通常也忙得不可開交，各車隊都在努力打造新車和動力單元……",
+    "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner": "查爾斯·勒克萊爾 (Charles Leclerc) 轉隊至法拉利車隊 (Maranello) 的決定，受到岡特·施泰納 (Guenther Steiner) 的現實提醒。",
+    "Setting up camp beside Maranello’s factory gates will not automatically close Ferrari’s gap to the front, according to former Haas Formula 1 team principal Guenther…": "根據前哈斯 (Haas) 一級方程式車隊領隊京特 (Guenther) 的說法，在馬拉內羅 (Maranello) 工廠大門旁紮營並不會自動縮小法拉利 (Ferrari) 與領先車隊之間的差距……"
   },
   "translationUsage": {
     "day": "2026-12-24",
-    "chars": 892
+    "chars": 1132
   },
   "raidBosses24": [
     {
