@@ -2677,6 +2677,14 @@
   ],
   "news": [
     {
+      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "link": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-25T15:30:05+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as…"
+    },
+    {
       "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
       "link": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-25T14:00:04+00:00",
@@ -2947,14 +2955,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…"
-    },
-    {
-      "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
-      "link": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-21T19:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3238,22 +3238,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-25T22:56+08:00",
+    "events": "已同步 2026-12-25T23:55+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-25T22:56+08:00",
-    "constructors": "已同步 2026-12-25T22:56+08:00",
+    "drivers": "已同步 2026-12-25T23:55+08:00",
+    "constructors": "已同步 2026-12-25T23:55+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-25T22:56+08:00",
-    "news2": "已同步 2026-12-25T22:56+08:00",
+    "news1": "已同步 2026-12-25T23:55+08:00",
+    "news2": "已同步 2026-12-25T23:55+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；267/269 則已快取；每日使用 902/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-25T22:56+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T22:56+08:00",
-    "fieldResearch25": "已同步 2026-12-25T22:56+08:00"
+    "translation": "本次新增 4 則；269/269 則已快取；每日使用 1367/4000 字元",
+    "raidBosses24": "已同步 2026-12-25T23:55+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T23:55+08:00",
+    "fieldResearch25": "已同步 2026-12-25T23:55+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-25T22:56+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-25T23:55+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4763,11 +4763,15 @@
     "Before 75 grand prix victories and four consecutive world championships turned them into Formula 1’s modern benchmark, Gianpiero Lambiase took one look at his new…": "在 75 場大獎賽勝利和四次連續世界冠軍使他們成為現代一級方程式賽車的標竿之前，詹皮耶羅·蘭比亞塞 (Gianpiero Lambiase) 看了一眼他的新……",
     "FIA reflects on F1 2026 rules: \"Far more complex than we would like it to be\"": "國際汽車聯盟 (FIA) 對 2026 年 F1 規則的看法：「比我們希望的複雜得多」",
     "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027": "貢特·施泰納 (Guenther Steiner) 解釋了為什麼紅牛 (Red Bull) 的 F1 領導層大換血可能會在 2027 年見效。",
-    "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027.": "如果你願意，可以稱之為「馬克斯牛市」——貢特·施泰納 (Guenther Steiner) 已經將他的籌碼押在 2027 年的米爾頓凱恩斯 (Milton Keynes) 上。"
+    "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027.": "如果你願意，可以稱之為「馬克斯牛市」——貢特·施泰納 (Guenther Steiner) 已經將他的籌碼押在 2027 年的米爾頓凱恩斯 (Milton Keynes) 上。",
+    "Oscar Piastri: First time in my career I had to adapt so much": "奧斯卡·皮亞斯特里 (Oscar Piastri)：這是我的職業生涯中第一次需要做出這麼多調整",
+    "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership": "2026 年 F1 回顧：Aston Martin 與 Honda 合作的噩夢開局",
+    "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as…": "奧斯卡·皮亞斯特里 (Oscar Piastri) 表示，2026 年的 F1 賽車需要對駕駛風格進行「根本性的改造」，並認為他從未像現在這樣需要努力適應新車……",
+    "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up.": "當亞德里安·紐威 (Adrian Newey) 在 2026 年一級方程式賽車揭幕戰上面對媒體，承認阿斯頓·馬丁 (Aston Martin) 將面臨艱難的一年時，可能很少有人相信情況會像最終那樣糟糕。"
   },
   "translationUsage": {
     "day": "2026-12-25",
-    "chars": 902
+    "chars": 1367
   },
   "raidBosses24": [
     {
