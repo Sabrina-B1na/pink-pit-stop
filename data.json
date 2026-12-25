@@ -2677,6 +2677,14 @@
   ],
   "news": [
     {
+      "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
+      "link": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-25T16:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle believes Lewis Hamilton’s problem at Ferrari is that he arrived without a team of his own."
+    },
+    {
       "title": "Oscar Piastri: First time in my career I had to adapt so much",
       "link": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-25T15:30:05+00:00",
@@ -2949,14 +2957,6 @@
       "excerpt": "Among the candidates to succeed Frederic Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner."
     },
     {
-      "title": "Why Miami was the first sign Piastri needed driving style change",
-      "link": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-22T09:25:32+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "From fighting for the world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren…"
-    },
-    {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybURWZ1hYU2JVdnFrRWJ1WUZiVHlyVmp1LURfN0hpZUFDMDRzb3dWRU10anV6UjhISEhBX3VpQlN5Z2FoeFRhS1BmQTdEQnIyaFlrVzI2LVRjTHZlVzZmOGJ6Y2kwQ2dnUlFNajZDUQ?oc=5",
       "date": "2026-12-19T08:00:00+00:00",
@@ -2973,14 +2973,6 @@
       "excerpt": ""
     },
     {
-      "title": "「冬季遠足：暖身」即將登場，一起來為新年的新冒險暖身吧！ - Pokémon GO",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KNWUyd2R5andwWHV1RHJlNDNVXzhSNVIyVk1VRVdGY3V4V2NSc1hPVkZ4eXVZMWxPTE1SVzRoek1XQTJ6MnlmazJ2NTZIU3BIb29veGFCckJudVJ5OGVFbDlPV2hKOGdyTGMxQXBPaElUSnM4?oc=5",
-      "date": "2026-12-15T23:35:46+00:00",
-      "source": "Google News · Pokémon GO 官方網站索引",
-      "kind": "Pokémon GO",
-      "excerpt": ""
-    },
-    {
       "title": "2027年1月炭小侍社群日 - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yM0o1dE05T0d0Y3lfLTgxTTZDaGJLZGtPdVJPbW1oVVlCNVUxM1pTQURXNy1ZTnlOUGEydU5oVExsZTl5RkdIeVhvN21vQ19ackJaLVJXUUx5YVlvWUZaYVYwX3h6dlVyYnFjY0U5OWFHT1R0XzNDY1BR?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
@@ -2989,9 +2981,17 @@
       "excerpt": ""
     },
     {
+      "title": "「冬季遠足：暖身」即將登場，一起來為新年的新冒險暖身吧！ - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KNWUyd2R5andwWHV1RHJlNDNVXzhSNVIyVk1VRVdGY3V4V2NSc1hPVkZ4eXVZMWxPTE1SVzRoek1XQTJ6MnlmazJ2NTZIU3BIb29veGFCckJudVJ5OGVFbDlPV2hKOGdyTGMxQXBPaElUSnM4?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO",
+      "excerpt": ""
+    },
+    {
       "title": "1月更新內容與遊戲功能更新 - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LM0lydUFYeDVZV3IxRGQ5cGJPbHRieFZobThBZjljVFNHdW9qZGg1bjJHNkoyTVNwOEtOMkN3ZGcyXzBQN2xfb19XLWd6MXdVX0hFVnE5M3oyLVZHenJ3SE0wNXl1Sms1aHM0Sm1XcWktNFU?oc=5",
-      "date": "2026-12-14T23:01:49+00:00",
+      "date": "2026-12-14T08:00:00+00:00",
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
       "excerpt": ""
@@ -3238,22 +3238,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-25T23:55+08:00",
+    "events": "已同步 2026-12-26T00:55+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-25T23:55+08:00",
-    "constructors": "已同步 2026-12-25T23:55+08:00",
+    "drivers": "已同步 2026-12-26T00:55+08:00",
+    "constructors": "已同步 2026-12-26T00:55+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-25T23:55+08:00",
-    "news2": "已同步 2026-12-25T23:55+08:00",
+    "news1": "已同步 2026-12-26T00:55+08:00",
+    "news2": "已同步 2026-12-26T00:55+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 4 則；269/269 則已快取；每日使用 1367/4000 字元",
-    "raidBosses24": "已同步 2026-12-25T23:55+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T23:55+08:00",
-    "fieldResearch25": "已同步 2026-12-25T23:55+08:00"
+    "translation": "本次新增 2 則；269/269 則已快取；每日使用 1599/4000 字元",
+    "raidBosses24": "已同步 2026-12-26T00:55+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-26T00:55+08:00",
+    "fieldResearch25": "已同步 2026-12-26T00:55+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-25T23:55+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-26T00:55+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4767,11 +4767,13 @@
     "Oscar Piastri: First time in my career I had to adapt so much": "奧斯卡·皮亞斯特里 (Oscar Piastri)：這是我的職業生涯中第一次需要做出這麼多調整",
     "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership": "2026 年 F1 回顧：Aston Martin 與 Honda 合作的噩夢開局",
     "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as…": "奧斯卡·皮亞斯特里 (Oscar Piastri) 表示，2026 年的 F1 賽車需要對駕駛風格進行「根本性的改造」，並認為他從未像現在這樣需要努力適應新車……",
-    "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up.": "當亞德里安·紐威 (Adrian Newey) 在 2026 年一級方程式賽車揭幕戰上面對媒體，承認阿斯頓·馬丁 (Aston Martin) 將面臨艱難的一年時，可能很少有人相信情況會像最終那樣糟糕。"
+    "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up.": "當亞德里安·紐威 (Adrian Newey) 在 2026 年一級方程式賽車揭幕戰上面對媒體，承認阿斯頓·馬丁 (Aston Martin) 將面臨艱難的一年時，可能很少有人相信情況會像最終那樣糟糕。",
+    "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari": "馬丁·布倫德爾 (Martin Brundle)：路易斯·漢米爾頓 (Lewis Hamilton) 在法拉利車隊 (Ferrari) 表現得像「路易斯車隊 (Team Lewis) 的獨角戲」",
+    "Former Formula 1 driver and Sky Sports pundit Martin Brundle believes Lewis Hamilton’s problem at Ferrari is that he arrived without a team of his own.": "前一級方程式車手兼 Sky Sports 評論員馬丁·布倫德爾 (Martin Brundle) 認為，路易斯·漢米爾頓 (Lewis Hamilton) 在法拉利 (Ferrari) 的問題在於他沒有帶著自己的團隊加入。"
   },
   "translationUsage": {
     "day": "2026-12-25",
-    "chars": 1367
+    "chars": 1599
   },
   "raidBosses24": [
     {
