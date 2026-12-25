@@ -2677,6 +2677,14 @@
   ],
   "news": [
     {
+      "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-25T14:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up."
+    },
+    {
       "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
       "link": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-25T12:00:04+00:00",
@@ -2947,14 +2955,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Former Aston Martin strategist and Sky Sports Formula 1 analyst Bernie Collins has argued that McLaren cannot blame their difficult 2026 season on the Mercedes engine…"
-    },
-    {
-      "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
-      "link": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-21T18:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Sky Sports F1 presenter Simon Lazenby identified former Red Bull Racing CEO and team principal Christian Horner as the man who could turn Ferrari into a winning team."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3238,22 +3238,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-25T22:02+08:00",
+    "events": "已同步 2026-12-25T22:56+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-25T22:02+08:00",
-    "constructors": "已同步 2026-12-25T22:02+08:00",
+    "drivers": "已同步 2026-12-25T22:56+08:00",
+    "constructors": "已同步 2026-12-25T22:56+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-25T22:02+08:00",
-    "news2": "已同步 2026-12-25T22:02+08:00",
+    "news1": "已同步 2026-12-25T22:56+08:00",
+    "news2": "已同步 2026-12-25T22:56+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；269/269 則已快取；每日使用 832/4000 字元",
-    "raidBosses24": "已同步 2026-12-25T22:02+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T22:02+08:00",
-    "fieldResearch25": "已同步 2026-12-25T22:02+08:00"
+    "translation": "本次新增 0 則；267/269 則已快取；每日使用 902/4000 字元；服務暫不可用，未翻譯內容保留原文",
+    "raidBosses24": "已同步 2026-12-25T22:56+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T22:56+08:00",
+    "fieldResearch25": "已同步 2026-12-25T22:56+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-25T22:02+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-25T22:56+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4767,7 +4767,7 @@
   },
   "translationUsage": {
     "day": "2026-12-25",
-    "chars": 832
+    "chars": 902
   },
   "raidBosses24": [
     {
