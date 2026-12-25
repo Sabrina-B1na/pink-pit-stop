@@ -3238,22 +3238,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-25T21:08+08:00",
+    "events": "已同步 2026-12-25T22:02+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-25T21:08+08:00",
-    "constructors": "已同步 2026-12-25T21:08+08:00",
+    "drivers": "已同步 2026-12-25T22:02+08:00",
+    "constructors": "已同步 2026-12-25T22:02+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-25T21:08+08:00",
-    "news2": "已同步 2026-12-25T21:08+08:00",
+    "news1": "已同步 2026-12-25T22:02+08:00",
+    "news2": "已同步 2026-12-25T22:02+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；267/269 則已快取；每日使用 642/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-25T21:08+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T21:08+08:00",
-    "fieldResearch25": "已同步 2026-12-25T21:08+08:00"
+    "translation": "本次新增 2 則；269/269 則已快取；每日使用 832/4000 字元",
+    "raidBosses24": "已同步 2026-12-25T22:02+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-25T22:02+08:00",
+    "fieldResearch25": "已同步 2026-12-25T22:02+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-25T21:08+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-25T22:02+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4761,11 +4761,13 @@
     "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history.": "2026 年的 F1 賽季無疑讓車手與車迷都熱烈討論，這不僅是因為它誕生了該系列賽史上最年輕的世界冠軍。",
     "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"": "詹皮耶羅·藍比亞塞 (Gianpiero Lambiase) 回憶起對麥斯·維斯塔潘 (Max Verstappen) 的第一印象：「我可能是這個孩子的爸爸。」",
     "Before 75 grand prix victories and four consecutive world championships turned them into Formula 1’s modern benchmark, Gianpiero Lambiase took one look at his new…": "在 75 場大獎賽勝利和四次連續世界冠軍使他們成為現代一級方程式賽車的標竿之前，詹皮耶羅·蘭比亞塞 (Gianpiero Lambiase) 看了一眼他的新……",
-    "FIA reflects on F1 2026 rules: \"Far more complex than we would like it to be\"": "國際汽車聯盟 (FIA) 對 2026 年 F1 規則的看法：「比我們希望的複雜得多」"
+    "FIA reflects on F1 2026 rules: \"Far more complex than we would like it to be\"": "國際汽車聯盟 (FIA) 對 2026 年 F1 規則的看法：「比我們希望的複雜得多」",
+    "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027": "貢特·施泰納 (Guenther Steiner) 解釋了為什麼紅牛 (Red Bull) 的 F1 領導層大換血可能會在 2027 年見效。",
+    "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027.": "如果你願意，可以稱之為「馬克斯牛市」——貢特·施泰納 (Guenther Steiner) 已經將他的籌碼押在 2027 年的米爾頓凱恩斯 (Milton Keynes) 上。"
   },
   "translationUsage": {
     "day": "2026-12-25",
-    "chars": 642
+    "chars": 832
   },
   "raidBosses24": [
     {
