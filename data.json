@@ -2661,6 +2661,14 @@
   ],
   "news": [
     {
+      "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
+      "link": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-26T15:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes."
+    },
+    {
       "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
       "link": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-26T13:00:03+00:00",
@@ -2933,14 +2941,6 @@
       "excerpt": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent."
     },
     {
-      "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
-      "link": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-22T19:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "For more than a decade, Max Verstappen and Gianpiero Lambiase turned Formula 1 team radio into live theatre."
-    },
-    {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybURWZ1hYU2JVdnFrRWJ1WUZiVHlyVmp1LURfN0hpZUFDMDRzb3dWRU10anV6UjhISEhBX3VpQlN5Z2FoeFRhS1BmQTdEQnIyaFlrVzI2LVRjTHZlVzZmOGJ6Y2kwQ2dnUlFNajZDUQ?oc=5",
       "date": "2026-12-19T08:00:00+00:00",
@@ -2951,7 +2951,7 @@
     {
       "title": "關於「超極巨化千面避役極巨對戰日」的更新 - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sem5QWk9ybFAzeWhEY0IwalhnQW5SaEJuVzJ4c3ZWMDcxMW95dXdqRFRFcjhNendPbnZDd1FSem9fQW01eVgyOGU3TXpab2htRW4zT0dSX0pYVVpsRGxEZXRfeTRIZGs?oc=5",
-      "date": "2026-12-18T04:07:16+00:00",
+      "date": "2026-12-17T08:00:00+00:00",
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
       "excerpt": ""
@@ -3222,22 +3222,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-26T22:54+08:00",
+    "events": "已同步 2026-12-26T23:47+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-26T22:54+08:00",
-    "constructors": "已同步 2026-12-26T22:54+08:00",
+    "drivers": "已同步 2026-12-26T23:47+08:00",
+    "constructors": "已同步 2026-12-26T23:47+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-26T22:54+08:00",
-    "news2": "已同步 2026-12-26T22:54+08:00",
+    "news1": "已同步 2026-12-26T23:47+08:00",
+    "news2": "已同步 2026-12-26T23:47+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/268 則已快取；每日使用 651/4000 字元",
-    "raidBosses24": "已同步 2026-12-26T22:54+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-26T22:54+08:00",
-    "fieldResearch25": "已同步 2026-12-26T22:54+08:00"
+    "translation": "本次新增 2 則；268/268 則已快取；每日使用 869/4000 字元",
+    "raidBosses24": "已同步 2026-12-26T23:47+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-26T23:47+08:00",
+    "fieldResearch25": "已同步 2026-12-26T23:47+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-26T22:54+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-26T23:47+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4759,11 +4759,13 @@
     "F1 2026 recap: Williams fails to deliver": "2026 年 F1 回顧：威廉斯車隊表現不佳",
     "Williams was an unfortunate case of ‘over promising but under delivering’ in the 2026 Formula 1 season, as the squad slumped to ninth in the championship with just 16…": "威廉斯車隊 (Williams) 在 2026 年的 F1 賽季中是一個「承諾過多但表現不佳」的不幸例子，該車隊在錦標賽中跌至第九名，僅獲得 16 分……",
     "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo": "「他並沒有貶低他們」– 賽巴斯蒂安·維泰爾 (Sebastian Vettel) 對於雷諾車隊的善意如何激勵丹尼爾·里卡多 (Daniel Ricciardo)",
-    "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in…": "當丹尼爾·里卡多 (Daniel Ricciardo) 在 2014 年賽季被升至紅牛車隊時，這支剛拿下四連霸車手與車隊冠軍的車隊在……"
+    "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in…": "當丹尼爾·里卡多 (Daniel Ricciardo) 在 2014 年賽季被升至紅牛車隊時，這支剛拿下四連霸車手與車隊冠軍的車隊在……",
+    "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings": "塞爾吉奧·培瑞茲 (Sergio Perez) 揭露凱迪拉克 F1 基礎設施的缺陷程度",
+    "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes.": "對塞爾吉奧·培瑞茲 (Sergio Perez) 來說，凱迪拉克在 2026 年一級方程式賽季中持續存在的煞車問題，總結了該車隊幕後面臨的主要挑戰。"
   },
   "translationUsage": {
     "day": "2026-12-26",
-    "chars": 651
+    "chars": 869
   },
   "raidBosses24": [
     {
