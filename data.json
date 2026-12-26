@@ -2661,6 +2661,14 @@
   ],
   "news": [
     {
+      "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+      "link": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-26T17:48:12+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight."
+    },
+    {
       "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
       "link": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-26T15:00:02+00:00",
@@ -2931,14 +2939,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes…"
-    },
-    {
-      "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
-      "link": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-22T20:00:05+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Almost instantly after Fred Vasseur resigned as Ferrari team principal on 14 December, Christian Horner topped fan polls as Maranello’s marquee free agent."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3222,22 +3222,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-27T01:45+08:00",
+    "events": "已同步 2026-12-27T02:15+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-27T01:45+08:00",
-    "constructors": "已同步 2026-12-27T01:45+08:00",
+    "drivers": "已同步 2026-12-27T02:15+08:00",
+    "constructors": "已同步 2026-12-27T02:15+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-27T01:45+08:00",
-    "news2": "已同步 2026-12-27T01:45+08:00",
+    "news1": "已同步 2026-12-27T02:15+08:00",
+    "news2": "已同步 2026-12-27T02:15+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/268 則已快取；每日使用 869/4000 字元",
-    "raidBosses24": "已同步 2026-12-27T01:45+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T01:45+08:00",
-    "fieldResearch25": "已同步 2026-12-27T01:45+08:00"
+    "translation": "本次新增 2 則；268/268 則已快取；每日使用 1049/4000 字元",
+    "raidBosses24": "已同步 2026-12-27T02:15+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T02:15+08:00",
+    "fieldResearch25": "已同步 2026-12-27T02:15+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-27T01:45+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-27T02:15+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4761,11 +4761,13 @@
     "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo": "「他並沒有貶低他們」– 賽巴斯蒂安·維泰爾 (Sebastian Vettel) 對於雷諾車隊的善意如何激勵丹尼爾·里卡多 (Daniel Ricciardo)",
     "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in…": "當丹尼爾·里卡多 (Daniel Ricciardo) 在 2014 年賽季被升至紅牛車隊時，這支剛拿下四連霸車手與車隊冠軍的車隊在……",
     "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings": "塞爾吉奧·培瑞茲 (Sergio Perez) 揭露凱迪拉克 F1 基礎設施的缺陷程度",
-    "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes.": "對塞爾吉奧·培瑞茲 (Sergio Perez) 來說，凱迪拉克在 2026 年一級方程式賽季中持續存在的煞車問題，總結了該車隊幕後面臨的主要挑戰。"
+    "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes.": "對塞爾吉奧·培瑞茲 (Sergio Perez) 來說，凱迪拉克在 2026 年一級方程式賽季中持續存在的煞車問題，總結了該車隊幕後面臨的主要挑戰。",
+    "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open": "卡倫·錢德霍克 (Karun Chandhok) 指出奧斯卡·皮亞斯特里 (Oscar Piastri) 與蘭多·諾里斯 (Lando Norris) 爭奪邁凱倫車隊冠軍的競爭從何時開始白熱化。",
+    "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight.": "在 2025 年的冠軍爭奪戰結束時，奧斯卡·皮亞斯特里 (Oscar Piastri) 和蘭多·諾里斯 (Lando Norris) 之間相差 13 分。"
   },
   "translationUsage": {
     "day": "2026-12-26",
-    "chars": 869
+    "chars": 1049
   },
   "raidBosses24": [
     {
