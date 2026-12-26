@@ -2949,14 +2949,6 @@
       "excerpt": ""
     },
     {
-      "title": "關於「超極巨化千面避役極巨對戰日」的更新 - Pokémon GO",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sem5QWk9ybFAzeWhEY0IwalhnQW5SaEJuVzJ4c3ZWMDcxMW95dXdqRFRFcjhNendPbnZDd1FSem9fQW01eVgyOGU3TXpab2htRW4zT0dSX0pYVVpsRGxEZXRfeTRIZGs?oc=5",
-      "date": "2026-12-17T08:00:00+00:00",
-      "source": "Google News · Pokémon GO 官方網站索引",
-      "kind": "Pokémon GO",
-      "excerpt": ""
-    },
-    {
       "title": "2027年1月炭小侍社群日 - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yM0o1dE05T0d0Y3lfLTgxTTZDaGJLZGtPdVJPbW1oVVlCNVUxM1pTQURXNy1ZTnlOUGEydU5oVExsZTl5RkdIeVhvN21vQ19ackJaLVJXUUx5YVlvWUZaYVYwX3h6dlVyYnFjY0U5OWFHT1R0XzNDY1BR?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
@@ -3133,6 +3125,14 @@
       "excerpt": ""
     },
     {
+      "title": "2026年5月愛吃豚社群日 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wSmVRV0pnV2Z2ejVjdlRHWDZKQ3hTcTQ4VkxBTXFkR2QzYWlCTU5GZEllR203OUVYYS1GWVZqLWNJZ2JQcERqOHBfVktyMTgzVTREeFVCV3RfWEdtY1hPSW1vWkw5WjRWZGdQbWtiVlRPZw?oc=5",
+      "date": "2026-04-13T07:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO",
+      "excerpt": ""
+    },
+    {
       "title": "「炎帝暗影團體戰日」籠罩在火山寶可夢「炎帝」的陰霾之下！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51YjU0eTlGTnZVVGtZWTY2RTNCbkVfaWNjcXZicFJvZk9GSzk3WldXUjFZVV9NSC1vUzF0UWxhZkszYXZfVXRkczJiRUljV1dHZmdiREotYVZJZk5QQkNTUHlSQ2VYcnVSQ1RWTEdR?oc=5",
       "date": "2026-04-09T07:00:00+00:00",
@@ -3222,22 +3222,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-26T23:47+08:00",
+    "events": "已同步 2026-12-27T00:50+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-26T23:47+08:00",
-    "constructors": "已同步 2026-12-26T23:47+08:00",
+    "drivers": "已同步 2026-12-27T00:50+08:00",
+    "constructors": "已同步 2026-12-27T00:50+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-26T23:47+08:00",
-    "news2": "已同步 2026-12-26T23:47+08:00",
+    "news1": "已同步 2026-12-27T00:50+08:00",
+    "news2": "已同步 2026-12-27T00:50+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；268/268 則已快取；每日使用 869/4000 字元",
-    "raidBosses24": "已同步 2026-12-26T23:47+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-26T23:47+08:00",
-    "fieldResearch25": "已同步 2026-12-26T23:47+08:00"
+    "translation": "本次新增 0 則；268/268 則已快取；每日使用 869/4000 字元",
+    "raidBosses24": "已同步 2026-12-27T00:50+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T00:50+08:00",
+    "fieldResearch25": "已同步 2026-12-27T00:50+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-26T23:47+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-27T00:50+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
