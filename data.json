@@ -3222,22 +3222,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-27T04:49+08:00",
+    "events": "已同步 2026-12-27T05:48+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-27T04:49+08:00",
-    "constructors": "已同步 2026-12-27T04:49+08:00",
+    "drivers": "已同步 2026-12-27T05:48+08:00",
+    "constructors": "已同步 2026-12-27T05:48+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-27T04:49+08:00",
-    "news2": "已同步 2026-12-27T04:49+08:00",
+    "news1": "已同步 2026-12-27T05:48+08:00",
+    "news2": "已同步 2026-12-27T05:48+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；266/268 則已快取；每日使用 1124/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-27T04:49+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T04:49+08:00",
-    "fieldResearch25": "已同步 2026-12-27T04:49+08:00"
+    "translation": "本次新增 2 則；268/268 則已快取；每日使用 1364/4000 字元",
+    "raidBosses24": "已同步 2026-12-27T05:48+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T05:48+08:00",
+    "fieldResearch25": "已同步 2026-12-27T05:48+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-27T04:49+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-27T05:48+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4763,11 +4763,13 @@
     "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings": "塞爾吉奧·培瑞茲 (Sergio Perez) 揭露凱迪拉克 F1 基礎設施的缺陷程度",
     "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes.": "對塞爾吉奧·培瑞茲 (Sergio Perez) 來說，凱迪拉克在 2026 年一級方程式賽季中持續存在的煞車問題，總結了該車隊幕後面臨的主要挑戰。",
     "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open": "卡倫·錢德霍克 (Karun Chandhok) 指出奧斯卡·皮亞斯特里 (Oscar Piastri) 與蘭多·諾里斯 (Lando Norris) 爭奪邁凱倫車隊冠軍的競爭從何時開始白熱化。",
-    "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight.": "在 2025 年的冠軍爭奪戰結束時，奧斯卡·皮亞斯特里 (Oscar Piastri) 和蘭多·諾里斯 (Lando Norris) 之間相差 13 分。"
+    "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight.": "在 2025 年的冠軍爭奪戰結束時，奧斯卡·皮亞斯特里 (Oscar Piastri) 和蘭多·諾里斯 (Lando Norris) 之間相差 13 分。",
+    "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes": "伯尼·柯林斯 (Bernie Collins) 認為是洛朗·梅基耶斯 (Laurent Mekies) 扭轉了紅牛車隊的命運",
+    "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season…": "托托·沃爾夫 (Toto Wolff) 剛剛帶領梅賽德斯車隊重奪一級方程式雙料冠軍，但在 Sky Sports F1 頒發賽季結束獎項時，他的名字卻沒有獲得一票……"
   },
   "translationUsage": {
     "day": "2026-12-26",
-    "chars": 1124
+    "chars": 1364
   },
   "raidBosses24": [
     {
