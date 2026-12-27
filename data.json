@@ -1,43 +1,14 @@
 {
   "events": [
     {
-      "eventID": "pokemonspotlighthour2026-12-24",
-      "name": "Delibird Spotlight Hour",
-      "eventType": "pokemon-spotlight-hour",
-      "heading": "Pokémon Spotlight Hour",
-      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "spotlight": {
-          "name": "Delibird",
-          "canBeShiny": true,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-          "bonus": "2× Catch XP",
-          "list": [
-            {
-              "name": "Delibird",
-              "canBeShiny": true,
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png"
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
       "eventID": "chingling-hatch-day-2026",
       "name": "Chingling Hatch Day",
       "eventType": "event",
       "heading": "Event",
       "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
       "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-      "start": "2026-12-26T11:00:00.000",
-      "end": "2026-12-26T17:00:00.000",
+      "start": null,
+      "end": null,
       "extraData": {
         "generic": {
           "hasSpawns": false,
@@ -3222,22 +3193,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-28T00:51+08:00",
+    "events": "已同步 2026-12-28T01:45+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-28T00:51+08:00",
-    "constructors": "已同步 2026-12-28T00:51+08:00",
+    "drivers": "已同步 2026-12-28T01:45+08:00",
+    "constructors": "已同步 2026-12-28T01:45+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-28T00:51+08:00",
-    "news2": "已同步 2026-12-28T00:51+08:00",
+    "news1": "已同步 2026-12-28T01:45+08:00",
+    "news2": "已同步 2026-12-28T01:45+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/268 則已快取；每日使用 891/4000 字元",
-    "raidBosses24": "已同步 2026-12-28T00:51+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-28T00:51+08:00",
-    "fieldResearch25": "已同步 2026-12-28T00:51+08:00"
+    "translation": "本次新增 0 則；267/267 則已快取；每日使用 891/4000 字元",
+    "raidBosses24": "已同步 2026-12-28T01:45+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-28T01:45+08:00",
+    "fieldResearch25": "已同步 2026-12-28T01:45+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-28T00:51+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-28T01:45+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
