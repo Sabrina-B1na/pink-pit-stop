@@ -2661,6 +2661,14 @@
   ],
   "news": [
     {
+      "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-27T15:00:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year."
+    },
+    {
       "title": "This is how close Max Verstappen really came to retiring from F1 in 2026",
       "link": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-27T11:30:14+00:00",
@@ -2933,14 +2941,6 @@
       "excerpt": "Jody Scheckter has zero patience for trackside intimidation."
     },
     {
-      "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-23T12:00:02+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "\"I would say it's pretty clear."
-    },
-    {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybURWZ1hYU2JVdnFrRWJ1WUZiVHlyVmp1LURfN0hpZUFDMDRzb3dWRU10anV6UjhISEhBX3VpQlN5Z2FoeFRhS1BmQTdEQnIyaFlrVzI2LVRjTHZlVzZmOGJ6Y2kwQ2dnUlFNajZDUQ?oc=5",
       "date": "2026-12-19T08:00:00+00:00",
@@ -2981,16 +2981,16 @@
       "excerpt": ""
     },
     {
-      "title": "特工寶可夢「千面避役」即將在「超極巨化千面避役極巨對戰日」出動！ - Pokémon GO",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTE9BUEk1NTFhanhPRnhhQnJjcTlhSjJjVnV6S3Z0N0lGbnFCZHRrQklKV1hXZzF3TF9EeVZjS2s2SzJPX3Byd2R0dkhZZjUtT3JHcE1CZEljRWhLb1J2bWsxWHJGOF9xVkRlbklfSTZfNkFGYndrd3J4M0hheVE?oc=5",
+      "title": "「《Pokémon Champions》聯名活動」即將登場！ - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0NJeHY0TFJsVEhQTnVlclFfLWgxVEZoRWxUTEF0dEYtdHJqQmk2T0NaYlFwekZTYUtsX0JPOE5zRXJ0OXZmVk81NFFHTFQzM05mNk5LVG1HbGQ5QWFvQkJIN1cwMzB1QUFIdFkyN0ZDZkFvQXJ3UllocWR4NzJvWQ?oc=5",
       "date": "2026-11-25T08:00:00+00:00",
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
       "excerpt": ""
     },
     {
-      "title": "「《Pokémon Champions》聯名活動」即將登場！ - Pokémon GO",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0NJeHY0TFJsVEhQTnVlclFfLWgxVEZoRWxUTEF0dEYtdHJqQmk2T0NaYlFwekZTYUtsX0JPOE5zRXJ0OXZmVk81NFFHTFQzM05mNk5LVG1HbGQ5QWFvQkJIN1cwMzB1QUFIdFkyN0ZDZkFvQXJ3UllocWR4NzJvWQ?oc=5",
+      "title": "特工寶可夢「千面避役」即將在「超極巨化千面避役極巨對戰日」出動！ - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTE9BUEk1NTFhanhPRnhhQnJjcTlhSjJjVnV6S3Z0N0lGbnFCZHRrQklKV1hXZzF3TF9EeVZjS2s2SzJPX3Byd2R0dkhZZjUtT3JHcE1CZEljRWhLb1J2bWsxWHJGOF9xVkRlbklfSTZfNkFGYndrd3J4M0hheVE?oc=5",
       "date": "2026-11-25T08:00:00+00:00",
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
@@ -3222,22 +3222,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-27T22:49+08:00",
+    "events": "已同步 2026-12-27T22:49+08:00；本次更新失敗，保留既有資料",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-27T22:49+08:00",
-    "constructors": "已同步 2026-12-27T22:49+08:00",
+    "drivers": "已同步 2026-12-27T23:47+08:00",
+    "constructors": "已同步 2026-12-27T23:47+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-27T22:49+08:00",
-    "news2": "已同步 2026-12-27T22:49+08:00",
+    "news1": "已同步 2026-12-27T23:47+08:00",
+    "news2": "已同步 2026-12-27T23:47+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/268 則已快取；每日使用 694/4000 字元",
-    "raidBosses24": "已同步 2026-12-27T22:49+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T22:49+08:00",
-    "fieldResearch25": "已同步 2026-12-27T22:49+08:00"
+    "translation": "本次新增 2 則；268/268 則已快取；每日使用 891/4000 字元",
+    "raidBosses24": "已同步 2026-12-27T23:47+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T23:47+08:00",
+    "fieldResearch25": "已同步 2026-12-27T23:47+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-27T22:49+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-27T23:47+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4771,11 +4771,13 @@
     "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner.": "根據岡特·施泰納 (Guenther Steiner) 的說法，期待 2030 年重現 21 世紀初那種刺耳尖嘯聲的一級方程式賽車迷應該要降低對懷舊的期待。",
     "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.": "在技術規則大刀闊斧的變革之前，無論是在底盤還是動力單元方面，F1 賽車場上都有兩大擔憂。",
     "This is how close Max Verstappen really came to retiring from F1 in 2026": "這就是麥斯·維斯塔潘 (Max Verstappen) 在 2026 年差點從 F1 退役的真實情況。",
-    "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.": "當麥斯·維斯塔潘 (Max Verstappen) 在贊德福特 (Zandvoort) 公布延長合約時，他立刻透露自己曾一度考慮離開一級方程式賽車，而非轉隊。"
+    "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.": "當麥斯·維斯塔潘 (Max Verstappen) 在贊德福特 (Zandvoort) 公布延長合約時，他立刻透露自己曾一度考慮離開一級方程式賽車，而非轉隊。",
+    "F1 2026 recap: Audi’s solid if unspectacular debut season": "2026 年 F1 回顧：奧迪 (Audi) 的首個賽季表現穩定，但並不特別出色",
+    "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.": "奧迪 (Audi) 備受期待的一級方程式賽車 (Formula 1) 首秀表現可圈可點，但並不特別亮眼，因為本賽季的主題從新時代變成了過渡年。"
   },
   "translationUsage": {
     "day": "2026-12-27",
-    "chars": 694
+    "chars": 891
   },
   "raidBosses24": [
     {
