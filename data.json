@@ -2661,6 +2661,14 @@
   ],
   "news": [
     {
+      "title": "This is how close Max Verstappen really came to retiring from F1 in 2026",
+      "link": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-27T11:30:14+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams."
+    },
+    {
       "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
       "link": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-27T10:00:02+00:00",
@@ -2931,14 +2939,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "\"I would say it's pretty clear."
-    },
-    {
-      "title": "Official 2027 F1 entry list: What's new?",
-      "link": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-23T11:42:12+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Just ahead of the Christmas holidays, motorsport's governing body, the FIA, has published the official entry list for the 2027 Formula 1 season."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3222,22 +3222,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-27T19:23+08:00",
+    "events": "已同步 2026-12-27T20:16+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-27T19:23+08:00",
-    "constructors": "已同步 2026-12-27T19:23+08:00",
+    "drivers": "已同步 2026-12-27T20:16+08:00",
+    "constructors": "已同步 2026-12-27T20:16+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-27T19:23+08:00",
-    "news2": "已同步 2026-12-27T19:23+08:00",
+    "news1": "已同步 2026-12-27T20:16+08:00",
+    "news2": "已同步 2026-12-27T20:16+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/268 則已快取；每日使用 452/4000 字元",
-    "raidBosses24": "已同步 2026-12-27T19:23+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T19:23+08:00",
-    "fieldResearch25": "已同步 2026-12-27T19:23+08:00"
+    "translation": "本次新增 2 則；268/268 則已快取；每日使用 694/4000 字元",
+    "raidBosses24": "已同步 2026-12-27T20:16+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-27T20:16+08:00",
+    "fieldResearch25": "已同步 2026-12-27T20:16+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-27T19:23+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-27T20:16+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4769,11 +4769,13 @@
     "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound": "貢特·施泰納 (Guenther Steiner) 敦促 F1 車迷對 2030 年 V8 引擎的聲音抱持合理的期望",
     "The one aspect of F1's rule change that hasn't been as bad as feared": "F1 規則變更中沒有像大家擔心的那麼糟糕的一個方面",
     "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner.": "根據岡特·施泰納 (Guenther Steiner) 的說法，期待 2030 年重現 21 世紀初那種刺耳尖嘯聲的一級方程式賽車迷應該要降低對懷舊的期待。",
-    "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.": "在技術規則大刀闊斧的變革之前，無論是在底盤還是動力單元方面，F1 賽車場上都有兩大擔憂。"
+    "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.": "在技術規則大刀闊斧的變革之前，無論是在底盤還是動力單元方面，F1 賽車場上都有兩大擔憂。",
+    "This is how close Max Verstappen really came to retiring from F1 in 2026": "這就是麥斯·維斯塔潘 (Max Verstappen) 在 2026 年差點從 F1 退役的真實情況。",
+    "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.": "當麥斯·維斯塔潘 (Max Verstappen) 在贊德福特 (Zandvoort) 公布延長合約時，他立刻透露自己曾一度考慮離開一級方程式賽車，而非轉隊。"
   },
   "translationUsage": {
     "day": "2026-12-27",
-    "chars": 452
+    "chars": 694
   },
   "raidBosses24": [
     {
