@@ -2632,6 +2632,14 @@
   ],
   "news": [
     {
+      "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+      "link": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-27T23:47:31+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion."
+    },
+    {
       "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
       "link": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-27T15:00:04+00:00",
@@ -2902,14 +2910,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Should Nico Hulkenberg step away after 2027, Guenther Steiner already has Audi’s ideal replacement picked out: Oscar Piastri."
-    },
-    {
-      "title": "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion",
-      "link": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-23T13:00:02+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Jody Scheckter has zero patience for trackside intimidation."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3193,22 +3193,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-28T07:45+08:00",
+    "events": "已同步 2026-12-28T08:20+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-28T07:45+08:00",
-    "constructors": "已同步 2026-12-28T07:45+08:00",
+    "drivers": "已同步 2026-12-28T08:20+08:00",
+    "constructors": "已同步 2026-12-28T08:20+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-28T07:45+08:00",
-    "news2": "已同步 2026-12-28T07:45+08:00",
+    "news1": "已同步 2026-12-28T08:20+08:00",
+    "news2": "已同步 2026-12-28T08:20+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；267/267 則已快取；每日使用 891/4000 字元",
-    "raidBosses24": "已同步 2026-12-28T07:45+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-28T07:45+08:00",
-    "fieldResearch25": "已同步 2026-12-28T07:45+08:00"
+    "translation": "本次新增 2 則；267/267 則已快取；每日使用 201/4000 字元",
+    "raidBosses24": "已同步 2026-12-28T08:20+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-28T08:20+08:00",
+    "fieldResearch25": "已同步 2026-12-28T08:20+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-28T07:45+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-28T08:20+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4744,11 +4744,13 @@
     "This is how close Max Verstappen really came to retiring from F1 in 2026": "這就是麥斯·維斯塔潘 (Max Verstappen) 在 2026 年差點從 F1 退役的真實情況。",
     "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.": "當麥斯·維斯塔潘 (Max Verstappen) 在贊德福特 (Zandvoort) 公布延長合約時，他立刻透露自己曾一度考慮離開一級方程式賽車，而非轉隊。",
     "F1 2026 recap: Audi’s solid if unspectacular debut season": "2026 年 F1 回顧：奧迪 (Audi) 的首個賽季表現穩定，但並不特別出色",
-    "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.": "奧迪 (Audi) 備受期待的一級方程式賽車 (Formula 1) 首秀表現可圈可點，但並不特別亮眼，因為本賽季的主題從新時代變成了過渡年。"
+    "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.": "奧迪 (Audi) 備受期待的一級方程式賽車 (Formula 1) 首秀表現可圈可點，但並不特別亮眼，因為本賽季的主題從新時代變成了過渡年。",
+    "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids": "喬迪·謝克特 (Jody Scheckter) 對路易斯·漢米爾頓 (Lewis Hamilton) 對賽車的熱愛提出質疑，並解釋了他為何不參加 F1 排位賽的原因。",
+    "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion.": "問問路易斯·漢米爾頓 (Lewis Hamilton)，為什麼經過 20 個賽季後，他仍舊穿上賽車服，他會直接指出是因為熱情。"
   },
   "translationUsage": {
-    "day": "2026-12-27",
-    "chars": 891
+    "day": "2026-12-28",
+    "chars": 201
   },
   "raidBosses24": [
     {
