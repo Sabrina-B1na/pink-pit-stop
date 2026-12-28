@@ -2632,6 +2632,14 @@
   ],
   "news": [
     {
+      "title": "The three factors behind Red Bull's slow start to F1 2026",
+      "link": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-28T09:12:14+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in…"
+    },
+    {
       "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
       "link": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-27T23:47:31+00:00",
@@ -2904,17 +2912,17 @@
       "excerpt": "Over a decade and 75 grand prix victories together, Max Verstappen and Gianpiero Lambiase made instant pitwall shorthand look routine."
     },
     {
-      "title": "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner",
-      "link": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-23T15:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Should Nico Hulkenberg step away after 2027, Guenther Steiner already has Audi’s ideal replacement picked out: Oscar Piastri."
-    },
-    {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybURWZ1hYU2JVdnFrRWJ1WUZiVHlyVmp1LURfN0hpZUFDMDRzb3dWRU10anV6UjhISEhBX3VpQlN5Z2FoeFRhS1BmQTdEQnIyaFlrVzI2LVRjTHZlVzZmOGJ6Y2kwQ2dnUlFNajZDUQ?oc=5",
       "date": "2026-12-19T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO",
+      "excerpt": ""
+    },
+    {
+      "title": "「巨大足跡」活動期間，循著條條大路前往挑戰再次襲來的「無極汰那」吧！ - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWhrRWticVNtUENMYjhwTVZxdmcyU05BWnp1RmdWdzhRU1ZLRlpmWjVjUkYzMTI2TFNWZExNTjR0MmhNOXFHNjd6Q2pELWhmb1plb01ra1Zsc2lWbTdIcWlNbThYT0hFX0RaNkQtRkM2VzFITFBlcldaUWNwakVTalc2d2o?oc=5",
+      "date": "2026-12-17T08:14:49+00:00",
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
       "excerpt": ""
@@ -3011,14 +3019,6 @@
       "title": "在月光下翩翩起舞！「皮可西極致超級團體戰日」即將登場！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wem4xZ0JWeHRZaXl3UmhncGpIOHJaeDA3LVN3d1VMRkVLOVhVVHpOdnlzNGRnOEUxanBrdEU5UXgtOThkeEw3bnBKc0RxOEVsUFgxM1FIVkFfSTUybmRsczM5Q2J5Z3ZSbEJiYVhDekQxSzNzY1pj?oc=5",
       "date": "2026-11-05T08:00:00+00:00",
-      "source": "Google News · Pokémon GO 官方網站索引",
-      "kind": "Pokémon GO",
-      "excerpt": ""
-    },
-    {
-      "title": "「出遊捕捉器」進化！ - Pokémon GO",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6aUxPZHdCRkoxSGdLa25CTWxjSU5FMFlFSl9ZeDNZZDhRNldndTU0ejAxLUFocFFFc09FdzlZTDFLU2RIeEE2UXNpWS1BdEpwcWNtMER0S05RTFZ6aUtQX2dKQXZ5ak5oUFJ6NzRuNzZ3VHVo?oc=5",
-      "date": "2026-11-02T08:00:00+00:00",
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
       "excerpt": ""
@@ -3193,22 +3193,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-28T16:10+08:00",
+    "events": "已同步 2026-12-28T17:19+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-28T16:10+08:00",
-    "constructors": "已同步 2026-12-28T16:10+08:00",
+    "drivers": "已同步 2026-12-28T17:19+08:00",
+    "constructors": "已同步 2026-12-28T17:19+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-28T16:10+08:00",
-    "news2": "已同步 2026-12-28T16:10+08:00",
+    "news1": "已同步 2026-12-28T17:19+08:00",
+    "news2": "已同步 2026-12-28T17:19+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；267/267 則已快取；每日使用 201/4000 字元",
-    "raidBosses24": "已同步 2026-12-28T16:10+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-28T16:10+08:00",
-    "fieldResearch25": "已同步 2026-12-28T16:10+08:00"
+    "translation": "本次新增 2 則；267/267 則已快取；每日使用 421/4000 字元",
+    "raidBosses24": "已同步 2026-12-28T17:19+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-28T17:19+08:00",
+    "fieldResearch25": "已同步 2026-12-28T17:19+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-28T16:10+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-28T17:19+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4746,11 +4746,13 @@
     "F1 2026 recap: Audi’s solid if unspectacular debut season": "2026 年 F1 回顧：奧迪 (Audi) 的首個賽季表現穩定，但並不特別出色",
     "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year.": "奧迪 (Audi) 備受期待的一級方程式賽車 (Formula 1) 首秀表現可圈可點，但並不特別亮眼，因為本賽季的主題從新時代變成了過渡年。",
     "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids": "喬迪·謝克特 (Jody Scheckter) 對路易斯·漢米爾頓 (Lewis Hamilton) 對賽車的熱愛提出質疑，並解釋了他為何不參加 F1 排位賽的原因。",
-    "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion.": "問問路易斯·漢米爾頓 (Lewis Hamilton)，為什麼經過 20 個賽季後，他仍舊穿上賽車服，他會直接指出是因為熱情。"
+    "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion.": "問問路易斯·漢米爾頓 (Lewis Hamilton)，為什麼經過 20 個賽季後，他仍舊穿上賽車服，他會直接指出是因為熱情。",
+    "The three factors behind Red Bull's slow start to F1 2026": "導致 Red Bull 在 2026 年 F1 賽季起步緩慢的三大因素",
+    "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in…": "麥斯·維斯塔潘 (Max Verstappen) 將以博彩公司最看好的車手身分進入 2027 年的 F1 賽季，以期奪得他的第五個世界冠軍頭銜。但這在……是一個非常不切實際的情況。"
   },
   "translationUsage": {
     "day": "2026-12-28",
-    "chars": 201
+    "chars": 421
   },
   "raidBosses24": [
     {
