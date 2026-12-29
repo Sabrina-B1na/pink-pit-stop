@@ -7,8 +7,8 @@
       "heading": "Event",
       "link": "https://leekduck.com/events/winter-holiday-2026/",
       "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
-      "start": "2026-12-22T10:00:00.000",
-      "end": "2026-12-28T20:00:00.000",
+      "start": null,
+      "end": null,
       "extraData": {
         "generic": {
           "hasSpawns": true,
@@ -23,8 +23,8 @@
       "heading": "Timed Research",
       "link": "https://leekduck.com/events/holiday-gift-timed-research/",
       "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
-      "start": "2026-12-25T00:00:00.000",
-      "end": "2026-12-28T20:00:00.000",
+      "start": null,
+      "end": null,
       "extraData": {
         "generic": {
           "hasSpawns": false,
@@ -39,8 +39,8 @@
       "heading": "Max Mondays",
       "link": "https://leekduck.com/events/max-mondays-2026-12-28/",
       "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "start": "2026-12-28T06:00:00.000",
-      "end": "2026-12-28T21:00:00.000",
+      "start": null,
+      "end": null,
       "extraData": {
         "generic": {
           "hasSpawns": false,
@@ -601,23 +601,7 @@
       "end": "2027-01-05T22:00:00.000",
       "extraData": {
         "raidbattles": {
-          "bosses": [
-            {
-              "name": "Tornadus (Therian)",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
-              "canBeShiny": true
-            },
-            {
-              "name": "Thundurus (Therian)",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
-              "canBeShiny": true
-            },
-            {
-              "name": "Landorus (Therian)",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
-              "canBeShiny": true
-            }
-          ],
+          "bosses": [],
           "shinies": [
             {
               "name": "Tornadus (Therian)",
@@ -1375,23 +1359,7 @@
       "end": "2027-01-26T22:00:00.000",
       "extraData": {
         "raidbattles": {
-          "bosses": [
-            {
-              "name": "Raikou",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
-              "canBeShiny": true
-            },
-            {
-              "name": "Entei",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
-              "canBeShiny": true
-            },
-            {
-              "name": "Suicune",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
-              "canBeShiny": true
-            }
-          ],
+          "bosses": [],
           "shinies": [
             {
               "name": "Raikou",
@@ -1594,13 +1562,7 @@
       "end": "2027-02-02T22:00:00.000",
       "extraData": {
         "raidbattles": {
-          "bosses": [
-            {
-              "name": "Reshiram",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
-              "canBeShiny": true
-            }
-          ],
+          "bosses": [],
           "shinies": [
             {
               "name": "Reshiram",
@@ -2616,6 +2578,14 @@
   ],
   "news": [
     {
+      "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
+      "link": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-29T17:31:43+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive."
+    },
+    {
       "title": "\"Then I'm like the Pogacar of F1\" – Max Verstappen jokes about yo-yo racing in 2026",
       "link": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-29T15:32:41+00:00",
@@ -2886,14 +2856,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Former Formula 1 driver and Sky Sports pundit Martin Brundle believes Lewis Hamilton’s problem at Ferrari is that he arrived without a team of his own."
-    },
-    {
-      "title": "Oscar Piastri: First time in my career I had to adapt so much",
-      "link": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-25T15:30:05+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3177,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-30T01:29+08:00",
+    "events": "已同步 2026-12-30T02:24+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-30T01:29+08:00",
-    "constructors": "已同步 2026-12-30T01:29+08:00",
+    "drivers": "已同步 2026-12-30T02:24+08:00",
+    "constructors": "已同步 2026-12-30T02:24+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-30T01:29+08:00",
-    "news2": "已同步 2026-12-30T01:29+08:00",
+    "news1": "已同步 2026-12-30T02:24+08:00",
+    "news2": "已同步 2026-12-30T02:24+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/268 則已快取；每日使用 1932/4000 字元",
-    "raidBosses24": "已同步 2026-12-30T01:29+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T01:29+08:00",
-    "fieldResearch25": "已同步 2026-12-30T01:29+08:00"
+    "translation": "本次新增 2 則；261/261 則已快取；每日使用 2176/4000 字元",
+    "raidBosses24": "已同步 2026-12-30T02:24+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T02:24+08:00",
+    "fieldResearch25": "已同步 2026-12-30T02:24+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-30T01:29+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-30T02:24+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4778,229 +4740,15 @@
     "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries": "國際汽車聯合會 (FIA) 主席班·蘇拉耶姆 (Ben Sulayem) 呼籲對一級方程式賽車 (F1) 車手的薪資設限。",
     "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him…": "國際汽車聯盟 (FIA) 主席穆罕默德·賓·蘇拉耶姆 (Mohammed Ben Sulayem) 建議，一級方程式賽車 (F1) 應考慮對車手的薪資設上限，並開玩笑說，這個想法會讓他……",
     "\"Then I'm like the Pogacar of F1\" – Max Verstappen jokes about yo-yo racing in 2026": "「那我就像 F1 的波加查 (Pogacar)」– 馬克斯·維斯塔潘 (Max Verstappen) 開玩笑說 2026 年的比賽會像溜溜球一樣起伏不定",
-    "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the…": "儘管麥斯·維斯塔潘 (Max Verstappen) 顯然不是現行一級方程式賽車 (F1) 規則的擁護者，但這位荷蘭車手在拉斯維加斯與阿布達比的比賽中都證明了他已掌握了……"
+    "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the…": "儘管麥斯·維斯塔潘 (Max Verstappen) 顯然不是現行一級方程式賽車 (F1) 規則的擁護者，但這位荷蘭車手在拉斯維加斯與阿布達比的比賽中都證明了他已掌握了……",
+    "Simone Resta on the choices, doubts and strategies behind Mercedes' title win": "西蒙尼·雷斯塔 (Simone Resta) 談論梅賽德斯奪冠背後的選擇、疑慮與策略",
+    "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive.": "賓士在 2026 年世界錦標賽中取得成功的關鍵之一，在於其能夠在賽季開始時就擁有一輛競爭力極強的賽車。"
   },
   "translationUsage": {
     "day": "2026-12-29",
-    "chars": 1932
+    "chars": 2176
   },
   "raidBosses24": [
-    {
-      "name": "Dedenne wearing Holiday Attire",
-      "tier": "1-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "electric",
-          "image": "https://leekduck.com/assets/img/types/electric.png"
-        },
-        {
-          "name": "fairy",
-          "image": "https://leekduck.com/assets/img/types/fairy.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 991,
-          "max": 1051
-        },
-        "boosted": {
-          "min": 1239,
-          "max": 1315
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "rainy",
-          "image": "https://leekduck.com/assets/img/weather/rainy.png"
-        },
-        {
-          "name": "cloudy",
-          "image": "https://leekduck.com/assets/img/weather/cloudy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.cWINTER_2024.icon.png"
-    },
-    {
-      "name": "Wooloo wearing Holiday Attire",
-      "tier": "1-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "normal",
-          "image": "https://leekduck.com/assets/img/types/normal.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 366,
-          "max": 403
-        },
-        "boosted": {
-          "min": 457,
-          "max": 504
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "partly cloudy",
-          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm831.cHOLIDAY_2024.icon.png"
-    },
-    {
-      "name": "Rolycoly",
-      "tier": "1-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "rock",
-          "image": "https://leekduck.com/assets/img/types/rock.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 315,
-          "max": 349
-        },
-        "boosted": {
-          "min": 393,
-          "max": 437
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "partly cloudy",
-          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.icon.png"
-    },
-    {
-      "name": "Sudowoodo wearing winter attire",
-      "tier": "3-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "rock",
-          "image": "https://leekduck.com/assets/img/types/rock.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 1162,
-          "max": 1227
-        },
-        "boosted": {
-          "min": 1452,
-          "max": 1534
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "partly cloudy",
-          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm185.fWINTER_2025.icon.png"
-    },
-    {
-      "name": "Tangrowth wearing holiday attire",
-      "tier": "3-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "grass",
-          "image": "https://leekduck.com/assets/img/types/grass.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 1653,
-          "max": 1731
-        },
-        "boosted": {
-          "min": 2067,
-          "max": 2164
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "sunny",
-          "image": "https://leekduck.com/assets/img/weather/sunny.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm465.fWINTER_2026_01.icon.png"
-    },
-    {
-      "name": "Charjabug wearing winter attire",
-      "tier": "3-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "bug",
-          "image": "https://leekduck.com/assets/img/types/bug.png"
-        },
-        {
-          "name": "electric",
-          "image": "https://leekduck.com/assets/img/types/electric.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 912,
-          "max": 970
-        },
-        "boosted": {
-          "min": 1140,
-          "max": 1212
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "rainy",
-          "image": "https://leekduck.com/assets/img/weather/rainy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm737.fWINTER_2025.icon.png"
-    },
-    {
-      "name": "Clodsire wearing holiday attire",
-      "tier": "3-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "poison",
-          "image": "https://leekduck.com/assets/img/types/poison.png"
-        },
-        {
-          "name": "ground",
-          "image": "https://leekduck.com/assets/img/types/ground.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 1051,
-          "max": 1115
-        },
-        "boosted": {
-          "min": 1313,
-          "max": 1394
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "cloudy",
-          "image": "https://leekduck.com/assets/img/weather/cloudy.png"
-        },
-        {
-          "name": "sunny",
-          "image": "https://leekduck.com/assets/img/weather/sunny.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm980.fWINTER_2026_01.icon.png"
-    },
     {
       "name": "Lugia",
       "tier": "5-Star Raids",
