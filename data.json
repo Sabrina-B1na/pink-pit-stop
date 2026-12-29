@@ -2616,6 +2616,14 @@
   ],
   "news": [
     {
+      "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
+      "link": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-29T14:11:46+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him…"
+    },
+    {
       "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
       "link": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-29T13:35:03+00:00",
@@ -2886,14 +2894,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up."
-    },
-    {
-      "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
-      "link": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-25T12:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3177,22 +3177,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-29T21:45+08:00",
+    "events": "已同步 2026-12-29T22:30+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-29T21:45+08:00",
-    "constructors": "已同步 2026-12-29T21:45+08:00",
+    "drivers": "已同步 2026-12-29T22:30+08:00",
+    "constructors": "已同步 2026-12-29T22:30+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-29T21:45+08:00",
-    "news2": "已同步 2026-12-29T21:45+08:00",
+    "news1": "已同步 2026-12-29T22:30+08:00",
+    "news2": "已同步 2026-12-29T22:30+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 4 則；268/268 則已快取；每日使用 1445/4000 字元",
-    "raidBosses24": "已同步 2026-12-29T21:45+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-29T21:45+08:00",
-    "fieldResearch25": "已同步 2026-12-29T21:45+08:00"
+    "translation": "本次新增 2 則；268/268 則已快取；每日使用 1684/4000 字元",
+    "raidBosses24": "已同步 2026-12-29T22:30+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-29T22:30+08:00",
+    "fieldResearch25": "已同步 2026-12-29T22:30+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-29T21:45+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-29T22:30+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4774,11 +4774,13 @@
     "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi": "路易斯·漢米爾頓 (Lewis Hamilton) 開著法拉利 Amalfi 在紐約買咖啡",
     "Sepang denies talks over hosting F1’s 2027 season opener": "雪邦否認就主辦 2027 年 F1 賽季開幕賽進行談判",
     "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque.": "路易斯·漢米爾頓 (Lewis Hamilton) 離開了法拉利的維修站，來到紐約街頭，與法拉利 Amalfi 一起成為義大利品牌發布的一系列新照片的主角。",
-    "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain.": "雪邦國際賽道 (Sepang International Circuit) 否認正在洽談主辦 2027 年一級方程式賽季的開幕賽，或從巴林接手季前測試。"
+    "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain.": "雪邦國際賽道 (Sepang International Circuit) 否認正在洽談主辦 2027 年一級方程式賽季的開幕賽，或從巴林接手季前測試。",
+    "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries": "國際汽車聯合會 (FIA) 主席班·蘇拉耶姆 (Ben Sulayem) 呼籲對一級方程式賽車 (F1) 車手的薪資設限。",
+    "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him…": "國際汽車聯盟 (FIA) 主席穆罕默德·賓·蘇拉耶姆 (Mohammed Ben Sulayem) 建議，一級方程式賽車 (F1) 應考慮對車手的薪資設上限，並開玩笑說，這個想法會讓他……"
   },
   "translationUsage": {
     "day": "2026-12-29",
-    "chars": 1445
+    "chars": 1684
   },
   "raidBosses24": [
     {
