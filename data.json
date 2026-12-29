@@ -2616,6 +2616,14 @@
   ],
   "news": [
     {
+      "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-29T09:04:15+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "\"It's 'ni'."
+    },
+    {
       "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
       "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-28T20:25:41+00:00",
@@ -2664,20 +2672,20 @@
       "excerpt": "Former Formula 1 driver Bruno Senna has spoken about the possibility of a future female F1 champion."
     },
     {
-      "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
-      "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-28T15:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari…"
-    },
-    {
       "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
       "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-28T15:00:03+00:00",
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in…"
+    },
+    {
+      "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
+      "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-28T15:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari…"
     },
     {
       "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
@@ -2886,14 +2894,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "It took Karun Chandhok just three days to tear up his own 2026 driver rankings."
-    },
-    {
-      "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
-      "link": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-24T14:00:02+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3177,22 +3177,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-29T16:38+08:00",
+    "events": "已同步 2026-12-29T17:36+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-29T16:38+08:00",
-    "constructors": "已同步 2026-12-29T16:38+08:00",
+    "drivers": "已同步 2026-12-29T17:36+08:00",
+    "constructors": "已同步 2026-12-29T17:36+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-29T16:38+08:00",
-    "news2": "已同步 2026-12-29T16:38+08:00",
+    "news1": "已同步 2026-12-29T17:36+08:00",
+    "news2": "已同步 2026-12-29T17:36+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/268 則已快取；每日使用 37/4000 字元",
-    "raidBosses24": "已同步 2026-12-29T16:38+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-29T16:38+08:00",
-    "fieldResearch25": "已同步 2026-12-29T16:38+08:00"
+    "translation": "本次新增 2 則；268/268 則已快取；每日使用 142/4000 字元",
+    "raidBosses24": "已同步 2026-12-29T17:36+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-29T17:36+08:00",
+    "fieldResearch25": "已同步 2026-12-29T17:36+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-29T16:38+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-29T17:36+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4760,11 +4760,13 @@
     "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies": "繼 Max Verstappen 和 Laurent Mekies 之後，Red Bull 又簽下了兩位 F1 的重要人物。",
     "Red Bull has prioritised stability in 2026.": "紅牛車隊在 2026 年將穩定性列為首要任務。",
     "New Year's 2027 Tasks": "2027 年新年任務",
-    "Catch 27 Pokémon": "捕捉 27 隻寶可夢"
+    "Catch 27 Pokémon": "捕捉 27 隻寶可夢",
+    "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel": "2026 年 F1 回顧：Alpine 克服爭議與動盪，在隧道盡頭找到光明",
+    "\"It's 'ni'.": "「是『ni』。」"
   },
   "translationUsage": {
     "day": "2026-12-29",
-    "chars": 37
+    "chars": 142
   },
   "raidBosses24": [
     {
