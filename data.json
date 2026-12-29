@@ -2616,6 +2616,14 @@
   ],
   "news": [
     {
+      "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
+      "link": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-29T11:16:50+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief…"
+    },
+    {
       "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
       "link": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-29T09:04:15+00:00",
@@ -2886,14 +2894,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season."
-    },
-    {
-      "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first",
-      "link": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-24T16:00:02+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "It took Karun Chandhok just three days to tear up his own 2026 driver rankings."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3177,22 +3177,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-29T18:33+08:00",
+    "events": "已同步 2026-12-29T19:31+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-29T18:33+08:00",
-    "constructors": "已同步 2026-12-29T18:33+08:00",
+    "drivers": "已同步 2026-12-29T19:31+08:00",
+    "constructors": "已同步 2026-12-29T19:31+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-29T18:33+08:00",
-    "news2": "已同步 2026-12-29T18:33+08:00",
+    "news1": "已同步 2026-12-29T19:31+08:00",
+    "news2": "已同步 2026-12-29T19:31+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；268/268 則已快取；每日使用 142/4000 字元",
-    "raidBosses24": "已同步 2026-12-29T18:33+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-29T18:33+08:00",
-    "fieldResearch25": "已同步 2026-12-29T18:33+08:00"
+    "translation": "本次新增 2 則；268/268 則已快取；每日使用 391/4000 字元",
+    "raidBosses24": "已同步 2026-12-29T19:31+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-29T19:31+08:00",
+    "fieldResearch25": "已同步 2026-12-29T19:31+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-29T18:33+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-29T19:31+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4762,11 +4762,13 @@
     "New Year's 2027 Tasks": "2027 年新年任務",
     "Catch 27 Pokémon": "捕捉 27 隻寶可夢",
     "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel": "2026 年 F1 回顧：Alpine 克服爭議與動盪，在隧道盡頭找到光明",
-    "\"It's 'ni'.": "「是『ni』。」"
+    "\"It's 'ni'.": "「是『ni』。」",
+    "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report": "據報導，儘管執行長反對，法拉利仍考慮讓克里斯蒂安·霍納 (Christian Horner) 擔任車隊主管一職。",
+    "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief…": "法拉利已就空缺的車隊負責人職位與前紅牛車隊執行長兼車隊負責人克里斯蒂安·霍納 (Christian Horner) 接洽，但這位英國人面臨著首席……的反對。"
   },
   "translationUsage": {
     "day": "2026-12-29",
-    "chars": 142
+    "chars": 391
   },
   "raidBosses24": [
     {
