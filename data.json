@@ -2578,6 +2578,14 @@
   ],
   "news": [
     {
+      "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
+      "link": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-30T18:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the…"
+    },
+    {
       "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
       "link": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-30T17:00:05+00:00",
@@ -2848,14 +2856,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams."
-    },
-    {
-      "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
-      "link": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-27T10:00:02+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3139,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-31T01:55+08:00",
+    "events": "已同步 2026-12-31T03:08+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-31T01:55+08:00",
-    "constructors": "已同步 2026-12-31T01:55+08:00",
+    "drivers": "已同步 2026-12-31T03:08+08:00",
+    "constructors": "已同步 2026-12-31T03:08+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-31T01:55+08:00",
-    "news2": "已同步 2026-12-31T01:55+08:00",
+    "news1": "已同步 2026-12-31T03:08+08:00",
+    "news2": "已同步 2026-12-31T03:08+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；264/264 則已快取；每日使用 1724/4000 字元",
-    "raidBosses24": "已同步 2026-12-31T01:55+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-31T01:55+08:00",
-    "fieldResearch25": "已同步 2026-12-31T01:55+08:00"
+    "translation": "本次新增 2 則；264/264 則已快取；每日使用 1963/4000 字元",
+    "raidBosses24": "已同步 2026-12-31T03:08+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-31T03:08+08:00",
+    "fieldResearch25": "已同步 2026-12-31T03:08+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-31T01:55+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-31T03:08+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4765,11 +4765,13 @@
     "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly…": "儘管對許多人來說，2026 年的 F1 賽季就像坐雲霄飛車一樣，尤其因為圍繞新規則的爭論，這無疑……",
     "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team.": "在車隊經歷了許多變革之後，劉易斯·漢米爾頓 (Lewis Hamilton) 寄出的 Fortnum & Mason 禮盒已連續第二年聖誕節送達法拉利車隊員工手中。",
     "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season": "2026 年 F1 回顧：RB 車隊在締造隊史最佳成績後，領先中游車隊",
-    "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time.": "自成立以來，Racing Bulls 曾四次獲得第六名的成績，這次更進一步，首次領先 F1 中游車隊。"
+    "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time.": "自成立以來，Racing Bulls 曾四次獲得第六名的成績，這次更進一步，首次領先 F1 中游車隊。",
+    "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna": "艾爾頓·塞納 (Ayrton Senna) 的摩納哥排位賽「流暢」圈速由其姪子布魯諾·塞納 (Bruno Senna) 解釋",
+    "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the…": "前一級方程式賽車手布魯諾·塞納 (Bruno Senna) 敞開心扉，談論了他叔叔、三屆冠軍得主兼一級方程式傳奇人物艾爾頓·塞納 (Ayrton Senna) 的心態，正是這種心態讓他創造出……"
   },
   "translationUsage": {
     "day": "2026-12-30",
-    "chars": 1724
+    "chars": 1963
   },
   "raidBosses24": [
     {
