@@ -3139,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-30T15:53+08:00",
+    "events": "已同步 2026-12-30T17:03+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-30T15:53+08:00",
-    "constructors": "已同步 2026-12-30T15:53+08:00",
+    "drivers": "已同步 2026-12-30T17:03+08:00",
+    "constructors": "已同步 2026-12-30T17:03+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-30T15:53+08:00",
-    "news2": "已同步 2026-12-30T15:53+08:00",
+    "news1": "已同步 2026-12-30T17:03+08:00",
+    "news2": "已同步 2026-12-30T17:03+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；264/264 則已快取；每日使用 0/4000 字元",
-    "raidBosses24": "已同步 2026-12-30T15:53+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T15:53+08:00",
-    "fieldResearch25": "已同步 2026-12-30T15:53+08:00"
+    "translation": "本次新增 0 則；261/261 則已快取；每日使用 0/4000 字元",
+    "raidBosses24": "已同步 2026-12-30T17:03+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T17:03+08:00",
+    "fieldResearch25": "已同步 2026-12-30T17:03+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-30T15:53+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-30T17:03+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5997,116 +5997,6 @@
             "shiny_available": false,
             "cp_range": null,
             "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png"
-          }
-        ]
-      }
-    ],
-    "Winter Holiday 2026 Tasks": [
-      {
-        "task": "Catch 10 Ice-type Pokémon",
-        "rewards": [
-          {
-            "type": "encounter",
-            "name": "Swinub",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm220.icon.png"
-          },
-          {
-            "type": "encounter",
-            "name": "Galarian Darumaka",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm554.fGALARIAN.icon.png"
-          },
-          {
-            "type": "encounter",
-            "name": "Cubchoo",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm613.icon.png"
-          }
-        ]
-      },
-      {
-        "task": "Spin 10 PokéStops or Gyms",
-        "rewards": [
-          {
-            "type": "encounter",
-            "name": "Alolan Sandshrew",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm27.fALOLA.icon.png"
-          },
-          {
-            "type": "encounter",
-            "name": "Alolan Vulpix",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm37.fALOLA.icon.png"
-          },
-          {
-            "type": "encounter",
-            "name": "Cetoddle",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm974.icon.png"
-          }
-        ]
-      },
-      {
-        "task": "Send 5 Gifts to friends",
-        "rewards": [
-          {
-            "type": "encounter",
-            "name": "Delibird",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.icon.png"
-          },
-          {
-            "type": "encounter",
-            "name": "Delibird wearing a holiday ribbon",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.fWINTER_2020.icon.png"
-          }
-        ]
-      },
-      {
-        "task": "Power up Pokémon 15 times",
-        "rewards": [
-          {
-            "type": "resource",
-            "name": "Glalie Mega Energy",
-            "quantity": 25,
-            "asset_url": "https://cdn.leekduck.com/assets/img/mega_energy/Glalie Mega Energy.png"
-          }
-        ]
-      },
-      {
-        "task": "Win a raid",
-        "rewards": [
-          {
-            "type": "encounter",
-            "name": "Galarian Mr. Mime",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm122.fGALARIAN.icon.png"
-          },
-          {
-            "type": "encounter",
-            "name": "Lapras",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm131.icon.png"
-          },
-          {
-            "type": "encounter",
-            "name": "Sneasel",
-            "shiny_available": false,
-            "cp_range": null,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm215.icon.png"
           }
         ]
       }
