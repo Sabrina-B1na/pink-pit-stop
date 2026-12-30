@@ -2578,6 +2578,14 @@
   ],
   "news": [
     {
+      "title": "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026",
+      "link": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-30T09:09:04+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation."
+    },
+    {
       "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
       "link": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-29T23:18:22+00:00",
@@ -2714,20 +2722,20 @@
       "excerpt": "Former Formula 1 driver Bruno Senna has spoken about the possibility of a future female F1 champion."
     },
     {
-      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
-      "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-28T15:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in…"
-    },
-    {
       "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
       "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-28T15:00:03+00:00",
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari…"
+    },
+    {
+      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
+      "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-28T15:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in…"
     },
     {
       "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
@@ -2848,14 +2856,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Williams was an unfortunate case of ‘over promising but under delivering’ in the 2026 Formula 1 season, as the squad slumped to ninth in the championship with just 16…"
-    },
-    {
-      "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
-      "link": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-26T09:30:31+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3139,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-30T17:03+08:00",
+    "events": "已同步 2026-12-30T17:59+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-30T17:03+08:00",
-    "constructors": "已同步 2026-12-30T17:03+08:00",
+    "drivers": "已同步 2026-12-30T17:59+08:00",
+    "constructors": "已同步 2026-12-30T17:59+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-30T17:03+08:00",
-    "news2": "已同步 2026-12-30T17:03+08:00",
+    "news1": "已同步 2026-12-30T17:59+08:00",
+    "news2": "已同步 2026-12-30T17:59+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；261/261 則已快取；每日使用 0/4000 字元",
-    "raidBosses24": "已同步 2026-12-30T17:03+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T17:03+08:00",
-    "fieldResearch25": "已同步 2026-12-30T17:03+08:00"
+    "translation": "本次新增 2 則；261/261 則已快取；每日使用 230/4000 字元",
+    "raidBosses24": "已同步 2026-12-30T17:59+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T17:59+08:00",
+    "fieldResearch25": "已同步 2026-12-30T17:59+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-30T17:03+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-30T17:59+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4748,11 +4748,13 @@
     "Hoothoot wearing a New Year's outfit": "穿著新年服裝的呼呼特",
     "How Formula 1's drivers spent Christmas during the winter shutdown": "一級方程式賽車手在冬季休賽期間如何度過聖誕節",
     "\"The Pogacar of F1\" – Max Verstappen jokes about mastering yo-yo racing in 2026": "「F1 的波加查」– 馬克斯·維斯塔潘 (Max Verstappen) 開玩笑說，他將在 2026 年精通溜溜球賽車",
-    "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season…": "在國際汽車聯盟 (FIA) 規定的一級方程式車隊工廠 12 月 24 日至 1 月 1 日的強制冬季停工期結束後，於 1 月 2 日恢復工作，並在巴林季前賽之前……"
+    "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season…": "在國際汽車聯盟 (FIA) 規定的一級方程式車隊工廠 12 月 24 日至 1 月 1 日的強制冬季停工期結束後，於 1 月 2 日恢復工作，並在巴林季前賽之前……",
+    "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026": "紅牛車隊 (Red Bull) 解釋了 2026 年導致 Max Verstappen 發生神秘問題的原因",
+    "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation.": "除了與備受討論的一級方程式賽車 (Formula 1) 規則相關的難題之外，2026 年在紅牛車隊 (Red Bull) 一再出現的一個話題是：賽車性能衰退。"
   },
   "translationUsage": {
     "day": "2026-12-30",
-    "chars": 0
+    "chars": 230
   },
   "raidBosses24": [
     {
