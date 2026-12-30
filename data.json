@@ -55,8 +55,8 @@
       "heading": "GO Battle League",
       "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
       "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-      "start": "2026-12-22T21:00:00.000Z",
-      "end": "2026-12-29T21:00:00.000Z",
+      "start": null,
+      "end": null,
       "extraData": {
         "generic": {
           "hasSpawns": false,
@@ -3139,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-30T17:59+08:00",
+    "events": "已同步 2026-12-30T18:58+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-30T17:59+08:00",
-    "constructors": "已同步 2026-12-30T17:59+08:00",
+    "drivers": "已同步 2026-12-30T18:58+08:00",
+    "constructors": "已同步 2026-12-30T18:58+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-30T17:59+08:00",
-    "news2": "已同步 2026-12-30T17:59+08:00",
+    "news1": "已同步 2026-12-30T18:58+08:00",
+    "news2": "已同步 2026-12-30T18:58+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；261/261 則已快取；每日使用 230/4000 字元",
-    "raidBosses24": "已同步 2026-12-30T17:59+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T17:59+08:00",
-    "fieldResearch25": "已同步 2026-12-30T17:59+08:00"
+    "translation": "本次新增 0 則；261/264 則已快取；每日使用 243/4000 字元；服務暫不可用，未翻譯內容保留原文",
+    "raidBosses24": "已同步 2026-12-30T18:58+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T18:58+08:00",
+    "fieldResearch25": "已同步 2026-12-30T18:58+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-30T17:59+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-30T18:58+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4754,7 +4754,7 @@
   },
   "translationUsage": {
     "day": "2026-12-30",
-    "chars": 230
+    "chars": 243
   },
   "raidBosses24": [
     {
@@ -4856,6 +4856,98 @@
         }
       ],
       "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png"
+    },
+    {
+      "name": "Alolan Raichu",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "electric",
+          "image": "https://leekduck.com/assets/img/types/electric.png"
+        },
+        {
+          "name": "psychic",
+          "image": "https://leekduck.com/assets/img/types/psychic.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1238,
+          "max": 1306
+        },
+        "boosted": {
+          "min": 1548,
+          "max": 1633
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "rainy",
+          "image": "https://leekduck.com/assets/img/weather/rainy.png"
+        },
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.fALOLA.icon.png"
+    },
+    {
+      "name": "Primeape",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "fighting",
+          "image": "https://leekduck.com/assets/img/types/fighting.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1239,
+          "max": 1307
+        },
+        "boosted": {
+          "min": 1549,
+          "max": 1634
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "cloudy",
+          "image": "https://leekduck.com/assets/img/weather/cloudy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm57.icon.png"
+    },
+    {
+      "name": "Absol",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "dark",
+          "image": "https://leekduck.com/assets/img/types/dark.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1370,
+          "max": 1443
+        },
+        "boosted": {
+          "min": 1712,
+          "max": 1805
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "fog",
+          "image": "https://leekduck.com/assets/img/weather/foggy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm359.icon.png"
     },
     {
       "name": "Lugia",
