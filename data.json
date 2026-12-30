@@ -2578,6 +2578,14 @@
   ],
   "news": [
     {
+      "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-30T17:00:05+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time."
+    },
+    {
       "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
       "link": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-30T14:00:02+00:00",
@@ -2762,20 +2770,20 @@
       "excerpt": "Former Formula 1 driver Bruno Senna has spoken about the possibility of a future female F1 champion."
     },
     {
-      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
-      "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-28T15:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in…"
-    },
-    {
       "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
       "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-28T15:00:03+00:00",
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari…"
+    },
+    {
+      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
+      "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-28T15:00:03+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in…"
     },
     {
       "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
@@ -2848,14 +2856,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner."
-    },
-    {
-      "title": "The one aspect of F1's rule change that hasn't been as bad as feared",
-      "link": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-27T09:44:35+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3139,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-31T00:59+08:00",
+    "events": "已同步 2026-12-31T01:55+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-31T00:59+08:00",
-    "constructors": "已同步 2026-12-31T00:59+08:00",
+    "drivers": "已同步 2026-12-31T01:55+08:00",
+    "constructors": "已同步 2026-12-31T01:55+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-31T00:59+08:00",
-    "news2": "已同步 2026-12-31T00:59+08:00",
+    "news1": "已同步 2026-12-31T01:55+08:00",
+    "news2": "已同步 2026-12-31T01:55+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；264/264 則已快取；每日使用 1508/4000 字元",
-    "raidBosses24": "已同步 2026-12-31T00:59+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-31T00:59+08:00",
-    "fieldResearch25": "已同步 2026-12-31T00:59+08:00"
+    "translation": "本次新增 2 則；264/264 則已快取；每日使用 1724/4000 字元",
+    "raidBosses24": "已同步 2026-12-31T01:55+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-31T01:55+08:00",
+    "fieldResearch25": "已同步 2026-12-31T01:55+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-31T00:59+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-31T01:55+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4763,11 +4763,13 @@
     "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed": "路易斯·漢米爾頓 (Lewis Hamilton) 將於 2026 年送給法拉利 F1 工作人員的聖誕禮物曝光",
     "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli.": "馬克斯·維斯塔潘 (Max Verstappen) 在 2026 年錯失了第五座一級方程式冠軍，以落後新科冠軍基米·安東內利 (Kimi Antonelli) 101 分的成績結束賽季。",
     "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly…": "儘管對許多人來說，2026 年的 F1 賽季就像坐雲霄飛車一樣，尤其因為圍繞新規則的爭論，這無疑……",
-    "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team.": "在車隊經歷了許多變革之後，劉易斯·漢米爾頓 (Lewis Hamilton) 寄出的 Fortnum & Mason 禮盒已連續第二年聖誕節送達法拉利車隊員工手中。"
+    "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team.": "在車隊經歷了許多變革之後，劉易斯·漢米爾頓 (Lewis Hamilton) 寄出的 Fortnum & Mason 禮盒已連續第二年聖誕節送達法拉利車隊員工手中。",
+    "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season": "2026 年 F1 回顧：RB 車隊在締造隊史最佳成績後，領先中游車隊",
+    "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time.": "自成立以來，Racing Bulls 曾四次獲得第六名的成績，這次更進一步，首次領先 F1 中游車隊。"
   },
   "translationUsage": {
     "day": "2026-12-30",
-    "chars": 1508
+    "chars": 1724
   },
   "raidBosses24": [
     {
