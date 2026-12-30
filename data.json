@@ -2578,6 +2578,14 @@
   ],
   "news": [
     {
+      "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+      "link": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-30T14:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli."
+    },
+    {
       "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
       "link": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-30T13:00:03+00:00",
@@ -2848,14 +2856,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock."
-    },
-    {
-      "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
-      "link": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-26T20:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3139,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-30T21:14+08:00",
+    "events": "已同步 2026-12-30T22:15+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-30T21:14+08:00",
-    "constructors": "已同步 2026-12-30T21:14+08:00",
+    "drivers": "已同步 2026-12-30T22:15+08:00",
+    "constructors": "已同步 2026-12-30T22:15+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-30T21:14+08:00",
-    "news2": "已同步 2026-12-30T21:14+08:00",
+    "news1": "已同步 2026-12-30T22:15+08:00",
+    "news2": "已同步 2026-12-30T22:15+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；260/264 則已快取；每日使用 835/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-30T21:14+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T21:14+08:00",
-    "fieldResearch25": "已同步 2026-12-30T21:14+08:00"
+    "translation": "本次新增 6 則；264/264 則已快取；每日使用 1508/4000 字元",
+    "raidBosses24": "已同步 2026-12-30T22:15+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-30T22:15+08:00",
+    "fieldResearch25": "已同步 2026-12-30T22:15+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-30T21:14+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-30T22:15+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4757,11 +4757,17 @@
     "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate": "麥可·舒馬克 (Michael Schumacher) 的布加迪 EB110 Super Sport 將拍賣，估價高達七位數",
     "Charles Leclerc spotted in what could be latest luxury car in his collection": "夏爾·勒克萊爾 (Charles Leclerc) 被目擊開著一輛可能是他收藏中最新款的豪華汽車",
     "Seven-time Formula 1 champion Michael Schumacher’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million.": "七屆一級方程式冠軍車手麥可·舒馬克 (Michael Schumacher) 的布加迪 EB110 Super Sport 即將在巴黎拍賣，估價為 700 萬至 800 萬歐元。",
-    "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father.": "法拉利一級方程式車手夏爾·勒克萊爾 (Charles Leclerc) 在成為父親不到兩個月後，似乎在以法拉利聞名的車庫中又添了一輛家用休旅車。"
+    "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father.": "法拉利一級方程式車手夏爾·勒克萊爾 (Charles Leclerc) 在成為父親不到兩個月後，似乎在以法拉利聞名的車庫中又添了一輛家用休旅車。",
+    "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote": "馬克斯·維斯塔潘 (Max Verstappen) 險勝冠軍車手基米·安東內利 (Kimi Antonelli)，贏得 F1 車隊老闆 2026 年的投票",
+    "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026": "「我們曾跌倒在地，但又再次站起來」– Franco Colapinto 談巴庫的碰撞與 2026 年的 F1 賽季",
+    "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed": "路易斯·漢米爾頓 (Lewis Hamilton) 將於 2026 年送給法拉利 F1 工作人員的聖誕禮物曝光",
+    "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli.": "馬克斯·維斯塔潘 (Max Verstappen) 在 2026 年錯失了第五座一級方程式冠軍，以落後新科冠軍基米·安東內利 (Kimi Antonelli) 101 分的成績結束賽季。",
+    "Although the 2026 Formula 1 season has been a roller coaster ride for many – not least because of all the debate surrounding the new regulations – that certainly…": "儘管對許多人來說，2026 年的 F1 賽季就像坐雲霄飛車一樣，尤其因為圍繞新規則的爭論，這無疑……",
+    "A Fortnum & Mason box carrying a card from Lewis Hamilton has reached Ferrari staff for the second Christmas in a row following plenty of change for the team.": "在車隊經歷了許多變革之後，劉易斯·漢米爾頓 (Lewis Hamilton) 寄出的 Fortnum & Mason 禮盒已連續第二年聖誕節送達法拉利車隊員工手中。"
   },
   "translationUsage": {
     "day": "2026-12-30",
-    "chars": 835
+    "chars": 1508
   },
   "raidBosses24": [
     {
