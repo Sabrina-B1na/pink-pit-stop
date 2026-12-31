@@ -3139,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-31T18:00+08:00",
+    "events": "已同步 2026-12-31T18:59+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-31T18:00+08:00",
-    "constructors": "已同步 2026-12-31T18:00+08:00",
+    "drivers": "已同步 2026-12-31T18:59+08:00",
+    "constructors": "已同步 2026-12-31T18:59+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-31T18:00+08:00",
-    "news2": "已同步 2026-12-31T18:00+08:00",
+    "news1": "已同步 2026-12-31T18:59+08:00",
+    "news2": "已同步 2026-12-31T18:59+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；260/264 則已快取；每日使用 81/4000 字元；服務暫不可用，未翻譯內容保留原文",
-    "raidBosses24": "已同步 2026-12-31T18:00+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-31T18:00+08:00",
-    "fieldResearch25": "已同步 2026-12-31T18:00+08:00"
+    "translation": "本次新增 4 則；264/264 則已快取；每日使用 518/4000 字元",
+    "raidBosses24": "已同步 2026-12-31T18:59+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-31T18:59+08:00",
+    "fieldResearch25": "已同步 2026-12-31T18:59+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-31T18:00+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-31T18:59+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4769,11 +4769,15 @@
     "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna": "艾爾頓·塞納 (Ayrton Senna) 的摩納哥排位賽「流暢」圈速由其姪子布魯諾·塞納 (Bruno Senna) 解釋",
     "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the…": "前一級方程式賽車手布魯諾·塞納 (Bruno Senna) 敞開心扉，談論了他叔叔、三屆冠軍得主兼一級方程式傳奇人物艾爾頓·塞納 (Ayrton Senna) 的心態，正是這種心態讓他創造出……",
     "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'": "艾迪·厄文 (Eddie Irvine)：法拉利車隊的劉易斯·漢米爾頓 (Lewis Hamilton) 和夏爾·勒克萊爾 (Charles Leclerc) 的爭執「應該在會議室裡解決」",
-    "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year.": "前一級方程式賽車手艾迪·厄文 (Eddie Irvine) 認為，法拉利今年讓夏爾·勒克萊爾 (Charles Leclerc) 和路易斯·漢米爾頓 (Lewis Hamilton) 之間的緊張關係過於公開化。"
+    "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year.": "前一級方程式賽車手艾迪·厄文 (Eddie Irvine) 認為，法拉利今年讓夏爾·勒克萊爾 (Charles Leclerc) 和路易斯·漢米爾頓 (Lewis Hamilton) 之間的緊張關係過於公開化。",
+    "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list": "蘭多·諾里斯 (Lando Norris) 在新年榮譽名單中獲得了比 F1 冠軍「更卓越的成就」",
+    "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts": "2026 年 F1 回顧：麥拉倫車隊在充滿對比的賽季中未能成功衛冕冠軍",
+    "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware.": "蘭多·諾里斯 (Lando Norris) 已經擁有一個一級方程式世界錦標賽獎盃，但他最新的榮譽比獎盃更有意義。",
+    "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and…": "對於一支出賽前兩回合時，兩輛賽車僅有一輛成功起跑的車隊來說，麥拉倫 (McLaren) 以三場大獎賽勝利、一場衝刺賽勝利以及……的成績結束本賽季。"
   },
   "translationUsage": {
     "day": "2026-12-31",
-    "chars": 81
+    "chars": 518
   },
   "raidBosses24": [
     {
