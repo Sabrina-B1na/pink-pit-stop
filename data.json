@@ -1,144 +1,14 @@
 {
   "events": [
     {
-      "eventID": "winter-holiday-2026",
-      "name": "Winter Holiday 2026",
-      "eventType": "event",
-      "heading": "Event",
-      "link": "https://leekduck.com/events/winter-holiday-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "holiday-gift-timed-research",
-      "name": "Holiday Gift Timed Research",
-      "eventType": "timed-research",
-      "heading": "Timed Research",
-      "link": "https://leekduck.com/events/holiday-gift-timed-research/",
-      "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "max-mondays-2026-12-28",
-      "name": "Dynamax Magikarp during Max Monday",
-      "eventType": "max-mondays",
-      "heading": "Max Mondays",
-      "link": "https://leekduck.com/events/max-mondays-2026-12-28/",
-      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition",
-      "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-      "eventType": "go-battle-league",
-      "heading": "GO Battle League",
-      "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-      "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "lugia-in-5-star-raid-battles-december-2026",
-      "name": "Lugia in 5-star Raid Battles",
-      "eventType": "raid-battles",
-      "heading": "Raid Battles",
-      "link": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
-      "start": "2026-12-23T06:00:00.000",
-      "end": "2026-12-29T22:00:00.000",
-      "extraData": {
-        "raidbattles": {
-          "bosses": [
-            {
-              "name": "Lugia",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
-              "canBeShiny": true
-            }
-          ],
-          "shinies": [
-            {
-              "name": "Lugia",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00_shiny.png"
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "mega-glalie-in-mega-raids-december-2026",
-      "name": "Mega Glalie in Mega Raids",
-      "eventType": "raid-battles",
-      "heading": "Raid Battles",
-      "link": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-      "start": "2026-12-23T06:00:00.000",
-      "end": "2026-12-29T22:00:00.000",
-      "extraData": {
-        "raidbattles": {
-          "bosses": [
-            {
-              "name": "Mega Glalie",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-              "canBeShiny": true
-            }
-          ],
-          "shinies": [
-            {
-              "name": "Glalie",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_362_00_shiny.png"
-            },
-            {
-              "name": "Mega Glalie",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png"
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
       "eventID": "raidhour20261230",
       "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
       "eventType": "raid-hour",
       "heading": "Raid Hour",
       "link": "https://leekduck.com/events/raidhour20261230/",
       "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-      "start": "2026-12-30T18:00:00.000",
-      "end": "2026-12-30T19:00:00.000",
+      "start": null,
+      "end": null,
       "extraData": {
         "generic": {
           "hasSpawns": false,
@@ -3139,22 +3009,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-01T03:00+08:00",
+    "events": "已同步 2027-01-01T03:54+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-01T03:00+08:00",
-    "news2": "已同步 2027-01-01T03:00+08:00",
+    "news1": "已同步 2027-01-01T03:54+08:00",
+    "news2": "已同步 2027-01-01T03:54+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；264/264 則已快取；每日使用 2202/4000 字元",
-    "raidBosses24": "已同步 2027-01-01T03:00+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-01T03:00+08:00",
-    "fieldResearch25": "已同步 2027-01-01T03:00+08:00"
+    "translation": "本次新增 3 則；256/256 則已快取；每日使用 2240/4000 字元",
+    "raidBosses24": "已同步 2027-01-01T03:54+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-01T03:54+08:00",
+    "fieldResearch25": "已同步 2027-01-01T03:54+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-01T03:00+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-01T03:54+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4789,11 +4659,14 @@
     "\"We are against time\": Why Cadillac had to stop thinking long term": "「我們與時間賽跑」：為什麼凱迪拉克不得不停止長遠規劃",
     "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release": "據傳 LEGO F1 風洞套組將於 2027 年推出，並附上一輛奧迪賽車",
     "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1.": "塞爾吉奧·培瑞茲 (Sergio Perez) 警告說，凱迪拉克不能為了實現其在 F1 的長期目標而犧牲眼前的進步。",
-    "LEGO may be about to add a wind tunnel to its growing Formula 1 range.": "樂高 (LEGO) 可能即將在其不斷擴大的 F1 系列中新增一座風洞。"
+    "LEGO may be about to add a wind tunnel to its growing Formula 1 range.": "樂高 (LEGO) 可能即將在其不斷擴大的 F1 系列中新增一座風洞。",
+    "Galarian Mr. Mime": "伽勒爾謎擬Q",
+    "Aggron": "巨金怪",
+    "Hisuian Avalugg": "洗翠大獃鼬"
   },
   "translationUsage": {
     "day": "2026-12-31",
-    "chars": 2202
+    "chars": 2240
   },
   "raidBosses24": [
     {
@@ -4897,13 +4770,13 @@
       "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png"
     },
     {
-      "name": "Alolan Raichu",
+      "name": "Galarian Mr. Mime",
       "tier": "3-Star Raids",
       "canBeShiny": true,
       "types": [
         {
-          "name": "electric",
-          "image": "https://leekduck.com/assets/img/types/electric.png"
+          "name": "ice",
+          "image": "https://leekduck.com/assets/img/types/ice.png"
         },
         {
           "name": "psychic",
@@ -4912,12 +4785,148 @@
       ],
       "combatPower": {
         "normal": {
-          "min": 1238,
-          "max": 1306
+          "min": 1117,
+          "max": 1181
         },
         "boosted": {
-          "min": 1548,
-          "max": 1633
+          "min": 1396,
+          "max": 1477
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "snow",
+          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+        },
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm122.fGALARIAN.icon.png"
+    },
+    {
+      "name": "Aggron",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "steel",
+          "image": "https://leekduck.com/assets/img/types/steel.png"
+        },
+        {
+          "name": "rock",
+          "image": "https://leekduck.com/assets/img/types/rock.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1636,
+          "max": 1714
+        },
+        "boosted": {
+          "min": 2045,
+          "max": 2143
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "snow",
+          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+        },
+        {
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm306.icon.png"
+    },
+    {
+      "name": "Hisuian Avalugg",
+      "tier": "3-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "ice",
+          "image": "https://leekduck.com/assets/img/types/ice.png"
+        },
+        {
+          "name": "rock",
+          "image": "https://leekduck.com/assets/img/types/rock.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1892,
+          "max": 1975
+        },
+        "boosted": {
+          "min": 2365,
+          "max": 2469
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "snow",
+          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+        },
+        {
+          "name": "partly cloudy",
+          "image": "https://leekduck.com/assets/img/weather/partlycloudy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm713.fHISUIAN.icon.png"
+    },
+    {
+      "name": "Tornadus (Therian)",
+      "tier": "5-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "flying",
+          "image": "https://leekduck.com/assets/img/types/flying.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 1756,
+          "max": 1837
+        },
+        "boosted": {
+          "min": 2196,
+          "max": 2296
+        }
+      },
+      "boostedWeather": [
+        {
+          "name": "windy",
+          "image": "https://leekduck.com/assets/img/weather/windy.png"
+        }
+      ],
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm641.fTHERIAN.icon.png"
+    },
+    {
+      "name": "Thundurus (Therian)",
+      "tier": "5-Star Raids",
+      "canBeShiny": true,
+      "types": [
+        {
+          "name": "electric",
+          "image": "https://leekduck.com/assets/img/types/electric.png"
+        },
+        {
+          "name": "flying",
+          "image": "https://leekduck.com/assets/img/types/flying.png"
+        }
+      ],
+      "combatPower": {
+        "normal": {
+          "min": 2002,
+          "max": 2091
+        },
+        "boosted": {
+          "min": 2503,
+          "max": 2614
         }
       },
       "boostedWeather": [
@@ -4930,72 +4939,16 @@
           "image": "https://leekduck.com/assets/img/weather/windy.png"
         }
       ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.fALOLA.icon.png"
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm642.fTHERIAN.icon.png"
     },
     {
-      "name": "Primeape",
-      "tier": "3-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "fighting",
-          "image": "https://leekduck.com/assets/img/types/fighting.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 1239,
-          "max": 1307
-        },
-        "boosted": {
-          "min": 1549,
-          "max": 1634
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "cloudy",
-          "image": "https://leekduck.com/assets/img/weather/cloudy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm57.icon.png"
-    },
-    {
-      "name": "Absol",
-      "tier": "3-Star Raids",
-      "canBeShiny": true,
-      "types": [
-        {
-          "name": "dark",
-          "image": "https://leekduck.com/assets/img/types/dark.png"
-        }
-      ],
-      "combatPower": {
-        "normal": {
-          "min": 1370,
-          "max": 1443
-        },
-        "boosted": {
-          "min": 1712,
-          "max": 1805
-        }
-      },
-      "boostedWeather": [
-        {
-          "name": "fog",
-          "image": "https://leekduck.com/assets/img/weather/foggy.png"
-        }
-      ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm359.icon.png"
-    },
-    {
-      "name": "Lugia",
+      "name": "Landorus (Therian)",
       "tier": "5-Star Raids",
       "canBeShiny": true,
       "types": [
         {
-          "name": "psychic",
-          "image": "https://leekduck.com/assets/img/types/psychic.png"
+          "name": "ground",
+          "image": "https://leekduck.com/assets/img/types/ground.png"
         },
         {
           "name": "flying",
@@ -5004,49 +4957,53 @@
       ],
       "combatPower": {
         "normal": {
-          "min": 2028,
-          "max": 2115
+          "min": 2151,
+          "max": 2241
         },
         "boosted": {
-          "min": 2535,
-          "max": 2645
+          "min": 2688,
+          "max": 2801
         }
       },
       "boostedWeather": [
+        {
+          "name": "sunny",
+          "image": "https://leekduck.com/assets/img/weather/sunny.png"
+        },
         {
           "name": "windy",
           "image": "https://leekduck.com/assets/img/weather/windy.png"
         }
       ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png"
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm645.fTHERIAN.icon.png"
     },
     {
-      "name": "Mega Glalie",
+      "name": "Mega Falinks",
       "tier": "Mega Raids",
-      "canBeShiny": true,
+      "canBeShiny": false,
       "types": [
         {
-          "name": "ice",
-          "image": "https://leekduck.com/assets/img/types/ice.png"
+          "name": "fighting",
+          "image": "https://leekduck.com/assets/img/types/fighting.png"
         }
       ],
       "combatPower": {
         "normal": {
-          "min": 1138,
-          "max": 1203
+          "min": 1278,
+          "max": 1347
         },
         "boosted": {
-          "min": 1423,
-          "max": 1504
+          "min": 1598,
+          "max": 1683
         }
       },
       "boostedWeather": [
         {
-          "name": "snow",
-          "image": "https://leekduck.com/assets/img/weather/snowy.png"
+          "name": "cloudy",
+          "image": "https://leekduck.com/assets/img/weather/cloudy.png"
         }
       ],
-      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png"
+      "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png"
     },
     {
       "name": "Shadow Dratini",
