@@ -2578,6 +2578,22 @@
   ],
   "news": [
     {
+      "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+      "link": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-31T09:53:53+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Lando Norris already owns a Formula 1 World Championship trophy, yet his newest honour hits deeper than silverware."
+    },
+    {
+      "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2026-12-31T09:13:06+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and…"
+    },
+    {
       "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
       "link": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2026-12-30T20:00:04+00:00",
@@ -2840,22 +2856,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in…"
-    },
-    {
-      "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
-      "link": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-27T23:47:31+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion."
-    },
-    {
-      "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
-      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-27T15:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3139,22 +3139,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2026-12-31T17:01+08:00",
+    "events": "已同步 2026-12-31T18:00+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
-    "drivers": "已同步 2026-12-31T17:01+08:00",
-    "constructors": "已同步 2026-12-31T17:01+08:00",
+    "drivers": "已同步 2026-12-31T18:00+08:00",
+    "constructors": "已同步 2026-12-31T18:00+08:00",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2026-12-31T17:01+08:00",
-    "news2": "已同步 2026-12-31T17:01+08:00",
+    "news1": "已同步 2026-12-31T18:00+08:00",
+    "news2": "已同步 2026-12-31T18:00+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；264/264 則已快取；每日使用 0/4000 字元",
-    "raidBosses24": "已同步 2026-12-31T17:01+08:00",
-    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-31T17:01+08:00",
-    "fieldResearch25": "已同步 2026-12-31T17:01+08:00"
+    "translation": "本次新增 0 則；260/264 則已快取；每日使用 81/4000 字元；服務暫不可用，未翻譯內容保留原文",
+    "raidBosses24": "已同步 2026-12-31T18:00+08:00",
+    "calendarRaces24": "2026 已同步；2027 未取得新資料（保留既有） · 2026-12-31T18:00+08:00",
+    "fieldResearch25": "已同步 2026-12-31T18:00+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2026-12-31T17:01+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2026-12-31T18:00+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4773,7 +4773,7 @@
   },
   "translationUsage": {
     "day": "2026-12-31",
-    "chars": 0
+    "chars": 81
   },
   "raidBosses24": [
     {
