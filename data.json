@@ -3009,22 +3009,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-02T06:49+08:00",
+    "events": "已同步 2027-01-02T07:46+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-02T06:49+08:00",
-    "news2": "已同步 2027-01-02T06:49+08:00",
+    "news1": "已同步 2027-01-02T07:46+08:00",
+    "news2": "已同步 2027-01-02T07:46+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；256/256 則已快取；每日使用 1385/4000 字元",
-    "raidBosses24": "已同步 2027-01-02T06:49+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T06:49+08:00",
-    "fieldResearch25": "已同步 2027-01-02T06:49+08:00"
+    "translation": "本次新增 4 則；260/260 則已快取；每日使用 1524/4000 字元",
+    "raidBosses24": "已同步 2027-01-02T07:46+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T07:46+08:00",
+    "fieldResearch25": "已同步 2027-01-02T07:46+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-02T06:49+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-02T07:46+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4674,11 +4674,15 @@
     "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"": "加布里埃爾·博託萊託 (Gabriel Bortoleto)：奧迪 (Audi) 的 F1 首個賽季「比大家預期的還要好」",
     "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself…": "加百列·博托萊托 (Gabriel Bortoleto) 認為，奧迪 (Audi) 在一級方程式的第一個賽季「比所有人都預期的要好」，並指出該車隊本來很可能……",
     "How winning the F1 title early affected Kimi Antonelli's focus": "提早贏得 F1 冠軍對奇米·安東內利 (Kimi Antonelli) 的專注力有何影響",
-    "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the…": "基米·安東內利 (Kimi Antonelli) 解釋了上個賽季在還有四場比賽的情況下就提前結束一級方程式世界錦標賽，如何影響了他在此階段的專注力……"
+    "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the…": "基米·安東內利 (Kimi Antonelli) 解釋了上個賽季在還有四場比賽的情況下就提前結束一級方程式世界錦標賽，如何影響了他在此階段的專注力……",
+    "Treecko Community Day Classic Tasks": "木守宮社群日經典任務",
+    "Catch 3 Treecko": "捕捉 3 隻木守宮",
+    "Treecko Community Day Classic - Special backgrounds Tasks": "木守宮社群日經典版 - 特別背景任務",
+    "Catch 5 Pokémon while in a Party": "在隊伍中捕捉 5 隻寶可夢"
   },
   "translationUsage": {
     "day": "2027-01-01",
-    "chars": 1385
+    "chars": 1524
   },
   "raidBosses24": [
     {
@@ -5293,6 +5297,70 @@
             "shiny_available": false,
             "cp_range": null,
             "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png"
+          }
+        ]
+      }
+    ],
+    "Treecko Community Day Classic Tasks": [
+      {
+        "task": "Catch 3 Treecko",
+        "rewards": [
+          {
+            "type": "encounter",
+            "name": "Treecko",
+            "shiny_available": false,
+            "cp_range": null,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm252.icon.png"
+          },
+          {
+            "type": "item",
+            "name": "Great Ball",
+            "quantity": 5,
+            "asset_url": "https://cdn.leekduck.com/assets/img/items/Great Ball.png"
+          },
+          {
+            "type": "item",
+            "name": "Ultra Ball",
+            "quantity": 2,
+            "asset_url": "https://cdn.leekduck.com/assets/img/items/Ultra Ball.png"
+          },
+          {
+            "type": "item",
+            "name": "Pinap Berry",
+            "quantity": 2,
+            "asset_url": "https://cdn.leekduck.com/assets/img/items/Pinap Berry.png"
+          },
+          {
+            "type": "item",
+            "name": "Stardust",
+            "quantity": 500,
+            "asset_url": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+          }
+        ]
+      }
+    ],
+    "Treecko Community Day Classic - Special backgrounds Tasks": [
+      {
+        "task": "Catch 5 Pokémon while in a Party",
+        "rewards": [
+          {
+            "type": "encounter",
+            "name": "Treecko",
+            "shiny_available": false,
+            "cp_range": null,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm252.icon.png"
+          }
+        ]
+      },
+      {
+        "task": "Catch 50 Pokémon",
+        "rewards": [
+          {
+            "type": "encounter",
+            "name": "Treecko",
+            "shiny_available": false,
+            "cp_range": null,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm252.icon.png"
           }
         ]
       }
