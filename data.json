@@ -2448,6 +2448,14 @@
   ],
   "news": [
     {
+      "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+      "link": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-01T16:59:59+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who…"
+    },
+    {
       "title": "F1 2027 regulations: The key rule changes explained",
       "link": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2027-01-01T14:52:08+00:00",
@@ -2718,14 +2726,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Red Bull has prioritised stability in 2026."
-    },
-    {
-      "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
-      "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-28T19:00:04+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3009,22 +3009,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-02T00:57+08:00",
+    "events": "已同步 2027-01-02T01:47+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-02T00:57+08:00",
-    "news2": "已同步 2027-01-02T00:57+08:00",
+    "news1": "已同步 2027-01-02T01:47+08:00",
+    "news2": "已同步 2027-01-02T01:47+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；256/256 則已快取；每日使用 694/4000 字元",
-    "raidBosses24": "已同步 2027-01-02T00:57+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T00:57+08:00",
-    "fieldResearch25": "已同步 2027-01-02T00:57+08:00"
+    "translation": "本次新增 2 則；256/256 則已快取；每日使用 914/4000 字元",
+    "raidBosses24": "已同步 2027-01-02T01:47+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T01:47+08:00",
+    "fieldResearch25": "已同步 2027-01-02T01:47+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-02T00:57+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-02T01:47+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4668,11 +4668,13 @@
     "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag": "2026 年 F1 回顧：紅牛車隊從「艱難」的開局中復甦，成為 2027 年奪冠熱門車隊",
     "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing.": "當明星車手 Max Verstappen 在季前測試期間對 2026 年一級方程式賽車的規則發表尖銳評論時，紅牛車隊就知道自己將面臨挑戰。",
     "F1 2027 regulations: The key rule changes explained": "2027 年 F1 賽事規則：重點規則變更說明",
-    "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas.": "在 2026 年賽季推出新一代賽車後，國際汽車聯盟 (FIA) 修訂了 2027 年一級方程式賽車的許多方面規定。"
+    "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas.": "在 2026 年賽季推出新一代賽車後，國際汽車聯盟 (FIA) 修訂了 2027 年一級方程式賽車的許多方面規定。",
+    "FIA: 2027 F1 tweaks will make \"noticeable difference\"": "國際汽車聯盟 (FIA)：2027 年的 F1 調整將帶來「顯著的差異」",
+    "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who…": "國際汽車聯盟 (FIA) 單座賽車部門總監尼可拉斯·湯巴茲 (Nikolas Tombazis) 表示，根據車手的初步回饋，2027 年一級方程式賽車的動力系統調整將帶來「顯著的差異」。他……"
   },
   "translationUsage": {
     "day": "2027-01-01",
-    "chars": 694
+    "chars": 914
   },
   "raidBosses24": [
     {
