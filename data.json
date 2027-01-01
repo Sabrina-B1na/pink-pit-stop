@@ -2896,14 +2896,6 @@
       "excerpt": ""
     },
     {
-      "title": "2026年5月單首龍經典社群日 - Pokémon GO",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hMFRpTS15cDEzQ1FvT0FiMHczT05XYnU0ZDZwWHRoTm1WU01nLWRpNDJRRFFDeXppT2VmbmhJR1MxdV9uN3BTdmRNenR0aWdaWDBwaDdKdS1HbHl0NmcxUjhNOFlTSDVTVlQwcHAwUnZVVzAxaWhCRQ?oc=5",
-      "date": "2026-04-23T07:00:00+00:00",
-      "source": "Google News · Pokémon GO 官方網站索引",
-      "kind": "Pokémon GO",
-      "excerpt": ""
-    },
-    {
       "title": "「炎帝暗影團體戰日」籠罩在火山寶可夢「炎帝」的陰霾之下！ - Pokémon GO",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51YjU0eTlGTnZVVGtZWTY2RTNCbkVfaWNjcXZicFJvZk9GSzk3WldXUjFZVV9NSC1vUzF0UWxhZkszYXZfVXRkczJiRUljV1dHZmdiREotYVZJZk5QQkNTUHlSQ2VYcnVSQ1RWTEdR?oc=5",
       "date": "2026-04-09T07:00:00+00:00",
@@ -3006,25 +2998,33 @@
       "source": "Google News · Pokémon GO 官方網站索引",
       "kind": "Pokémon GO",
       "excerpt": ""
+    },
+    {
+      "title": "傳說的寶可夢烈空坐和其他豐緣地區的寶可夢登場 - Pokémon GO",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ib2ZlTFloaDBfZEJKdkZ0LVR0UGUzOWtlbXNHd05GbW9aMFFPN0NwcDZhRWQySVN4dkVrU3JxTmtxZ0VlTHdmeDYyUUxVQTFINWlVVEctbWlCdm9uVC1pbHpRNHFIdw?oc=5",
+      "date": "2018-02-08T08:00:00+00:00",
+      "source": "Google News · Pokémon GO 官方網站索引",
+      "kind": "Pokémon GO",
+      "excerpt": ""
     }
   ],
   "states": {
-    "events": "已同步 2027-01-01T19:54+08:00",
+    "events": "已同步 2027-01-01T21:11+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-01T19:54+08:00",
-    "news2": "已同步 2027-01-01T19:54+08:00",
+    "news1": "已同步 2027-01-01T21:11+08:00",
+    "news2": "已同步 2027-01-01T21:11+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；256/256 則已快取；每日使用 494/4000 字元",
-    "raidBosses24": "已同步 2027-01-01T19:54+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-01T19:54+08:00",
-    "fieldResearch25": "已同步 2027-01-01T19:54+08:00"
+    "translation": "本次新增 0 則；256/256 則已快取；每日使用 494/4000 字元",
+    "raidBosses24": "已同步 2027-01-01T21:11+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-01T21:11+08:00",
+    "fieldResearch25": "已同步 2027-01-01T21:11+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-01T19:54+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-01T21:11+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
