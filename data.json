@@ -2448,6 +2448,14 @@
   ],
   "news": [
     {
+      "title": "How winning the F1 title early affected Kimi Antonelli's focus",
+      "link": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-01T20:37:31+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the…"
+    },
+    {
       "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
       "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2027-01-01T18:37:09+00:00",
@@ -2718,14 +2726,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief…"
-    },
-    {
-      "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
-      "link": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-29T09:04:15+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "\"It's 'ni'."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3009,22 +3009,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-02T03:55+08:00",
+    "events": "已同步 2027-01-02T04:53+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-02T03:55+08:00",
-    "news2": "已同步 2027-01-02T03:55+08:00",
+    "news1": "已同步 2027-01-02T04:53+08:00",
+    "news2": "已同步 2027-01-02T04:53+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；256/256 則已快取；每日使用 1156/4000 字元",
-    "raidBosses24": "已同步 2027-01-02T03:55+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T03:55+08:00",
-    "fieldResearch25": "已同步 2027-01-02T03:55+08:00"
+    "translation": "本次新增 2 則；256/256 則已快取；每日使用 1385/4000 字元",
+    "raidBosses24": "已同步 2027-01-02T04:53+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T04:53+08:00",
+    "fieldResearch25": "已同步 2027-01-02T04:53+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-02T03:55+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-02T04:53+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4672,11 +4672,13 @@
     "FIA: 2027 F1 tweaks will make \"noticeable difference\"": "國際汽車聯盟 (FIA)：2027 年的 F1 調整將帶來「顯著的差異」",
     "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who…": "國際汽車聯盟 (FIA) 單座賽車部門總監尼可拉斯·湯巴茲 (Nikolas Tombazis) 表示，根據車手的初步回饋，2027 年一級方程式賽車的動力系統調整將帶來「顯著的差異」。他……",
     "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"": "加布里埃爾·博託萊託 (Gabriel Bortoleto)：奧迪 (Audi) 的 F1 首個賽季「比大家預期的還要好」",
-    "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself…": "加百列·博托萊托 (Gabriel Bortoleto) 認為，奧迪 (Audi) 在一級方程式的第一個賽季「比所有人都預期的要好」，並指出該車隊本來很可能……"
+    "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself…": "加百列·博托萊托 (Gabriel Bortoleto) 認為，奧迪 (Audi) 在一級方程式的第一個賽季「比所有人都預期的要好」，並指出該車隊本來很可能……",
+    "How winning the F1 title early affected Kimi Antonelli's focus": "提早贏得 F1 冠軍對奇米·安東內利 (Kimi Antonelli) 的專注力有何影響",
+    "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the…": "基米·安東內利 (Kimi Antonelli) 解釋了上個賽季在還有四場比賽的情況下就提前結束一級方程式世界錦標賽，如何影響了他在此階段的專注力……"
   },
   "translationUsage": {
     "day": "2027-01-01",
-    "chars": 1156
+    "chars": 1385
   },
   "raidBosses24": [
     {
