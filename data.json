@@ -2448,6 +2448,14 @@
   ],
   "news": [
     {
+      "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
+      "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-01T18:37:09+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself…"
+    },
+    {
       "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
       "link": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2027-01-01T16:59:59+00:00",
@@ -2718,14 +2726,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "\"It's 'ni'."
-    },
-    {
-      "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
-      "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-28T20:25:41+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Red Bull has prioritised stability in 2026."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3009,22 +3009,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-02T01:47+08:00",
+    "events": "已同步 2027-01-02T03:01+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-02T01:47+08:00",
-    "news2": "已同步 2027-01-02T01:47+08:00",
+    "news1": "已同步 2027-01-02T03:01+08:00",
+    "news2": "已同步 2027-01-02T01:47+08:00；本次更新失敗，保留既有資料",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；256/256 則已快取；每日使用 914/4000 字元",
-    "raidBosses24": "已同步 2027-01-02T01:47+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T01:47+08:00",
-    "fieldResearch25": "已同步 2027-01-02T01:47+08:00"
+    "translation": "本次新增 2 則；256/256 則已快取；每日使用 1156/4000 字元",
+    "raidBosses24": "已同步 2027-01-02T03:01+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T03:01+08:00",
+    "fieldResearch25": "已同步 2027-01-02T03:01+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-02T01:47+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-02T03:01+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4670,11 +4670,13 @@
     "F1 2027 regulations: The key rule changes explained": "2027 年 F1 賽事規則：重點規則變更說明",
     "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas.": "在 2026 年賽季推出新一代賽車後，國際汽車聯盟 (FIA) 修訂了 2027 年一級方程式賽車的許多方面規定。",
     "FIA: 2027 F1 tweaks will make \"noticeable difference\"": "國際汽車聯盟 (FIA)：2027 年的 F1 調整將帶來「顯著的差異」",
-    "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who…": "國際汽車聯盟 (FIA) 單座賽車部門總監尼可拉斯·湯巴茲 (Nikolas Tombazis) 表示，根據車手的初步回饋，2027 年一級方程式賽車的動力系統調整將帶來「顯著的差異」。他……"
+    "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who…": "國際汽車聯盟 (FIA) 單座賽車部門總監尼可拉斯·湯巴茲 (Nikolas Tombazis) 表示，根據車手的初步回饋，2027 年一級方程式賽車的動力系統調整將帶來「顯著的差異」。他……",
+    "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"": "加布里埃爾·博託萊託 (Gabriel Bortoleto)：奧迪 (Audi) 的 F1 首個賽季「比大家預期的還要好」",
+    "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself…": "加百列·博托萊托 (Gabriel Bortoleto) 認為，奧迪 (Audi) 在一級方程式的第一個賽季「比所有人都預期的要好」，並指出該車隊本來很可能……"
   },
   "translationUsage": {
     "day": "2027-01-01",
-    "chars": 914
+    "chars": 1156
   },
   "raidBosses24": [
     {
