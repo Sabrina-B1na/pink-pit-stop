@@ -2448,6 +2448,14 @@
   ],
   "news": [
     {
+      "title": "F1 2027 regulations: The key rule changes explained",
+      "link": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-01T14:52:08+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas."
+    },
+    {
       "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
       "link": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2027-01-01T11:01:40+00:00",
@@ -2718,14 +2726,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the…"
-    },
-    {
-      "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
-      "link": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-28T18:00:03+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3009,22 +3009,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-01T22:08+08:00",
+    "events": "已同步 2027-01-01T23:00+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-01T22:08+08:00",
-    "news2": "已同步 2027-01-01T22:08+08:00",
+    "news1": "已同步 2027-01-01T23:00+08:00",
+    "news2": "已同步 2027-01-01T23:00+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；256/256 則已快取；每日使用 494/4000 字元",
-    "raidBosses24": "已同步 2027-01-01T22:08+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-01T22:08+08:00",
-    "fieldResearch25": "已同步 2027-01-01T22:08+08:00"
+    "translation": "本次新增 2 則；256/256 則已快取；每日使用 694/4000 字元",
+    "raidBosses24": "已同步 2027-01-01T23:00+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-01T23:00+08:00",
+    "fieldResearch25": "已同步 2027-01-01T23:00+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-01T22:08+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-01T23:00+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4666,11 +4666,13 @@
     "The dream Max Verstappen shared with Dietrich Mateschitz and why he may never drive for Ferrari": "麥斯·維斯塔潘 (Max Verstappen) 與迪特里希·馬特希茨 (Dietrich Mateschitz) 共同的夢想，以及他可能永遠不會為法拉利 (Ferrari) 效力的原因",
     "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an…": "儘管在 2026 年的前幾個月，馬克斯·維斯塔潘 (Max Verstappen) 多次認真考慮退出一級方程式賽車，他在……中公開談論此事。",
     "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag": "2026 年 F1 回顧：紅牛車隊從「艱難」的開局中復甦，成為 2027 年奪冠熱門車隊",
-    "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing.": "當明星車手 Max Verstappen 在季前測試期間對 2026 年一級方程式賽車的規則發表尖銳評論時，紅牛車隊就知道自己將面臨挑戰。"
+    "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing.": "當明星車手 Max Verstappen 在季前測試期間對 2026 年一級方程式賽車的規則發表尖銳評論時，紅牛車隊就知道自己將面臨挑戰。",
+    "F1 2027 regulations: The key rule changes explained": "2027 年 F1 賽事規則：重點規則變更說明",
+    "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas.": "在 2026 年賽季推出新一代賽車後，國際汽車聯盟 (FIA) 修訂了 2027 年一級方程式賽車的許多方面規定。"
   },
   "translationUsage": {
     "day": "2027-01-01",
-    "chars": 494
+    "chars": 694
   },
   "raidBosses24": [
     {
