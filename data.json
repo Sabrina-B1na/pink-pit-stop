@@ -2432,6 +2432,22 @@
   ],
   "news": [
     {
+      "title": "TAG Heuer celebrates 56 of F1’s 77 world titles with Heroes of Speed theme",
+      "link": "https://www.motorsport.com/f1/news/tag-heuer-celebrates-56-of-f1s-77-world-titles-with-heroes-of-speed-theme/10885974/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-02T11:08:40+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "TAG Heuer has opened 2027 with a new theme, Heroes of Speed while also making a rather large claim about its place in Formula 1 history."
+    },
+    {
+      "title": "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season",
+      "link": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-02T11:00:16+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor…"
+    },
+    {
       "title": "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom",
       "link": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2027-01-02T09:35:00+00:00",
@@ -2694,22 +2710,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque."
-    },
-    {
-      "title": "Sepang denies talks over hosting F1’s 2027 season opener",
-      "link": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-29T12:39:40+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain."
-    },
-    {
-      "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
-      "link": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-29T12:08:31+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship."
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -2993,22 +2993,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-02T18:17+08:00",
+    "events": "已同步 2027-01-02T19:15+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-02T18:17+08:00",
-    "news2": "已同步 2027-01-02T18:17+08:00",
+    "news1": "已同步 2027-01-02T19:15+08:00",
+    "news2": "已同步 2027-01-02T19:15+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 3 則；259/259 則已快取；每日使用 789/4000 字元",
-    "raidBosses24": "已同步 2027-01-02T18:17+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T18:17+08:00",
-    "fieldResearch25": "已同步 2027-01-02T18:17+08:00"
+    "translation": "本次新增 4 則；259/259 則已快取；每日使用 1228/4000 字元",
+    "raidBosses24": "已同步 2027-01-02T19:15+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T19:15+08:00",
+    "fieldResearch25": "已同步 2027-01-02T19:15+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-02T18:17+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-02T19:15+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4675,11 +4675,15 @@
     "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name.": "在夏爾·勒克萊爾 (Charles Leclerc) 穿上法拉利紅色戰袍之前，儒爾·比安奇 (Jules Bianchi) 已經讓馬拉內羅 (Maranello) 記住了他的名字。",
     "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom": "2026 年 F1 回顧：法拉利強勢表現最終淪為經典的馬拉內羅漩渦",
     "F1 2026 recap: Racing Bulls leads the midfield after best-ever season": "2026 年 F1 回顧：RB 車隊在締造隊史最佳成績後，領先中游車隊",
-    "Innovative but flawed, is one way of summing up Ferrari's 2026 Formula 1 season.": "創新但有缺陷，這是總結法拉利 2026 年一級方程式賽季的一種方式。"
+    "Innovative but flawed, is one way of summing up Ferrari's 2026 Formula 1 season.": "創新但有缺陷，這是總結法拉利 2026 年一級方程式賽季的一種方式。",
+    "TAG Heuer celebrates 56 of F1’s 77 world titles with Heroes of Speed theme": "泰格豪雅以「速度英雄」為主題，慶祝 F1 77 個世界冠軍頭銜中的 56 個",
+    "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season": "瓦特里·博塔斯 (Valtteri Bottas)：凱迪拉克 (Cadillac) 的可靠性問題讓我損失了本賽季 50% 的成績",
+    "TAG Heuer has opened 2027 with a new theme, Heroes of Speed while also making a rather large claim about its place in Formula 1 history.": "泰格豪雅 (TAG Heuer) 以「速度英雄」(Heroes of Speed) 為主題開啟 2027 年，同時也對其在 F1 歷史上的地位提出相當大膽的宣稱。",
+    "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor…": "瓦特里·博塔斯 (Valtteri Bottas) 認為，凱迪拉克在其首個一級方程式賽季中遭遇的機械問題讓他損失了大約半年的時間，因為這位芬蘭車手飽受……"
   },
   "translationUsage": {
     "day": "2027-01-02",
-    "chars": 789
+    "chars": 1228
   },
   "raidBosses24": [
     {
