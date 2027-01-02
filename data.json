@@ -2432,6 +2432,22 @@
   ],
   "news": [
     {
+      "title": "Charles Leclerc says Ferrari loyalty outweighs prospect of leaving without a title",
+      "link": "https://www.motorsport.com/f1/news/leclerc-makes-ferrari-admission-hed-rather-leave-with-zero-titles-having-given-everything-than-win-/10885858/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-02T16:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Eight seasons in scarlet without a Formula 1 crown would test almost any driver’s patience."
+    },
+    {
+      "title": "What's next for Racing Bulls after leading F1's midfield",
+      "link": "https://www.motorsport.com/f1/news/whats-next-for-racing-bulls-after-leading-f1s-midfield/10885756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-02T15:53:40+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time in the 2026…"
+    },
+    {
       "title": "Bruno Senna on how he named McLaren's hypercar: “Why don’t we call it the Senna?”",
       "link": "https://www.motorsport.com/f1/news/bruno-senna-on-how-he-named-mclarens-hypercar-why-dont-we-call-it-the-senna/10885997/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2027-01-02T14:35:02+00:00",
@@ -2694,22 +2710,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "With Formula 1’s factories locked down under the FIA’s mandatory 24 December–1 January winter shutdown before work resumes 2 January, ahead of Bahrain pre-season…"
-    },
-    {
-      "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
-      "link": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-29T17:31:43+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive."
-    },
-    {
-      "title": "\"The Pogacar of F1\" – Max Verstappen jokes about mastering yo-yo racing in 2026",
-      "link": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-29T15:32:41+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -2993,22 +2993,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-02T23:46+08:00",
+    "events": "已同步 2027-01-03T00:20+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-02T23:46+08:00",
-    "news2": "已同步 2027-01-02T23:46+08:00",
+    "news1": "已同步 2027-01-03T00:20+08:00",
+    "news2": "已同步 2027-01-03T00:20+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；259/259 則已快取；每日使用 1643/4000 字元",
-    "raidBosses24": "已同步 2027-01-02T23:46+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T23:46+08:00",
-    "fieldResearch25": "已同步 2027-01-02T23:46+08:00"
+    "translation": "本次新增 0 則；255/259 則已快取；每日使用 1725/4000 字元；服務暫不可用，未翻譯內容保留原文",
+    "raidBosses24": "已同步 2027-01-03T00:20+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-03T00:20+08:00",
+    "fieldResearch25": "已同步 2027-01-03T00:20+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-02T23:46+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-03T00:20+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4687,7 +4687,7 @@
   },
   "translationUsage": {
     "day": "2027-01-02",
-    "chars": 1643
+    "chars": 1725
   },
   "raidBosses24": [
     {
