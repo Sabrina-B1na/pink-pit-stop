@@ -2448,6 +2448,14 @@
   ],
   "news": [
     {
+      "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+      "link": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "date": "2027-01-02T01:00:02+00:00",
+      "source": "Motorsport.com",
+      "kind": "F1",
+      "excerpt": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership."
+    },
+    {
       "title": "How winning the F1 title early affected Kimi Antonelli's focus",
       "link": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
       "date": "2027-01-01T20:37:31+00:00",
@@ -2718,14 +2726,6 @@
       "source": "Motorsport.com",
       "kind": "F1",
       "excerpt": "McLaren Racing CEO Zak Brown is selling his McLaren Speedtail, which he turned heads in when he pulled up to the Silverstone paddock for the 2025 British Grand Prix…"
-    },
-    {
-      "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
-      "link": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "date": "2026-12-29T11:16:50+00:00",
-      "source": "Motorsport.com",
-      "kind": "F1",
-      "excerpt": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief…"
     },
     {
       "title": "複製寶可夢將於「複製特別團體戰日」逆襲登場！ - Pokémon GO",
@@ -3009,22 +3009,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-02T08:20+08:00",
+    "events": "已同步 2027-01-02T09:43+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-02T08:20+08:00",
-    "news2": "已同步 2027-01-02T08:20+08:00",
+    "news1": "已同步 2027-01-02T09:43+08:00",
+    "news2": "已同步 2027-01-02T09:43+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 0 則；260/260 則已快取；每日使用 0/4000 字元",
-    "raidBosses24": "已同步 2027-01-02T08:20+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T08:20+08:00",
-    "fieldResearch25": "已同步 2027-01-02T08:20+08:00"
+    "translation": "本次新增 2 則；260/260 則已快取；每日使用 194/4000 字元",
+    "raidBosses24": "已同步 2027-01-02T09:43+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T09:43+08:00",
+    "fieldResearch25": "已同步 2027-01-02T09:43+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-02T08:20+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-02T09:43+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4678,11 +4678,13 @@
     "Treecko Community Day Classic Tasks": "木守宮社群日經典任務",
     "Catch 3 Treecko": "捕捉 3 隻木守宮",
     "Treecko Community Day Classic - Special backgrounds Tasks": "木守宮社群日經典版 - 特別背景任務",
-    "Catch 5 Pokémon while in a Party": "在隊伍中捕捉 5 隻寶可夢"
+    "Catch 5 Pokémon while in a Party": "在隊伍中捕捉 5 隻寶可夢",
+    "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari": "夏爾·勒克萊爾 (Charles Leclerc) 敞開心扉，談論兒時的賽車偶像路易斯·漢米爾頓 (Lewis Hamilton) 在法拉利 (Ferrari) 的表現。",
+    "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership.": "與七屆世界冠軍共用法拉利車隊的車庫，即使是最平穩的合作關係也會受到考驗。"
   },
   "translationUsage": {
     "day": "2027-01-02",
-    "chars": 0
+    "chars": 194
   },
   "raidBosses24": [
     {
