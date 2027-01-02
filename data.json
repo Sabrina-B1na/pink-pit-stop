@@ -1,30 +1,14 @@
 {
   "events": [
     {
-      "eventID": "raidhour20261230",
-      "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-      "eventType": "raid-hour",
-      "heading": "Raid Hour",
-      "link": "https://leekduck.com/events/raidhour20261230/",
-      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-      "start": null,
-      "end": null,
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
       "eventID": "pokemonspotlighthour2026-12-31",
       "name": "Plusle and Minun Spotlight Hour",
       "eventType": "pokemon-spotlight-hour",
       "heading": "Pokémon Spotlight Hour",
       "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
       "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": "2026-12-31T18:00:00.000",
-      "end": "2026-12-31T19:00:00.000",
+      "start": null,
+      "end": null,
       "extraData": {
         "spotlight": {
           "name": "Plusle",
@@ -57,8 +41,8 @@
       "heading": "Timed Research",
       "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
       "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
-      "start": "2026-11-17T01:00:00.000Z",
-      "end": "2026-12-31T23:59:00.000",
+      "start": null,
+      "end": null,
       "extraData": {
         "generic": {
           "hasSpawns": false,
@@ -121,7 +105,7 @@
           ],
           "specialresearch": [
             {
-              "name": "Treecko Community Day Classic (1/3)",
+              "name": "Community Day Classic: Treecko (1/3)",
               "step": 1,
               "tasks": [
                 {
@@ -183,7 +167,7 @@
               ]
             },
             {
-              "name": "Treecko Community Day Classic (2/3)",
+              "name": "Community Day Classic: Treecko (2/3)",
               "step": 2,
               "tasks": [
                 {
@@ -245,7 +229,7 @@
               ]
             },
             {
-              "name": "Treecko Community Day Classic (3/3)",
+              "name": "Community Day Classic: Treecko (3/3)",
               "step": 3,
               "tasks": [
                 {
@@ -772,7 +756,7 @@
           ],
           "specialresearch": [
             {
-              "name": "Charcadet Community Day (1/3)",
+              "name": "Tale of Two Flames (1/3)",
               "step": 1,
               "tasks": [
                 {
@@ -834,7 +818,7 @@
               ]
             },
             {
-              "name": "Charcadet Community Day (2/3)",
+              "name": "Tale of Two Flames (2/3)",
               "step": 2,
               "tasks": [
                 {
@@ -896,7 +880,7 @@
               ]
             },
             {
-              "name": "Charcadet Community Day (3/3)",
+              "name": "Tale of Two Flames (3/3)",
               "step": 3,
               "tasks": [
                 {
@@ -3009,22 +2993,22 @@
     }
   ],
   "states": {
-    "events": "已同步 2027-01-02T09:43+08:00",
+    "events": "已同步 2027-01-02T10:29+08:00",
     "races": "無資料；本次更新失敗，保留既有資料",
     "drivers": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "constructors": "已同步 2026-12-31T23:59+08:00；本次更新失敗，保留既有資料",
     "news0": "無資料；本次更新失敗，保留既有資料",
-    "news1": "已同步 2027-01-02T09:43+08:00",
-    "news2": "已同步 2027-01-02T09:43+08:00",
+    "news1": "已同步 2027-01-02T10:29+08:00",
+    "news2": "已同步 2027-01-02T10:29+08:00",
     "photos": "已取得 10/10 張有授權照片；2026-12-18T09:30+08:00",
     "pokemonNames": "已取得 1025 組寶可夢中英名稱",
-    "translation": "本次新增 2 則；260/260 則已快取；每日使用 194/4000 字元",
-    "raidBosses24": "已同步 2027-01-02T09:43+08:00",
-    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T09:43+08:00",
-    "fieldResearch25": "已同步 2027-01-02T09:43+08:00"
+    "translation": "本次新增 6 則；259/259 則已快取；每日使用 374/4000 字元",
+    "raidBosses24": "已同步 2027-01-02T10:29+08:00",
+    "calendarRaces24": "2027 未取得新資料（保留既有）；2028 未取得新資料（保留既有） · 2027-01-02T10:29+08:00",
+    "fieldResearch25": "已同步 2027-01-02T10:29+08:00"
   },
   "standingsSeason": "2026",
-  "stamp": "2027-01-02T09:43+08:00（背景檢查時間，個別來源狀態見首頁）",
+  "stamp": "2027-01-02T10:29+08:00（背景檢查時間，個別來源狀態見首頁）",
   "photos": {
     "antonelli": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg/500px-2025_Imola_GP_Kimi_Antonelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4680,11 +4664,17 @@
     "Treecko Community Day Classic - Special backgrounds Tasks": "木守宮社群日經典版 - 特別背景任務",
     "Catch 5 Pokémon while in a Party": "在隊伍中捕捉 5 隻寶可夢",
     "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari": "夏爾·勒克萊爾 (Charles Leclerc) 敞開心扉，談論兒時的賽車偶像路易斯·漢米爾頓 (Lewis Hamilton) 在法拉利 (Ferrari) 的表現。",
-    "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership.": "與七屆世界冠軍共用法拉利車隊的車庫，即使是最平穩的合作關係也會受到考驗。"
+    "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership.": "與七屆世界冠軍共用法拉利車隊的車庫，即使是最平穩的合作關係也會受到考驗。",
+    "Community Day Classic: Treecko (1/3)": "社群日經典版：木守宮（1/3）",
+    "Community Day Classic: Treecko (2/3)": "經典社群日：木守宮（2/3）",
+    "Community Day Classic: Treecko (3/3)": "經典社區日：木守宮（3/3）",
+    "Tale of Two Flames (1/3)": "兩團火焰的故事（1/3）",
+    "Tale of Two Flames (2/3)": "兩團火焰的故事（2/3）",
+    "Tale of Two Flames (3/3)": "兩團火焰的故事（3/3）"
   },
   "translationUsage": {
     "day": "2027-01-02",
-    "chars": 194
+    "chars": 374
   },
   "raidBosses24": [
     {
